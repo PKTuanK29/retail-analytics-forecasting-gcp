@@ -1,0 +1,126 @@
+product_id,product_name,category,sub_category,total_orders,units_sold,net_revenue,net_profit,net_margin_pct,portfolio_quadrant
+PROD_0011,Smart Accessories Item 011,Electronics,Smart Accessories,570,1534,274984.52,61208.72,22.26,Margin Alert (High Vol Low Margin)
+PROD_0004,Audio Item 004,Electronics,Audio,540,1417,259099.89,58127.86,22.43,Margin Alert (High Vol Low Margin)
+PROD_0008,Smart Accessories Item 008,Electronics,Smart Accessories,558,1448,255640.79,58299.31,22.81,Margin Alert (High Vol Low Margin)
+PROD_0017,Smart Accessories Item 017,Electronics,Smart Accessories,542,1388,254227.04,56507.6,22.23,Margin Alert (High Vol Low Margin)
+PROD_0013,Audio Item 013,Electronics,Audio,540,1464,254074.84,56163.64,22.11,Margin Alert (High Vol Low Margin)
+PROD_0018,Peripherals Item 018,Electronics,Peripherals,539,1404,246838.21,54892.91,22.24,Margin Alert (High Vol Low Margin)
+PROD_0009,Peripherals Item 009,Electronics,Peripherals,554,1416,230189.32,50859.2,22.09,Margin Alert (High Vol Low Margin)
+PROD_0025,Audio Item 025,Electronics,Audio,531,1380,211549.04,46817.54,22.13,Margin Alert (High Vol Low Margin)
+PROD_0001,Audio Item 001,Electronics,Audio,557,1468,205931.02,44399.44,21.56,Margin Alert (High Vol Low Margin)
+PROD_0019,Audio Item 019,Electronics,Audio,530,1366,200340.45,43799.65,21.86,Margin Alert (High Vol Low Margin)
+PROD_0010,Audio Item 010,Electronics,Audio,540,1416,190454.96,40399.28,21.21,Margin Alert (High Vol Low Margin)
+PROD_0022,Audio Item 022,Electronics,Audio,542,1374,185497.84,40454.3,21.81,Margin Alert (High Vol Low Margin)
+PROD_0002,Smart Accessories Item 002,Electronics,Smart Accessories,555,1446,182626.15,39439.69,21.6,Margin Alert (High Vol Low Margin)
+PROD_0015,Peripherals Item 015,Electronics,Peripherals,535,1391,180226.42,38971.44,21.62,Margin Alert (High Vol Low Margin)
+PROD_0023,Smart Accessories Item 023,Electronics,Smart Accessories,536,1406,173659.25,37375.11,21.52,Margin Alert (High Vol Low Margin)
+PROD_0007,Audio Item 007,Electronics,Audio,567,1470,171053.54,37094.54,21.69,Margin Alert (High Vol Low Margin)
+PROD_0020,Smart Accessories Item 020,Electronics,Smart Accessories,567,1456,166403.12,35435.78,21.3,Margin Alert (High Vol Low Margin)
+PROD_0006,Peripherals Item 006,Electronics,Peripherals,516,1394,163031.31,34356.27,21.07,Margin Alert (High Vol Low Margin)
+PROD_0021,Peripherals Item 021,Electronics,Peripherals,531,1350,161422.68,34599.18,21.43,Margin Alert (High Vol Low Margin)
+PROD_0016,Audio Item 016,Electronics,Audio,566,1483,147836.88,30866.59,20.88,Margin Alert (High Vol Low Margin)
+PROD_0005,Smart Accessories Item 005,Electronics,Smart Accessories,497,1327,146440.88,31093.4,21.23,Margin Alert (High Vol Low Margin)
+PROD_0014,Smart Accessories Item 014,Electronics,Smart Accessories,548,1434,143593.76,29865.72,20.8,Margin Alert (High Vol Low Margin)
+PROD_0012,Peripherals Item 012,Electronics,Peripherals,542,1415,140497.18,28986.93,20.63,Margin Alert (High Vol Low Margin)
+PROD_0024,Peripherals Item 024,Electronics,Peripherals,528,1391,134852.14,28223.01,20.93,Margin Alert (High Vol Low Margin)
+PROD_0003,Peripherals Item 003,Electronics,Peripherals,496,1318,134553.02,28798.3,21.4,Margin Alert (High Vol Low Margin)
+PROD_0027,Kitchen Item 027,Home & Living,Kitchen,427,1141,100370.13,43340.92,43.18,Star (High Rev & High Margin)
+PROD_0042,Kitchen Item 042,Home & Living,Kitchen,452,1177,98612.2,42630.65,43.23,Star (High Rev & High Margin)
+PROD_0039,Kitchen Item 039,Home & Living,Kitchen,460,1209,96814.69,41747.14,43.12,Star (High Rev & High Margin)
+PROD_0050,Lighting Item 050,Home & Living,Lighting,457,1221,96776.01,41767.53,43.16,Star (High Rev & High Margin)
+PROD_0033,Kitchen Item 033,Home & Living,Kitchen,426,1170,96467.66,41888.06,43.42,Star (High Rev & High Margin)
+PROD_0043,Storage Item 043,Home & Living,Storage,423,1087,96045.33,41157.91,42.85,Star (High Rev & High Margin)
+PROD_0036,Kitchen Item 036,Home & Living,Kitchen,418,1106,95826.95,41525.29,43.33,Star (High Rev & High Margin)
+PROD_0046,Storage Item 046,Home & Living,Storage,418,1082,86271.57,37503.07,43.47,Star (High Rev & High Margin)
+PROD_0049,Storage Item 049,Home & Living,Storage,454,1175,84559.48,36287.18,42.91,Star (High Rev & High Margin)
+PROD_0047,Lighting Item 047,Home & Living,Lighting,429,1129,84029.47,35870.93,42.69,Star (High Rev & High Margin)
+PROD_0040,Storage Item 040,Home & Living,Storage,427,1141,83746.52,35845.31,42.8,Star (High Rev & High Margin)
+PROD_0026,Lighting Item 026,Home & Living,Lighting,419,1095,82233.07,35271.67,42.89,Cash Gem (Niche High Margin)
+PROD_0028,Storage Item 028,Home & Living,Storage,435,1168,80568.7,34439.46,42.75,Cash Gem (Niche High Margin)
+PROD_0032,Lighting Item 032,Home & Living,Lighting,414,1054,79693.27,34129.15,42.83,Cash Gem (Niche High Margin)
+PROD_0037,Storage Item 037,Home & Living,Storage,421,1110,78193.61,33535.01,42.89,Cash Gem (Niche High Margin)
+PROD_0038,Lighting Item 038,Home & Living,Lighting,416,1092,77907.38,33266.42,42.7,Cash Gem (Niche High Margin)
+PROD_0030,Kitchen Item 030,Home & Living,Kitchen,415,1056,74746.87,32052.19,42.88,Cash Gem (Niche High Margin)
+PROD_0048,Kitchen Item 048,Home & Living,Kitchen,443,1142,73961.64,31423.0,42.49,Cash Gem (Niche High Margin)
+PROD_0125,Fitness Item 125,Sports & Outdoors,Fitness,236,615,68280.65,25231.45,36.95,Review / Optimize
+PROD_0122,Fitness Item 122,Sports & Outdoors,Fitness,276,701,67241.14,24642.34,36.65,Review / Optimize
+PROD_0107,Fitness Item 107,Sports & Outdoors,Fitness,265,682,65226.82,24202.6,37.11,Review / Optimize
+PROD_0029,Lighting Item 029,Home & Living,Lighting,400,1033,65168.96,27643.86,42.42,Cash Gem (Niche High Margin)
+PROD_0099,Bags Item 099,Fashion & Apparel,Bags,357,942,64836.41,26440.37,40.78,Cash Gem (Niche High Margin)
+PROD_0035,Lighting Item 035,Home & Living,Lighting,408,1030,63764.95,26979.85,42.31,Cash Gem (Niche High Margin)
+PROD_0115,Camping Item 115,Sports & Outdoors,Camping,272,688,63190.29,23281.65,36.84,Review / Optimize
+PROD_0085,Casualwear Item 085,Fashion & Apparel,Casualwear,344,910,62652.1,25181.5,40.19,Cash Gem (Niche High Margin)
+PROD_0082,Casualwear Item 082,Fashion & Apparel,Casualwear,335,898,62093.22,25304.32,40.75,Cash Gem (Niche High Margin)
+PROD_0118,Camping Item 118,Sports & Outdoors,Camping,235,641,61971.85,23035.54,37.17,Review / Optimize
+PROD_0078,Bags Item 078,Fashion & Apparel,Bags,325,840,61381.54,24992.54,40.72,Cash Gem (Niche High Margin)
+PROD_0102,Cycling Item 102,Sports & Outdoors,Cycling,274,747,60231.31,22108.91,36.71,Review / Optimize
+PROD_0113,Fitness Item 113,Sports & Outdoors,Fitness,238,618,59717.69,21812.31,36.53,Review / Optimize
+PROD_0081,Bags Item 081,Fashion & Apparel,Bags,334,854,59701.48,24221.04,40.57,Cash Gem (Niche High Margin)
+PROD_0106,Camping Item 106,Sports & Outdoors,Camping,245,646,59616.75,21905.67,36.74,Review / Optimize
+PROD_0031,Storage Item 031,Home & Living,Storage,408,1050,59272.55,24987.95,42.16,Cash Gem (Niche High Margin)
+PROD_0045,Kitchen Item 045,Home & Living,Kitchen,434,1110,59034.88,24777.88,41.97,Cash Gem (Niche High Margin)
+PROD_0104,Fitness Item 104,Sports & Outdoors,Fitness,255,648,58394.1,21472.62,36.77,Review / Optimize
+PROD_0034,Storage Item 034,Home & Living,Storage,413,1059,58153.92,24638.73,42.37,Cash Gem (Niche High Margin)
+PROD_0076,Casualwear Item 076,Fashion & Apparel,Casualwear,309,794,58063.02,23580.52,40.61,Cash Gem (Niche High Margin)
+PROD_0112,Camping Item 112,Sports & Outdoors,Camping,271,708,57504.96,21188.92,36.85,Review / Optimize
+PROD_0124,Camping Item 124,Sports & Outdoors,Camping,224,525,57273.68,21283.18,37.16,Review / Optimize
+PROD_0086,Footwear Item 086,Fashion & Apparel,Footwear,337,875,56964.51,23028.91,40.43,Cash Gem (Niche High Margin)
+PROD_0041,Lighting Item 041,Home & Living,Lighting,409,1108,56422.6,23736.2,42.07,Cash Gem (Niche High Margin)
+PROD_0105,Cycling Item 105,Sports & Outdoors,Cycling,240,616,55424.78,20172.3,36.4,Review / Optimize
+PROD_0044,Lighting Item 044,Home & Living,Lighting,432,1102,55419.6,23234.08,41.92,Cash Gem (Niche High Margin)
+PROD_0116,Fitness Item 116,Sports & Outdoors,Fitness,281,723,53633.52,19447.7,36.26,Review / Optimize
+PROD_0111,Cycling Item 111,Sports & Outdoors,Cycling,249,650,53541.12,19659.62,36.72,Review / Optimize
+PROD_0077,Footwear Item 077,Fashion & Apparel,Footwear,381,1006,53262.41,21151.73,39.71,Cash Gem (Niche High Margin)
+PROD_0090,Bags Item 090,Fashion & Apparel,Bags,329,856,51143.2,20592.12,40.26,Cash Gem (Niche High Margin)
+PROD_0109,Camping Item 109,Sports & Outdoors,Camping,253,681,50433.6,18332.92,36.35,Review / Optimize
+PROD_0100,Casualwear Item 100,Fashion & Apparel,Casualwear,325,841,49874.14,19944.22,39.99,Cash Gem (Niche High Margin)
+PROD_0121,Camping Item 121,Sports & Outdoors,Camping,227,628,49246.7,17892.34,36.33,Review / Optimize
+PROD_0058,Haircare Item 058,Personal Care,Haircare,376,988,48846.18,25197.82,51.59,Cash Gem (Niche High Margin)
+PROD_0084,Bags Item 084,Fashion & Apparel,Bags,302,789,48835.0,19654.23,40.25,Cash Gem (Niche High Margin)
+PROD_0091,Casualwear Item 091,Fashion & Apparel,Casualwear,329,864,48556.13,19735.69,40.65,Cash Gem (Niche High Margin)
+PROD_0064,Haircare Item 064,Personal Care,Haircare,385,1040,48493.73,25003.73,51.56,Cash Gem (Niche High Margin)
+PROD_0123,Cycling Item 123,Sports & Outdoors,Cycling,260,700,48242.64,17682.64,36.65,Review / Optimize
+PROD_0103,Camping Item 103,Sports & Outdoors,Camping,234,601,48147.14,17552.18,36.46,Review / Optimize
+PROD_0068,Wellness Item 068,Personal Care,Wellness,348,923,46740.08,24056.72,51.47,Cash Gem (Niche High Margin)
+PROD_0063,Skincare Item 063,Personal Care,Skincare,409,1060,46703.35,23870.55,51.11,Cash Gem (Niche High Margin)
+PROD_0055,Haircare Item 055,Personal Care,Haircare,374,940,46503.82,23808.42,51.2,Cash Gem (Niche High Margin)
+PROD_0120,Cycling Item 120,Sports & Outdoors,Cycling,239,613,46467.32,16749.43,36.05,Review / Optimize
+PROD_0095,Footwear Item 095,Fashion & Apparel,Footwear,324,826,45752.34,18246.08,39.88,Cash Gem (Niche High Margin)
+PROD_0097,Casualwear Item 097,Fashion & Apparel,Casualwear,336,878,45267.41,17993.03,39.75,Cash Gem (Niche High Margin)
+PROD_0087,Bags Item 087,Fashion & Apparel,Bags,294,749,44882.17,17916.98,39.92,Cash Gem (Niche High Margin)
+PROD_0062,Wellness Item 062,Personal Care,Wellness,380,987,44544.95,22862.52,51.32,Cash Gem (Niche High Margin)
+PROD_0114,Cycling Item 114,Sports & Outdoors,Cycling,258,666,44065.27,15635.77,35.48,Review / Optimize
+PROD_0108,Cycling Item 108,Sports & Outdoors,Cycling,258,678,42541.73,15047.03,35.37,Review / Optimize
+PROD_0093,Bags Item 093,Fashion & Apparel,Bags,342,871,42181.53,16763.94,39.74,Cash Gem (Niche High Margin)
+PROD_0117,Cycling Item 117,Sports & Outdoors,Cycling,213,537,42060.52,15316.18,36.41,Review / Optimize
+PROD_0075,Skincare Item 075,Personal Care,Skincare,397,1028,41817.8,21379.8,51.13,Cash Gem (Niche High Margin)
+PROD_0083,Footwear Item 083,Fashion & Apparel,Footwear,306,842,41783.18,16774.94,40.15,Cash Gem (Niche High Margin)
+PROD_0096,Bags Item 096,Fashion & Apparel,Bags,307,803,41548.12,16556.51,39.85,Cash Gem (Niche High Margin)
+PROD_0094,Casualwear Item 094,Fashion & Apparel,Casualwear,310,789,41382.13,16762.94,40.51,Cash Gem (Niche High Margin)
+PROD_0101,Fitness Item 101,Sports & Outdoors,Fitness,241,626,41364.43,15081.87,36.46,Review / Optimize
+PROD_0080,Footwear Item 080,Fashion & Apparel,Footwear,307,798,41259.54,16376.38,39.69,Cash Gem (Niche High Margin)
+PROD_0070,Haircare Item 070,Personal Care,Haircare,380,941,40543.22,20781.55,51.26,Cash Gem (Niche High Margin)
+PROD_0071,Wellness Item 071,Personal Care,Wellness,351,914,40511.06,20772.98,51.28,Cash Gem (Niche High Margin)
+PROD_0119,Fitness Item 119,Sports & Outdoors,Fitness,236,652,40137.22,14442.02,35.98,Review / Optimize
+PROD_0092,Footwear Item 092,Fashion & Apparel,Footwear,316,853,39683.89,15810.35,39.84,Cash Gem (Niche High Margin)
+PROD_0060,Skincare Item 060,Personal Care,Skincare,380,977,38624.33,19720.31,51.06,Cash Gem (Niche High Margin)
+PROD_0110,Fitness Item 110,Sports & Outdoors,Fitness,245,655,38421.89,13734.79,35.75,Review / Optimize
+PROD_0056,Wellness Item 056,Personal Care,Wellness,375,941,38269.42,19509.8,50.98,Cash Gem (Niche High Margin)
+PROD_0089,Footwear Item 089,Fashion & Apparel,Footwear,356,947,38267.68,14916.07,38.98,Cash Gem (Niche High Margin)
+PROD_0088,Casualwear Item 088,Fashion & Apparel,Casualwear,337,881,38006.27,14832.82,39.03,Cash Gem (Niche High Margin)
+PROD_0057,Skincare Item 057,Personal Care,Skincare,386,1053,37630.81,19164.98,50.93,Cash Gem (Niche High Margin)
+PROD_0066,Skincare Item 066,Personal Care,Skincare,368,998,37491.27,19085.69,50.91,Cash Gem (Niche High Margin)
+PROD_0059,Wellness Item 059,Personal Care,Wellness,381,1007,36789.26,18744.44,50.95,Cash Gem (Niche High Margin)
+PROD_0051,Skincare Item 051,Personal Care,Skincare,367,923,36319.46,18493.26,50.92,Cash Gem (Niche High Margin)
+PROD_0065,Wellness Item 065,Personal Care,Wellness,385,1029,35793.84,18118.07,50.62,Cash Gem (Niche High Margin)
+PROD_0073,Haircare Item 073,Personal Care,Haircare,370,999,35709.08,18099.67,50.69,Cash Gem (Niche High Margin)
+PROD_0054,Skincare Item 054,Personal Care,Skincare,354,915,34658.59,17709.79,51.1,Cash Gem (Niche High Margin)
+PROD_0079,Casualwear Item 079,Fashion & Apparel,Casualwear,312,812,34570.53,13645.21,39.47,Cash Gem (Niche High Margin)
+PROD_0098,Footwear Item 098,Fashion & Apparel,Footwear,304,808,34197.7,13569.7,39.68,Cash Gem (Niche High Margin)
+PROD_0052,Haircare Item 052,Personal Care,Haircare,387,1048,31591.93,15846.81,50.16,Cash Gem (Niche High Margin)
+PROD_0067,Haircare Item 067,Personal Care,Haircare,397,1024,31571.42,15796.14,50.03,Cash Gem (Niche High Margin)
+PROD_0072,Skincare Item 072,Personal Care,Skincare,361,977,29863.44,14979.24,50.16,Cash Gem (Niche High Margin)
+PROD_0061,Haircare Item 061,Personal Care,Haircare,381,973,28831.84,14415.48,50.0,Cash Gem (Niche High Margin)
+PROD_0074,Wellness Item 074,Personal Care,Wellness,393,1033,28722.08,14326.97,49.88,Cash Gem (Niche High Margin)
+PROD_0069,Skincare Item 069,Personal Care,Skincare,384,993,28662.01,14310.4,49.93,Cash Gem (Niche High Margin)
+PROD_0053,Wellness Item 053,Personal Care,Wellness,363,947,27449.19,13733.52,50.03,Cash Gem (Niche High Margin)

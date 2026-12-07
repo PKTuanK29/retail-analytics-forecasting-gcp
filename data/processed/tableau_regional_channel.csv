@@ -1,0 +1,181 @@
+region,city,acquisition_channel,category,active_customers,total_orders,net_revenue,net_profit,net_margin_pct
+South,Binh Duong,Organic Search,Electronics,132,754,283300.52,62120.43,21.93
+South,Ho Chi Minh City,Social Ads,Electronics,130,729,262884.89,56731.25,21.58
+South,Can Tho,Organic Search,Electronics,111,627,231031.65,50638.3,21.92
+South,Ho Chi Minh City,Organic Search,Electronics,129,646,229272.45,48762.97,21.27
+South,Can Tho,Social Ads,Electronics,120,605,224482.6,49282.76,21.95
+Central,Da Nang,Organic Search,Electronics,111,549,190766.11,41339.04,21.67
+Central,Hue,Organic Search,Electronics,88,483,180378.32,39274.54,21.77
+South,Binh Duong,Social Ads,Electronics,89,495,176594.97,38023.46,21.53
+Central,Da Nang,Social Ads,Electronics,87,455,167256.88,36505.57,21.83
+North,Hanoi,Organic Search,Electronics,90,455,157977.95,34854.98,22.06
+Central,Nha Trang,Organic Search,Electronics,90,445,157255.06,34234.95,21.77
+South,Binh Duong,Direct,Electronics,80,419,155166.6,34247.95,22.07
+South,Can Tho,Direct,Electronics,73,409,150288.56,32975.07,21.94
+Central,Hue,Social Ads,Electronics,70,411,145340.25,31491.23,21.67
+North,Hai Phong,Organic Search,Electronics,69,406,142193.7,31287.69,22.0
+North,Hanoi,Social Ads,Electronics,67,391,137012.65,29872.38,21.8
+North,Hai Phong,Social Ads,Electronics,75,379,129872.62,28162.7,21.68
+South,Binh Duong,Email Marketing,Electronics,52,339,127659.33,26955.35,21.12
+South,Ho Chi Minh City,Direct,Electronics,77,384,126682.85,27371.6,21.61
+Central,Hue,Direct,Electronics,64,352,123193.19,26561.75,21.56
+Central,Nha Trang,Social Ads,Electronics,73,373,123094.84,26613.04,21.62
+Central,Da Nang,Direct,Electronics,42,312,118459.72,26422.63,22.31
+South,Binh Duong,Organic Search,Home & Living,124,594,117564.15,50550.62,43.0
+South,Ho Chi Minh City,Social Ads,Home & Living,129,580,107612.73,46137.19,42.87
+South,Can Tho,Social Ads,Home & Living,112,529,105095.63,45146.52,42.96
+South,Ho Chi Minh City,Email Marketing,Electronics,55,298,104977.65,22606.13,21.53
+North,Quang Ninh,Organic Search,Electronics,66,310,103497.71,21473.73,20.75
+South,Ho Chi Minh City,Organic Search,Home & Living,127,538,100586.25,42840.48,42.59
+South,Can Tho,Organic Search,Home & Living,104,507,100149.89,43173.4,43.11
+Central,Nha Trang,Direct,Electronics,58,278,98787.13,21143.46,21.4
+North,Quang Ninh,Social Ads,Electronics,55,253,85770.55,18025.22,21.02
+Central,Hue,Email Marketing,Electronics,34,211,81241.37,18551.29,22.83
+South,Binh Duong,Organic Search,Sports & Outdoors,106,343,79307.84,28829.45,36.35
+North,Hai Phong,Direct,Electronics,52,219,75683.01,16585.97,21.92
+North,Hai Phong,Email Marketing,Electronics,38,198,74910.01,16836.33,22.48
+Central,Hue,Organic Search,Home & Living,89,384,74278.04,31719.75,42.7
+Central,Da Nang,Email Marketing,Electronics,45,213,73574.99,16479.46,22.4
+Central,Da Nang,Organic Search,Home & Living,101,392,72939.1,31293.45,42.9
+South,Binh Duong,Social Ads,Home & Living,86,393,72619.47,31236.55,43.01
+South,Ho Chi Minh City,Social Ads,Sports & Outdoors,97,329,70759.06,26160.37,36.97
+Central,Nha Trang,Email Marketing,Electronics,48,215,70278.32,15217.23,21.65
+South,Binh Duong,Organic Search,Fashion & Apparel,109,454,69427.46,28120.17,40.5
+South,Can Tho,Social Ads,Sports & Outdoors,100,314,69165.67,25689.45,37.14
+Central,Da Nang,Social Ads,Home & Living,76,359,69114.89,29459.32,42.62
+South,Can Tho,Organic Search,Sports & Outdoors,89,304,68793.4,25215.17,36.65
+North,Hai Phong,Organic Search,Home & Living,69,336,65273.95,28191.44,43.19
+South,Binh Duong,Direct,Home & Living,73,334,64327.63,27668.53,43.01
+South,Ho Chi Minh City,Organic Search,Fashion & Apparel,108,415,64200.84,25912.99,40.36
+South,Can Tho,Email Marketing,Electronics,50,203,64098.13,13932.4,21.74
+North,Hanoi,Email Marketing,Electronics,29,175,62878.89,14099.1,22.42
+North,Quang Ninh,Email Marketing,Electronics,37,191,62829.31,13268.87,21.12
+North,Quang Ninh,Direct,Electronics,37,177,62549.51,13954.13,22.31
+South,Ho Chi Minh City,Social Ads,Fashion & Apparel,113,417,61026.9,24321.52,39.85
+Central,Nha Trang,Organic Search,Home & Living,88,333,60534.19,26034.38,43.01
+North,Hanoi,Organic Search,Home & Living,85,341,60346.44,25570.75,42.37
+North,Hai Phong,Social Ads,Home & Living,72,333,59009.58,25231.63,42.76
+South,Ho Chi Minh City,Organic Search,Sports & Outdoors,98,259,56411.64,20616.4,36.55
+South,Can Tho,Organic Search,Fashion & Apparel,104,365,55479.94,22346.82,40.28
+South,Can Tho,Direct,Home & Living,66,293,55394.03,23895.17,43.14
+South,Ho Chi Minh City,Direct,Home & Living,79,324,54702.38,23319.79,42.63
+North,Hanoi,Direct,Electronics,38,168,53781.96,11132.45,20.7
+South,Can Tho,Social Ads,Fashion & Apparel,102,360,53012.35,21304.26,40.19
+South,Binh Duong,Organic Search,Personal Care,121,505,52387.14,26699.82,50.97
+North,Quang Ninh,Organic Search,Home & Living,65,290,52312.24,22527.49,43.06
+Central,Hue,Organic Search,Fashion & Apparel,93,357,52050.4,20943.12,40.24
+South,Binh Duong,Email Marketing,Home & Living,51,257,50243.2,21515.14,42.82
+Central,Da Nang,Organic Search,Fashion & Apparel,97,346,49376.55,19628.72,39.75
+Central,Da Nang,Direct,Home & Living,47,237,48671.13,20835.74,42.81
+South,Can Tho,Social Ads,Personal Care,103,449,48634.83,24889.22,51.18
+Central,Hue,Social Ads,Home & Living,68,265,48240.53,20589.51,42.68
+South,Can Tho,Organic Search,Personal Care,104,457,48163.98,24621.94,51.12
+North,Quang Ninh,Social Ads,Home & Living,49,257,47652.39,20275.66,42.55
+North,Hanoi,Social Ads,Home & Living,70,285,47598.59,20458.31,42.98
+Central,Hue,Direct,Home & Living,65,251,47123.39,20257.01,42.99
+Central,Da Nang,Organic Search,Sports & Outdoors,87,233,47067.85,17311.15,36.78
+South,Ho Chi Minh City,Organic Search,Personal Care,119,453,47047.1,24161.89,51.36
+South,Ho Chi Minh City,Social Ads,Personal Care,121,490,46897.59,23685.6,50.5
+South,Binh Duong,Social Ads,Sports & Outdoors,73,213,44775.7,16166.42,36.11
+South,Can Tho,Direct,Sports & Outdoors,62,198,44752.86,16328.67,36.49
+Central,Hue,Organic Search,Sports & Outdoors,83,206,44405.65,15988.63,36.01
+North,Hanoi,Organic Search,Sports & Outdoors,75,224,44352.69,16099.04,36.3
+Central,Nha Trang,Social Ads,Home & Living,79,271,44139.27,18644.81,42.24
+South,Binh Duong,Social Ads,Fashion & Apparel,83,290,43948.55,17718.22,40.32
+South,Binh Duong,Direct,Sports & Outdoors,64,193,43345.67,15720.66,36.27
+South,Ho Chi Minh City,Direct,Sports & Outdoors,71,210,42795.79,15535.13,36.3
+South,Binh Duong,Direct,Fashion & Apparel,74,271,41688.16,16659.13,39.96
+Central,Da Nang,Social Ads,Sports & Outdoors,72,188,41267.45,15219.41,36.88
+Central,Nha Trang,Organic Search,Sports & Outdoors,72,185,40253.09,14820.82,36.82
+South,Ho Chi Minh City,Email Marketing,Home & Living,48,209,39629.6,17026.24,42.96
+Central,Nha Trang,Organic Search,Fashion & Apparel,81,275,37902.2,15185.27,40.06
+Central,Da Nang,Social Ads,Fashion & Apparel,72,235,37534.86,15307.88,40.78
+Central,Da Nang,Social Ads,Personal Care,74,343,37440.68,19096.29,51.0
+North,Hanoi,Organic Search,Fashion & Apparel,81,279,37288.35,14784.19,39.65
+North,Hai Phong,Social Ads,Sports & Outdoors,57,171,37286.23,13828.22,37.09
+North,Hai Phong,Organic Search,Sports & Outdoors,59,170,37254.84,13663.66,36.68
+Central,Hue,Organic Search,Personal Care,88,365,36948.94,18810.83,50.91
+Central,Da Nang,Organic Search,Personal Care,103,390,35965.58,18179.77,50.55
+North,Hai Phong,Direct,Home & Living,46,191,35546.23,15313.75,43.08
+Central,Nha Trang,Social Ads,Sports & Outdoors,66,184,35480.93,12695.26,35.78
+Central,Nha Trang,Direct,Home & Living,57,203,35345.72,15105.47,42.74
+South,Binh Duong,Social Ads,Personal Care,87,348,35014.58,17697.58,50.54
+South,Binh Duong,Email Marketing,Sports & Outdoors,48,154,34570.13,12697.9,36.73
+Central,Hue,Social Ads,Sports & Outdoors,59,170,34366.61,12529.22,36.46
+South,Can Tho,Direct,Fashion & Apparel,64,219,34034.57,13567.54,39.86
+North,Hanoi,Social Ads,Sports & Outdoors,54,151,33048.11,12109.13,36.64
+North,Hai Phong,Organic Search,Fashion & Apparel,63,229,33011.85,13128.9,39.77
+Central,Nha Trang,Direct,Sports & Outdoors,45,146,32976.87,12234.59,37.1
+Central,Hue,Email Marketing,Home & Living,38,174,32824.44,13744.7,41.87
+Central,Nha Trang,Organic Search,Personal Care,86,327,32685.82,16577.78,50.72
+Central,Hue,Social Ads,Fashion & Apparel,66,225,32623.24,13116.87,40.21
+Central,Hue,Direct,Fashion & Apparel,59,203,31839.4,12943.42,40.65
+South,Ho Chi Minh City,Email Marketing,Sports & Outdoors,52,146,31769.32,11530.81,36.3
+South,Ho Chi Minh City,Direct,Fashion & Apparel,73,227,31665.46,12628.7,39.88
+North,Quang Ninh,Organic Search,Sports & Outdoors,58,152,31565.51,11398.62,36.11
+Central,Da Nang,Direct,Sports & Outdoors,43,141,31034.11,11424.67,36.81
+North,Quang Ninh,Organic Search,Fashion & Apparel,58,201,30909.36,12530.73,40.54
+North,Hai Phong,Social Ads,Fashion & Apparel,66,210,30633.24,12172.18,39.74
+North,Hanoi,Social Ads,Fashion & Apparel,61,214,30521.92,12254.31,40.15
+South,Binh Duong,Email Marketing,Fashion & Apparel,46,195,30477.07,12340.14,40.49
+North,Quang Ninh,Direct,Home & Living,39,172,29690.95,12759.65,42.97
+Central,Hue,Direct,Sports & Outdoors,54,138,28879.93,10199.51,35.32
+South,Binh Duong,Direct,Personal Care,75,280,28629.32,14640.38,51.14
+North,Hai Phong,Organic Search,Personal Care,67,292,28563.45,14486.23,50.72
+Central,Nha Trang,Social Ads,Fashion & Apparel,66,217,28533.43,11332.04,39.71
+North,Hai Phong,Email Marketing,Home & Living,37,159,28451.61,12168.94,42.77
+North,Quang Ninh,Social Ads,Sports & Outdoors,50,136,28207.41,10266.81,36.4
+Central,Nha Trang,Email Marketing,Home & Living,45,155,28170.83,12083.33,42.89
+North,Hanoi,Organic Search,Personal Care,83,303,27989.16,14231.44,50.85
+North,Hanoi,Email Marketing,Home & Living,25,138,27558.56,11598.35,42.09
+Central,Da Nang,Direct,Fashion & Apparel,46,169,27315.54,10973.75,40.17
+South,Can Tho,Email Marketing,Home & Living,49,168,27237.08,11464.64,42.09
+South,Ho Chi Minh City,Email Marketing,Fashion & Apparel,49,170,26959.4,11002.44,40.81
+Central,Da Nang,Email Marketing,Home & Living,39,147,26365.96,11315.28,42.92
+North,Quang Ninh,Social Ads,Fashion & Apparel,52,179,26276.2,10648.34,40.52
+North,Quang Ninh,Email Marketing,Home & Living,38,132,25738.06,11098.72,43.12
+Central,Hue,Email Marketing,Sports & Outdoors,35,113,25673.17,9524.46,37.1
+North,Hai Phong,Social Ads,Personal Care,64,259,25060.5,12771.51,50.96
+North,Hanoi,Social Ads,Personal Care,68,251,24905.52,12680.73,50.92
+Central,Hue,Social Ads,Personal Care,63,234,24754.51,12725.18,51.41
+South,Can Tho,Direct,Personal Care,70,244,24241.24,12344.8,50.92
+Central,Hue,Direct,Personal Care,65,245,24164.72,12314.11,50.96
+South,Binh Duong,Email Marketing,Personal Care,48,224,24082.68,12404.06,51.51
+South,Ho Chi Minh City,Direct,Personal Care,75,259,24046.65,12186.84,50.68
+North,Hai Phong,Email Marketing,Sports & Outdoors,31,111,23780.5,8692.23,36.55
+North,Quang Ninh,Organic Search,Personal Care,64,239,23652.32,12030.95,50.87
+Central,Da Nang,Email Marketing,Sports & Outdoors,38,113,23341.31,8729.68,37.4
+Central,Hue,Email Marketing,Fashion & Apparel,37,147,23235.49,9319.73,40.11
+South,Can Tho,Email Marketing,Fashion & Apparel,45,155,23066.29,9079.57,39.36
+North,Hai Phong,Direct,Fashion & Apparel,46,158,22309.54,8852.57,39.68
+North,Hai Phong,Direct,Sports & Outdoors,44,108,22094.43,8160.46,36.93
+North,Hanoi,Direct,Home & Living,36,127,21973.88,9427.73,42.9
+Central,Nha Trang,Social Ads,Personal Care,71,247,21964.93,11025.84,50.2
+Central,Da Nang,Direct,Personal Care,43,202,21689.91,11019.51,50.8
+Central,Nha Trang,Direct,Fashion & Apparel,53,144,21139.11,8548.02,40.44
+South,Ho Chi Minh City,Email Marketing,Personal Care,49,196,20442.89,10334.14,50.55
+Central,Nha Trang,Email Marketing,Sports & Outdoors,43,106,19618.12,7008.95,35.73
+Central,Hue,Email Marketing,Personal Care,35,174,19563.29,10035.73,51.3
+North,Hai Phong,Email Marketing,Fashion & Apparel,33,128,19304.33,7802.05,40.42
+Central,Nha Trang,Email Marketing,Fashion & Apparel,44,132,18647.56,7326.36,39.29
+North,Hai Phong,Direct,Personal Care,48,201,18634.64,9352.46,50.19
+North,Quang Ninh,Direct,Sports & Outdoors,35,90,18558.62,6794.3,36.61
+North,Quang Ninh,Social Ads,Personal Care,54,183,18429.66,9432.14,51.18
+Central,Da Nang,Email Marketing,Fashion & Apparel,33,122,18405.1,7438.38,40.41
+Central,Nha Trang,Direct,Personal Care,52,181,17688.04,8998.4,50.87
+North,Quang Ninh,Email Marketing,Sports & Outdoors,27,87,17563.29,6352.62,36.17
+North,Quang Ninh,Email Marketing,Fashion & Apparel,30,117,17091.61,6794.67,39.75
+North,Quang Ninh,Direct,Fashion & Apparel,32,127,17060.38,6759.61,39.62
+South,Can Tho,Email Marketing,Sports & Outdoors,35,86,16223.72,5894.91,36.34
+North,Hanoi,Direct,Sports & Outdoors,32,84,15962.65,5774.56,36.18
+North,Hanoi,Email Marketing,Sports & Outdoors,23,69,15666.95,5700.64,36.39
+North,Hanoi,Direct,Fashion & Apparel,37,115,14131.28,5527.59,39.12
+North,Hanoi,Email Marketing,Fashion & Apparel,23,91,14017.72,5671.94,40.46
+Central,Nha Trang,Email Marketing,Personal Care,43,144,13651.98,6947.43,50.89
+South,Can Tho,Email Marketing,Personal Care,46,146,13445.92,6834.14,50.83
+North,Hanoi,Email Marketing,Personal Care,29,130,13440.25,6904.35,51.37
+North,Quang Ninh,Direct,Personal Care,39,149,13360.97,6785.76,50.79
+Central,Da Nang,Email Marketing,Personal Care,41,133,12811.98,6542.5,51.07
+North,Hai Phong,Email Marketing,Personal Care,38,129,12478.82,6306.87,50.54
+North,Quang Ninh,Email Marketing,Personal Care,35,123,12192.01,6178.03,50.67
+North,Hanoi,Direct,Personal Care,40,137,11610.56,5854.41,50.42

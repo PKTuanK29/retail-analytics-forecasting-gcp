@@ -1,0 +1,3001 @@
+customer_id,region,city,acquisition_channel,signup_date
+CUST_00001,North,Hai Phong,Social Ads,2022-09-06
+CUST_00002,Central,Nha Trang,Direct,2022-12-15
+CUST_00003,North,Hai Phong,Organic Search,2023-06-17
+CUST_00004,Central,Hue,Social Ads,2022-06-29
+CUST_00005,South,Can Tho,Social Ads,2023-10-05
+CUST_00006,North,Hanoi,Direct,2022-09-01
+CUST_00007,North,Hanoi,Email Marketing,2023-07-30
+CUST_00008,North,Quang Ninh,Direct,2023-04-29
+CUST_00009,South,Ho Chi Minh City,Social Ads,2023-09-01
+CUST_00010,Central,Da Nang,Social Ads,2023-07-24
+CUST_00011,South,Can Tho,Social Ads,2023-03-06
+CUST_00012,North,Quang Ninh,Social Ads,2023-07-14
+CUST_00013,Central,Hue,Organic Search,2022-12-05
+CUST_00014,North,Hai Phong,Direct,2023-04-12
+CUST_00015,Central,Hue,Direct,2023-10-08
+CUST_00016,South,Ho Chi Minh City,Social Ads,2022-07-16
+CUST_00017,Central,Da Nang,Email Marketing,2022-12-10
+CUST_00018,South,Ho Chi Minh City,Direct,2022-06-10
+CUST_00019,North,Quang Ninh,Social Ads,2023-03-16
+CUST_00020,Central,Nha Trang,Organic Search,2023-07-28
+CUST_00021,North,Hanoi,Organic Search,2022-06-21
+CUST_00022,South,Ho Chi Minh City,Social Ads,2023-03-24
+CUST_00023,North,Hanoi,Social Ads,2023-01-11
+CUST_00024,North,Quang Ninh,Organic Search,2023-07-28
+CUST_00025,North,Hai Phong,Organic Search,2022-09-27
+CUST_00026,South,Binh Duong,Organic Search,2022-08-27
+CUST_00027,Central,Hue,Direct,2022-07-22
+CUST_00028,South,Binh Duong,Direct,2023-01-07
+CUST_00029,South,Can Tho,Social Ads,2023-02-19
+CUST_00030,Central,Da Nang,Organic Search,2023-10-10
+CUST_00031,Central,Nha Trang,Organic Search,2023-02-07
+CUST_00032,North,Quang Ninh,Organic Search,2022-09-01
+CUST_00033,South,Binh Duong,Social Ads,2023-06-13
+CUST_00034,South,Binh Duong,Organic Search,2022-07-04
+CUST_00035,Central,Da Nang,Organic Search,2022-12-04
+CUST_00036,South,Ho Chi Minh City,Email Marketing,2023-05-19
+CUST_00037,South,Can Tho,Social Ads,2022-10-16
+CUST_00038,Central,Da Nang,Direct,2023-04-18
+CUST_00039,South,Can Tho,Organic Search,2023-01-31
+CUST_00040,Central,Da Nang,Organic Search,2023-10-28
+CUST_00041,Central,Hue,Email Marketing,2022-11-03
+CUST_00042,North,Hai Phong,Social Ads,2023-10-03
+CUST_00043,Central,Hue,Social Ads,2023-05-04
+CUST_00044,South,Binh Duong,Email Marketing,2023-07-10
+CUST_00045,North,Hai Phong,Social Ads,2022-08-31
+CUST_00046,North,Hai Phong,Organic Search,2022-06-11
+CUST_00047,South,Ho Chi Minh City,Social Ads,2023-06-30
+CUST_00048,South,Can Tho,Organic Search,2023-02-15
+CUST_00049,Central,Da Nang,Organic Search,2022-11-14
+CUST_00050,South,Ho Chi Minh City,Organic Search,2023-09-27
+CUST_00051,South,Can Tho,Email Marketing,2022-11-24
+CUST_00052,South,Ho Chi Minh City,Direct,2023-01-21
+CUST_00053,North,Hai Phong,Organic Search,2023-06-27
+CUST_00054,Central,Da Nang,Organic Search,2023-11-02
+CUST_00055,Central,Nha Trang,Direct,2023-09-29
+CUST_00056,North,Quang Ninh,Email Marketing,2023-05-19
+CUST_00057,Central,Da Nang,Organic Search,2022-07-30
+CUST_00058,Central,Hue,Organic Search,2022-07-30
+CUST_00059,South,Can Tho,Email Marketing,2023-06-10
+CUST_00060,South,Can Tho,Email Marketing,2023-03-03
+CUST_00061,Central,Hue,Email Marketing,2022-08-11
+CUST_00062,Central,Nha Trang,Organic Search,2023-06-11
+CUST_00063,Central,Hue,Organic Search,2023-10-22
+CUST_00064,North,Hanoi,Social Ads,2022-07-06
+CUST_00065,Central,Hue,Organic Search,2023-08-20
+CUST_00066,Central,Da Nang,Email Marketing,2022-12-04
+CUST_00067,Central,Hue,Organic Search,2023-01-01
+CUST_00068,South,Ho Chi Minh City,Social Ads,2023-06-23
+CUST_00069,South,Ho Chi Minh City,Email Marketing,2022-10-12
+CUST_00070,Central,Nha Trang,Email Marketing,2022-08-24
+CUST_00071,South,Ho Chi Minh City,Direct,2023-11-03
+CUST_00072,South,Binh Duong,Email Marketing,2022-12-06
+CUST_00073,North,Quang Ninh,Organic Search,2022-08-31
+CUST_00074,South,Can Tho,Social Ads,2023-06-08
+CUST_00075,South,Binh Duong,Organic Search,2022-09-26
+CUST_00076,South,Ho Chi Minh City,Email Marketing,2023-07-24
+CUST_00077,South,Ho Chi Minh City,Email Marketing,2022-07-09
+CUST_00078,Central,Da Nang,Organic Search,2023-03-07
+CUST_00079,Central,Hue,Organic Search,2023-01-04
+CUST_00080,North,Hai Phong,Social Ads,2023-10-30
+CUST_00081,Central,Nha Trang,Organic Search,2023-03-09
+CUST_00082,South,Can Tho,Direct,2023-10-13
+CUST_00083,North,Hanoi,Organic Search,2022-10-13
+CUST_00084,South,Binh Duong,Direct,2023-02-11
+CUST_00085,South,Binh Duong,Social Ads,2023-08-14
+CUST_00086,South,Binh Duong,Social Ads,2022-08-26
+CUST_00087,Central,Hue,Organic Search,2023-10-14
+CUST_00088,Central,Hue,Email Marketing,2023-07-23
+CUST_00089,South,Can Tho,Social Ads,2023-06-01
+CUST_00090,Central,Nha Trang,Social Ads,2022-10-10
+CUST_00091,South,Ho Chi Minh City,Social Ads,2023-08-16
+CUST_00092,Central,Nha Trang,Email Marketing,2023-08-30
+CUST_00093,Central,Da Nang,Direct,2022-11-06
+CUST_00094,South,Can Tho,Direct,2023-04-14
+CUST_00095,South,Ho Chi Minh City,Social Ads,2022-07-03
+CUST_00096,Central,Hue,Email Marketing,2022-12-30
+CUST_00097,South,Binh Duong,Organic Search,2022-08-21
+CUST_00098,South,Binh Duong,Direct,2023-03-28
+CUST_00099,South,Binh Duong,Social Ads,2023-03-24
+CUST_00100,North,Hanoi,Social Ads,2023-03-15
+CUST_00101,North,Hanoi,Email Marketing,2023-06-01
+CUST_00102,Central,Nha Trang,Email Marketing,2023-10-13
+CUST_00103,South,Can Tho,Social Ads,2022-09-15
+CUST_00104,North,Hanoi,Social Ads,2022-09-24
+CUST_00105,North,Quang Ninh,Email Marketing,2022-09-25
+CUST_00106,Central,Hue,Email Marketing,2023-10-15
+CUST_00107,Central,Da Nang,Direct,2022-07-21
+CUST_00108,South,Binh Duong,Organic Search,2022-06-17
+CUST_00109,South,Can Tho,Organic Search,2022-08-26
+CUST_00110,North,Hai Phong,Email Marketing,2023-07-21
+CUST_00111,Central,Nha Trang,Direct,2023-04-09
+CUST_00112,South,Can Tho,Direct,2023-10-10
+CUST_00113,South,Can Tho,Direct,2022-09-19
+CUST_00114,Central,Hue,Social Ads,2022-12-30
+CUST_00115,South,Ho Chi Minh City,Social Ads,2023-03-27
+CUST_00116,North,Hanoi,Direct,2022-07-10
+CUST_00117,North,Quang Ninh,Organic Search,2023-10-10
+CUST_00118,Central,Da Nang,Direct,2023-08-09
+CUST_00119,Central,Hue,Direct,2022-08-17
+CUST_00120,Central,Da Nang,Direct,2023-08-30
+CUST_00121,Central,Da Nang,Organic Search,2023-01-29
+CUST_00122,Central,Hue,Direct,2022-11-29
+CUST_00123,South,Binh Duong,Organic Search,2023-10-24
+CUST_00124,South,Can Tho,Organic Search,2023-03-08
+CUST_00125,South,Ho Chi Minh City,Social Ads,2022-10-01
+CUST_00126,Central,Da Nang,Organic Search,2023-08-12
+CUST_00127,South,Ho Chi Minh City,Email Marketing,2023-06-22
+CUST_00128,South,Binh Duong,Email Marketing,2022-09-12
+CUST_00129,South,Ho Chi Minh City,Organic Search,2023-06-01
+CUST_00130,Central,Hue,Direct,2023-05-06
+CUST_00131,South,Ho Chi Minh City,Social Ads,2022-10-27
+CUST_00132,North,Hai Phong,Direct,2023-01-19
+CUST_00133,Central,Nha Trang,Email Marketing,2023-08-28
+CUST_00134,South,Can Tho,Social Ads,2022-09-03
+CUST_00135,Central,Hue,Organic Search,2023-06-26
+CUST_00136,South,Ho Chi Minh City,Organic Search,2023-08-23
+CUST_00137,North,Hanoi,Social Ads,2023-10-19
+CUST_00138,Central,Nha Trang,Email Marketing,2022-11-23
+CUST_00139,North,Hanoi,Social Ads,2022-10-22
+CUST_00140,South,Can Tho,Social Ads,2023-10-18
+CUST_00141,Central,Da Nang,Organic Search,2023-02-05
+CUST_00142,Central,Da Nang,Email Marketing,2023-04-04
+CUST_00143,North,Hai Phong,Organic Search,2023-03-05
+CUST_00144,Central,Nha Trang,Direct,2023-03-05
+CUST_00145,Central,Da Nang,Direct,2023-05-04
+CUST_00146,South,Binh Duong,Organic Search,2023-01-15
+CUST_00147,South,Can Tho,Organic Search,2022-12-29
+CUST_00148,Central,Nha Trang,Social Ads,2023-01-03
+CUST_00149,Central,Da Nang,Organic Search,2023-05-21
+CUST_00150,South,Binh Duong,Direct,2023-08-16
+CUST_00151,North,Hanoi,Direct,2023-03-27
+CUST_00152,North,Quang Ninh,Organic Search,2023-06-01
+CUST_00153,South,Can Tho,Social Ads,2023-01-10
+CUST_00154,Central,Hue,Organic Search,2023-07-23
+CUST_00155,South,Ho Chi Minh City,Organic Search,2022-12-30
+CUST_00156,Central,Hue,Direct,2023-01-14
+CUST_00157,South,Ho Chi Minh City,Direct,2022-06-30
+CUST_00158,Central,Hue,Direct,2022-10-20
+CUST_00159,Central,Nha Trang,Organic Search,2023-07-04
+CUST_00160,North,Hanoi,Social Ads,2022-07-17
+CUST_00161,South,Ho Chi Minh City,Social Ads,2022-09-29
+CUST_00162,North,Hanoi,Email Marketing,2023-07-25
+CUST_00163,South,Ho Chi Minh City,Direct,2023-09-15
+CUST_00164,South,Ho Chi Minh City,Email Marketing,2023-01-11
+CUST_00165,Central,Da Nang,Organic Search,2023-01-06
+CUST_00166,South,Can Tho,Social Ads,2023-03-02
+CUST_00167,North,Hanoi,Direct,2023-07-21
+CUST_00168,North,Quang Ninh,Social Ads,2023-02-09
+CUST_00169,South,Binh Duong,Social Ads,2022-09-02
+CUST_00170,North,Quang Ninh,Social Ads,2023-01-19
+CUST_00171,South,Can Tho,Email Marketing,2022-10-16
+CUST_00172,Central,Da Nang,Organic Search,2023-06-05
+CUST_00173,South,Binh Duong,Email Marketing,2022-08-17
+CUST_00174,North,Hanoi,Social Ads,2023-04-25
+CUST_00175,South,Can Tho,Social Ads,2022-08-10
+CUST_00176,South,Can Tho,Social Ads,2023-11-07
+CUST_00177,Central,Nha Trang,Organic Search,2023-05-12
+CUST_00178,North,Hai Phong,Email Marketing,2022-08-15
+CUST_00179,North,Quang Ninh,Email Marketing,2023-10-31
+CUST_00180,Central,Nha Trang,Email Marketing,2023-04-06
+CUST_00181,North,Hai Phong,Email Marketing,2023-04-24
+CUST_00182,North,Quang Ninh,Direct,2022-07-05
+CUST_00183,Central,Da Nang,Social Ads,2022-09-10
+CUST_00184,South,Binh Duong,Email Marketing,2023-08-11
+CUST_00185,North,Hanoi,Organic Search,2023-02-08
+CUST_00186,Central,Nha Trang,Direct,2023-04-29
+CUST_00187,South,Can Tho,Social Ads,2023-11-16
+CUST_00188,South,Binh Duong,Direct,2023-01-18
+CUST_00189,Central,Da Nang,Social Ads,2022-12-23
+CUST_00190,South,Can Tho,Social Ads,2023-08-08
+CUST_00191,North,Quang Ninh,Organic Search,2022-07-06
+CUST_00192,South,Ho Chi Minh City,Social Ads,2023-02-01
+CUST_00193,South,Ho Chi Minh City,Social Ads,2023-09-05
+CUST_00194,North,Hanoi,Organic Search,2022-10-02
+CUST_00195,South,Ho Chi Minh City,Organic Search,2022-11-12
+CUST_00196,South,Can Tho,Social Ads,2023-02-11
+CUST_00197,Central,Hue,Organic Search,2022-07-11
+CUST_00198,North,Hanoi,Direct,2022-07-09
+CUST_00199,South,Ho Chi Minh City,Organic Search,2022-10-14
+CUST_00200,South,Ho Chi Minh City,Social Ads,2023-09-28
+CUST_00201,North,Quang Ninh,Organic Search,2022-09-28
+CUST_00202,North,Quang Ninh,Social Ads,2023-06-30
+CUST_00203,Central,Da Nang,Social Ads,2023-01-17
+CUST_00204,South,Ho Chi Minh City,Social Ads,2023-07-16
+CUST_00205,South,Ho Chi Minh City,Social Ads,2022-11-26
+CUST_00206,South,Binh Duong,Social Ads,2023-09-16
+CUST_00207,South,Binh Duong,Organic Search,2022-12-18
+CUST_00208,Central,Nha Trang,Social Ads,2023-08-02
+CUST_00209,South,Ho Chi Minh City,Social Ads,2023-08-23
+CUST_00210,Central,Hue,Direct,2023-01-20
+CUST_00211,Central,Da Nang,Social Ads,2023-05-27
+CUST_00212,Central,Nha Trang,Direct,2022-08-04
+CUST_00213,South,Can Tho,Social Ads,2023-02-24
+CUST_00214,North,Hanoi,Organic Search,2022-12-19
+CUST_00215,Central,Nha Trang,Organic Search,2023-10-29
+CUST_00216,Central,Hue,Organic Search,2023-10-18
+CUST_00217,South,Can Tho,Social Ads,2023-07-29
+CUST_00218,South,Ho Chi Minh City,Direct,2023-10-26
+CUST_00219,North,Hanoi,Direct,2023-11-09
+CUST_00220,South,Binh Duong,Social Ads,2023-07-20
+CUST_00221,South,Ho Chi Minh City,Organic Search,2023-04-17
+CUST_00222,Central,Da Nang,Email Marketing,2022-09-19
+CUST_00223,Central,Nha Trang,Organic Search,2023-08-15
+CUST_00224,North,Hanoi,Social Ads,2022-09-14
+CUST_00225,South,Can Tho,Email Marketing,2022-09-09
+CUST_00226,North,Quang Ninh,Social Ads,2023-09-19
+CUST_00227,South,Can Tho,Organic Search,2022-08-01
+CUST_00228,Central,Hue,Organic Search,2022-08-16
+CUST_00229,Central,Da Nang,Social Ads,2023-03-03
+CUST_00230,South,Can Tho,Organic Search,2023-04-12
+CUST_00231,South,Can Tho,Direct,2022-06-25
+CUST_00232,South,Can Tho,Social Ads,2022-12-22
+CUST_00233,North,Hanoi,Organic Search,2022-09-30
+CUST_00234,Central,Da Nang,Organic Search,2022-11-11
+CUST_00235,North,Quang Ninh,Direct,2022-09-06
+CUST_00236,North,Quang Ninh,Social Ads,2023-06-01
+CUST_00237,Central,Nha Trang,Direct,2023-02-11
+CUST_00238,North,Hanoi,Social Ads,2023-11-01
+CUST_00239,South,Binh Duong,Organic Search,2022-06-05
+CUST_00240,South,Ho Chi Minh City,Social Ads,2023-07-25
+CUST_00241,North,Hai Phong,Social Ads,2023-10-05
+CUST_00242,North,Hanoi,Social Ads,2023-02-18
+CUST_00243,South,Binh Duong,Direct,2023-06-13
+CUST_00244,Central,Da Nang,Email Marketing,2023-01-24
+CUST_00245,Central,Nha Trang,Direct,2023-04-18
+CUST_00246,North,Hanoi,Social Ads,2023-10-04
+CUST_00247,Central,Nha Trang,Social Ads,2023-03-14
+CUST_00248,South,Can Tho,Social Ads,2023-04-09
+CUST_00249,South,Ho Chi Minh City,Organic Search,2023-11-15
+CUST_00250,Central,Da Nang,Direct,2023-02-24
+CUST_00251,Central,Nha Trang,Email Marketing,2022-09-02
+CUST_00252,North,Hanoi,Organic Search,2023-06-04
+CUST_00253,Central,Da Nang,Email Marketing,2023-06-10
+CUST_00254,South,Can Tho,Direct,2022-10-07
+CUST_00255,South,Ho Chi Minh City,Social Ads,2023-06-29
+CUST_00256,Central,Da Nang,Email Marketing,2022-07-05
+CUST_00257,North,Hai Phong,Organic Search,2022-11-20
+CUST_00258,South,Binh Duong,Organic Search,2023-09-05
+CUST_00259,South,Binh Duong,Organic Search,2023-04-30
+CUST_00260,Central,Nha Trang,Social Ads,2023-04-24
+CUST_00261,South,Ho Chi Minh City,Social Ads,2023-05-02
+CUST_00262,North,Hai Phong,Email Marketing,2022-08-29
+CUST_00263,South,Ho Chi Minh City,Organic Search,2023-11-02
+CUST_00264,South,Binh Duong,Organic Search,2022-11-08
+CUST_00265,North,Hai Phong,Social Ads,2023-07-30
+CUST_00266,South,Ho Chi Minh City,Organic Search,2023-11-17
+CUST_00267,South,Binh Duong,Direct,2022-10-09
+CUST_00268,South,Ho Chi Minh City,Social Ads,2023-05-09
+CUST_00269,South,Ho Chi Minh City,Email Marketing,2022-06-23
+CUST_00270,South,Binh Duong,Direct,2023-05-10
+CUST_00271,South,Can Tho,Organic Search,2023-01-25
+CUST_00272,South,Binh Duong,Organic Search,2022-07-09
+CUST_00273,South,Can Tho,Organic Search,2023-05-29
+CUST_00274,Central,Nha Trang,Email Marketing,2023-11-06
+CUST_00275,Central,Hue,Direct,2022-07-15
+CUST_00276,South,Ho Chi Minh City,Social Ads,2023-09-26
+CUST_00277,South,Ho Chi Minh City,Organic Search,2023-08-30
+CUST_00278,Central,Nha Trang,Email Marketing,2023-03-23
+CUST_00279,North,Hanoi,Organic Search,2023-09-30
+CUST_00280,North,Hai Phong,Direct,2022-11-15
+CUST_00281,South,Ho Chi Minh City,Direct,2023-06-24
+CUST_00282,South,Ho Chi Minh City,Organic Search,2023-06-12
+CUST_00283,South,Can Tho,Social Ads,2023-04-10
+CUST_00284,South,Ho Chi Minh City,Organic Search,2023-08-25
+CUST_00285,Central,Hue,Social Ads,2023-09-17
+CUST_00286,South,Binh Duong,Email Marketing,2023-07-30
+CUST_00287,South,Ho Chi Minh City,Direct,2023-04-14
+CUST_00288,South,Ho Chi Minh City,Direct,2023-11-10
+CUST_00289,Central,Da Nang,Social Ads,2023-03-28
+CUST_00290,South,Binh Duong,Organic Search,2023-05-10
+CUST_00291,North,Hai Phong,Direct,2022-09-10
+CUST_00292,South,Can Tho,Social Ads,2022-11-21
+CUST_00293,North,Hanoi,Organic Search,2023-10-02
+CUST_00294,South,Binh Duong,Social Ads,2023-02-24
+CUST_00295,North,Hanoi,Social Ads,2023-03-04
+CUST_00296,North,Quang Ninh,Direct,2023-08-15
+CUST_00297,North,Hanoi,Organic Search,2022-11-24
+CUST_00298,North,Quang Ninh,Email Marketing,2022-10-22
+CUST_00299,North,Hanoi,Social Ads,2022-06-05
+CUST_00300,Central,Da Nang,Organic Search,2022-10-03
+CUST_00301,North,Hai Phong,Organic Search,2023-03-04
+CUST_00302,South,Ho Chi Minh City,Direct,2023-06-27
+CUST_00303,Central,Da Nang,Social Ads,2022-11-25
+CUST_00304,Central,Hue,Social Ads,2023-01-26
+CUST_00305,North,Hanoi,Organic Search,2022-09-28
+CUST_00306,Central,Hue,Direct,2023-08-15
+CUST_00307,South,Binh Duong,Direct,2023-03-11
+CUST_00308,Central,Da Nang,Organic Search,2022-08-17
+CUST_00309,South,Can Tho,Email Marketing,2023-04-26
+CUST_00310,South,Ho Chi Minh City,Organic Search,2022-11-29
+CUST_00311,Central,Hue,Organic Search,2023-09-11
+CUST_00312,South,Ho Chi Minh City,Social Ads,2022-10-23
+CUST_00313,South,Ho Chi Minh City,Direct,2023-09-10
+CUST_00314,South,Ho Chi Minh City,Organic Search,2023-06-12
+CUST_00315,South,Binh Duong,Social Ads,2022-08-13
+CUST_00316,South,Ho Chi Minh City,Organic Search,2023-07-16
+CUST_00317,South,Binh Duong,Social Ads,2023-06-25
+CUST_00318,Central,Nha Trang,Direct,2023-02-02
+CUST_00319,South,Can Tho,Email Marketing,2022-08-26
+CUST_00320,North,Hanoi,Social Ads,2023-02-14
+CUST_00321,North,Quang Ninh,Social Ads,2023-04-25
+CUST_00322,Central,Nha Trang,Social Ads,2022-08-11
+CUST_00323,South,Ho Chi Minh City,Organic Search,2022-12-02
+CUST_00324,Central,Nha Trang,Organic Search,2023-06-14
+CUST_00325,North,Quang Ninh,Email Marketing,2023-03-26
+CUST_00326,Central,Da Nang,Organic Search,2023-11-18
+CUST_00327,North,Hanoi,Direct,2022-09-26
+CUST_00328,Central,Nha Trang,Organic Search,2023-07-26
+CUST_00329,Central,Da Nang,Direct,2023-01-16
+CUST_00330,South,Can Tho,Organic Search,2022-09-29
+CUST_00331,Central,Da Nang,Email Marketing,2023-10-27
+CUST_00332,South,Binh Duong,Direct,2023-05-03
+CUST_00333,Central,Da Nang,Organic Search,2023-03-17
+CUST_00334,North,Hanoi,Direct,2022-11-07
+CUST_00335,South,Ho Chi Minh City,Social Ads,2023-09-19
+CUST_00336,Central,Da Nang,Organic Search,2022-06-17
+CUST_00337,South,Can Tho,Organic Search,2022-08-02
+CUST_00338,Central,Da Nang,Direct,2022-09-06
+CUST_00339,South,Binh Duong,Direct,2023-05-19
+CUST_00340,North,Hai Phong,Organic Search,2022-07-26
+CUST_00341,South,Ho Chi Minh City,Email Marketing,2023-08-05
+CUST_00342,North,Quang Ninh,Organic Search,2022-09-14
+CUST_00343,North,Hai Phong,Organic Search,2023-06-01
+CUST_00344,Central,Nha Trang,Social Ads,2023-08-04
+CUST_00345,North,Hanoi,Organic Search,2023-09-18
+CUST_00346,North,Quang Ninh,Organic Search,2022-11-06
+CUST_00347,North,Hai Phong,Social Ads,2022-07-11
+CUST_00348,South,Binh Duong,Organic Search,2023-07-14
+CUST_00349,Central,Hue,Organic Search,2023-01-29
+CUST_00350,South,Binh Duong,Direct,2023-10-26
+CUST_00351,Central,Hue,Social Ads,2022-09-10
+CUST_00352,South,Ho Chi Minh City,Direct,2023-04-07
+CUST_00353,Central,Da Nang,Social Ads,2022-08-04
+CUST_00354,Central,Nha Trang,Social Ads,2023-02-18
+CUST_00355,Central,Nha Trang,Organic Search,2022-06-01
+CUST_00356,Central,Hue,Direct,2023-07-11
+CUST_00357,North,Quang Ninh,Organic Search,2023-04-23
+CUST_00358,North,Hanoi,Organic Search,2022-07-23
+CUST_00359,Central,Da Nang,Direct,2023-02-25
+CUST_00360,Central,Hue,Direct,2023-01-18
+CUST_00361,North,Hai Phong,Social Ads,2023-05-30
+CUST_00362,South,Binh Duong,Organic Search,2023-02-25
+CUST_00363,South,Binh Duong,Organic Search,2023-02-03
+CUST_00364,South,Ho Chi Minh City,Social Ads,2023-08-23
+CUST_00365,Central,Nha Trang,Direct,2023-03-08
+CUST_00366,South,Can Tho,Social Ads,2023-08-14
+CUST_00367,North,Quang Ninh,Organic Search,2023-09-22
+CUST_00368,Central,Da Nang,Organic Search,2023-09-02
+CUST_00369,South,Ho Chi Minh City,Social Ads,2023-10-29
+CUST_00370,North,Hanoi,Direct,2023-06-12
+CUST_00371,North,Quang Ninh,Organic Search,2023-03-31
+CUST_00372,South,Ho Chi Minh City,Organic Search,2023-03-14
+CUST_00373,South,Binh Duong,Organic Search,2022-09-19
+CUST_00374,South,Binh Duong,Organic Search,2023-08-22
+CUST_00375,South,Ho Chi Minh City,Social Ads,2023-06-10
+CUST_00376,South,Binh Duong,Organic Search,2023-09-15
+CUST_00377,North,Hanoi,Social Ads,2023-06-14
+CUST_00378,Central,Da Nang,Direct,2023-02-15
+CUST_00379,South,Can Tho,Email Marketing,2022-11-07
+CUST_00380,Central,Da Nang,Email Marketing,2023-11-15
+CUST_00381,Central,Da Nang,Organic Search,2023-07-02
+CUST_00382,North,Hanoi,Organic Search,2023-09-16
+CUST_00383,North,Hai Phong,Organic Search,2023-04-12
+CUST_00384,Central,Da Nang,Direct,2023-03-03
+CUST_00385,South,Ho Chi Minh City,Organic Search,2022-06-19
+CUST_00386,North,Hai Phong,Social Ads,2022-07-08
+CUST_00387,Central,Hue,Organic Search,2023-06-17
+CUST_00388,North,Quang Ninh,Organic Search,2022-09-30
+CUST_00389,South,Ho Chi Minh City,Direct,2022-07-15
+CUST_00390,North,Hai Phong,Direct,2023-07-25
+CUST_00391,Central,Nha Trang,Social Ads,2023-05-02
+CUST_00392,South,Can Tho,Email Marketing,2022-07-31
+CUST_00393,Central,Da Nang,Organic Search,2023-02-25
+CUST_00394,Central,Hue,Organic Search,2023-02-09
+CUST_00395,South,Can Tho,Social Ads,2022-06-03
+CUST_00396,Central,Da Nang,Direct,2023-04-23
+CUST_00397,North,Hai Phong,Social Ads,2023-01-01
+CUST_00398,South,Ho Chi Minh City,Organic Search,2023-09-18
+CUST_00399,Central,Hue,Email Marketing,2022-08-02
+CUST_00400,Central,Nha Trang,Organic Search,2023-09-01
+CUST_00401,South,Can Tho,Social Ads,2022-06-04
+CUST_00402,North,Quang Ninh,Social Ads,2023-07-18
+CUST_00403,North,Hanoi,Email Marketing,2023-07-28
+CUST_00404,South,Binh Duong,Direct,2023-01-07
+CUST_00405,North,Quang Ninh,Email Marketing,2022-10-30
+CUST_00406,North,Quang Ninh,Organic Search,2022-08-16
+CUST_00407,South,Binh Duong,Social Ads,2022-12-01
+CUST_00408,North,Hai Phong,Direct,2023-05-28
+CUST_00409,South,Can Tho,Social Ads,2023-06-27
+CUST_00410,North,Quang Ninh,Social Ads,2022-09-06
+CUST_00411,Central,Nha Trang,Email Marketing,2022-06-07
+CUST_00412,Central,Hue,Organic Search,2023-03-31
+CUST_00413,South,Ho Chi Minh City,Social Ads,2023-04-10
+CUST_00414,North,Hanoi,Email Marketing,2023-11-12
+CUST_00415,South,Ho Chi Minh City,Email Marketing,2023-07-17
+CUST_00416,South,Ho Chi Minh City,Email Marketing,2023-03-25
+CUST_00417,South,Ho Chi Minh City,Email Marketing,2023-04-16
+CUST_00418,North,Hanoi,Organic Search,2023-05-15
+CUST_00419,South,Binh Duong,Email Marketing,2023-01-30
+CUST_00420,North,Hanoi,Social Ads,2023-06-01
+CUST_00421,Central,Hue,Direct,2022-09-14
+CUST_00422,South,Can Tho,Social Ads,2023-08-23
+CUST_00423,South,Ho Chi Minh City,Direct,2023-09-09
+CUST_00424,South,Binh Duong,Social Ads,2023-01-21
+CUST_00425,Central,Nha Trang,Direct,2023-02-02
+CUST_00426,North,Quang Ninh,Organic Search,2023-02-24
+CUST_00427,South,Binh Duong,Organic Search,2023-08-16
+CUST_00428,North,Hai Phong,Social Ads,2022-09-04
+CUST_00429,South,Binh Duong,Organic Search,2022-12-02
+CUST_00430,North,Hanoi,Direct,2023-04-28
+CUST_00431,North,Quang Ninh,Organic Search,2023-06-10
+CUST_00432,North,Quang Ninh,Social Ads,2022-11-07
+CUST_00433,Central,Da Nang,Organic Search,2022-08-03
+CUST_00434,North,Hai Phong,Organic Search,2023-03-02
+CUST_00435,South,Can Tho,Social Ads,2023-05-11
+CUST_00436,South,Ho Chi Minh City,Organic Search,2023-07-19
+CUST_00437,South,Binh Duong,Organic Search,2022-06-02
+CUST_00438,Central,Da Nang,Organic Search,2022-06-10
+CUST_00439,Central,Da Nang,Organic Search,2022-12-26
+CUST_00440,Central,Da Nang,Social Ads,2023-04-01
+CUST_00441,North,Quang Ninh,Organic Search,2022-06-02
+CUST_00442,South,Ho Chi Minh City,Social Ads,2022-09-02
+CUST_00443,Central,Hue,Direct,2023-01-13
+CUST_00444,South,Binh Duong,Social Ads,2022-10-29
+CUST_00445,South,Ho Chi Minh City,Social Ads,2023-06-19
+CUST_00446,Central,Nha Trang,Organic Search,2022-06-19
+CUST_00447,North,Hanoi,Email Marketing,2023-09-23
+CUST_00448,Central,Nha Trang,Social Ads,2022-08-31
+CUST_00449,South,Ho Chi Minh City,Organic Search,2023-01-24
+CUST_00450,Central,Da Nang,Email Marketing,2023-11-15
+CUST_00451,South,Binh Duong,Direct,2023-05-24
+CUST_00452,North,Quang Ninh,Social Ads,2023-11-22
+CUST_00453,Central,Nha Trang,Email Marketing,2022-06-11
+CUST_00454,South,Binh Duong,Organic Search,2023-06-24
+CUST_00455,South,Can Tho,Direct,2022-07-11
+CUST_00456,South,Ho Chi Minh City,Direct,2023-04-27
+CUST_00457,North,Hanoi,Social Ads,2022-11-24
+CUST_00458,Central,Hue,Organic Search,2023-07-25
+CUST_00459,North,Hai Phong,Organic Search,2022-08-07
+CUST_00460,Central,Hue,Email Marketing,2023-09-28
+CUST_00461,Central,Da Nang,Organic Search,2023-02-15
+CUST_00462,South,Can Tho,Organic Search,2023-03-08
+CUST_00463,North,Hanoi,Direct,2023-04-05
+CUST_00464,South,Ho Chi Minh City,Direct,2022-06-20
+CUST_00465,Central,Da Nang,Organic Search,2022-11-15
+CUST_00466,Central,Hue,Direct,2023-06-19
+CUST_00467,Central,Hue,Social Ads,2023-11-01
+CUST_00468,North,Hanoi,Direct,2023-11-14
+CUST_00469,South,Can Tho,Organic Search,2023-03-17
+CUST_00470,Central,Da Nang,Organic Search,2022-10-18
+CUST_00471,South,Ho Chi Minh City,Social Ads,2023-02-13
+CUST_00472,Central,Da Nang,Organic Search,2023-02-06
+CUST_00473,South,Can Tho,Social Ads,2023-01-01
+CUST_00474,South,Binh Duong,Organic Search,2022-12-13
+CUST_00475,South,Ho Chi Minh City,Direct,2023-09-12
+CUST_00476,South,Ho Chi Minh City,Email Marketing,2022-12-28
+CUST_00477,Central,Da Nang,Direct,2022-06-16
+CUST_00478,Central,Hue,Email Marketing,2023-06-25
+CUST_00479,Central,Nha Trang,Email Marketing,2023-05-26
+CUST_00480,South,Ho Chi Minh City,Social Ads,2022-12-22
+CUST_00481,South,Can Tho,Social Ads,2023-05-07
+CUST_00482,South,Binh Duong,Email Marketing,2023-10-22
+CUST_00483,Central,Nha Trang,Email Marketing,2023-10-13
+CUST_00484,South,Can Tho,Email Marketing,2023-08-01
+CUST_00485,South,Binh Duong,Direct,2023-04-12
+CUST_00486,South,Binh Duong,Organic Search,2022-06-15
+CUST_00487,Central,Nha Trang,Email Marketing,2023-03-04
+CUST_00488,South,Ho Chi Minh City,Email Marketing,2023-08-17
+CUST_00489,Central,Da Nang,Direct,2023-08-31
+CUST_00490,Central,Da Nang,Email Marketing,2023-07-23
+CUST_00491,Central,Nha Trang,Social Ads,2023-11-15
+CUST_00492,Central,Hue,Email Marketing,2023-03-06
+CUST_00493,Central,Da Nang,Organic Search,2022-07-30
+CUST_00494,South,Can Tho,Email Marketing,2023-02-24
+CUST_00495,North,Hanoi,Organic Search,2022-11-20
+CUST_00496,Central,Nha Trang,Organic Search,2023-08-26
+CUST_00497,Central,Hue,Organic Search,2023-07-25
+CUST_00498,Central,Nha Trang,Social Ads,2023-01-16
+CUST_00499,South,Ho Chi Minh City,Organic Search,2022-12-27
+CUST_00500,Central,Hue,Email Marketing,2022-08-26
+CUST_00501,Central,Da Nang,Social Ads,2022-06-24
+CUST_00502,North,Quang Ninh,Email Marketing,2022-11-16
+CUST_00503,North,Hai Phong,Organic Search,2022-10-09
+CUST_00504,Central,Hue,Organic Search,2022-10-22
+CUST_00505,Central,Hue,Direct,2023-11-22
+CUST_00506,North,Hanoi,Direct,2023-06-03
+CUST_00507,South,Binh Duong,Social Ads,2023-03-25
+CUST_00508,North,Hai Phong,Direct,2022-09-05
+CUST_00509,Central,Nha Trang,Direct,2023-08-29
+CUST_00510,South,Ho Chi Minh City,Social Ads,2023-05-15
+CUST_00511,South,Ho Chi Minh City,Email Marketing,2023-03-05
+CUST_00512,North,Quang Ninh,Direct,2023-02-07
+CUST_00513,South,Ho Chi Minh City,Direct,2023-03-26
+CUST_00514,South,Ho Chi Minh City,Social Ads,2023-08-28
+CUST_00515,South,Binh Duong,Organic Search,2023-06-24
+CUST_00516,South,Ho Chi Minh City,Organic Search,2023-02-17
+CUST_00517,South,Ho Chi Minh City,Direct,2023-05-27
+CUST_00518,Central,Hue,Direct,2023-10-16
+CUST_00519,South,Ho Chi Minh City,Organic Search,2022-11-24
+CUST_00520,North,Hanoi,Social Ads,2023-09-30
+CUST_00521,North,Hanoi,Organic Search,2023-04-24
+CUST_00522,South,Ho Chi Minh City,Organic Search,2022-09-09
+CUST_00523,South,Ho Chi Minh City,Email Marketing,2023-11-05
+CUST_00524,Central,Nha Trang,Social Ads,2023-06-06
+CUST_00525,South,Ho Chi Minh City,Organic Search,2022-12-26
+CUST_00526,South,Ho Chi Minh City,Social Ads,2022-09-24
+CUST_00527,North,Hanoi,Social Ads,2023-10-08
+CUST_00528,North,Hai Phong,Direct,2023-08-19
+CUST_00529,North,Quang Ninh,Email Marketing,2022-06-25
+CUST_00530,South,Can Tho,Social Ads,2023-05-10
+CUST_00531,Central,Da Nang,Social Ads,2022-08-01
+CUST_00532,Central,Da Nang,Social Ads,2022-11-06
+CUST_00533,South,Can Tho,Social Ads,2023-04-03
+CUST_00534,Central,Da Nang,Organic Search,2022-10-13
+CUST_00535,South,Binh Duong,Organic Search,2023-03-04
+CUST_00536,South,Binh Duong,Email Marketing,2023-01-18
+CUST_00537,Central,Hue,Social Ads,2023-04-11
+CUST_00538,South,Binh Duong,Social Ads,2023-08-07
+CUST_00539,South,Ho Chi Minh City,Organic Search,2022-08-23
+CUST_00540,North,Hanoi,Direct,2023-08-04
+CUST_00541,North,Quang Ninh,Organic Search,2022-09-29
+CUST_00542,Central,Nha Trang,Social Ads,2022-06-19
+CUST_00543,North,Hanoi,Direct,2023-01-28
+CUST_00544,North,Hai Phong,Social Ads,2022-11-11
+CUST_00545,South,Ho Chi Minh City,Email Marketing,2022-09-08
+CUST_00546,Central,Hue,Organic Search,2023-01-15
+CUST_00547,South,Binh Duong,Direct,2023-09-13
+CUST_00548,South,Binh Duong,Email Marketing,2023-04-13
+CUST_00549,North,Hai Phong,Social Ads,2023-06-29
+CUST_00550,Central,Nha Trang,Direct,2022-08-20
+CUST_00551,Central,Hue,Social Ads,2022-07-11
+CUST_00552,South,Binh Duong,Direct,2022-11-29
+CUST_00553,South,Ho Chi Minh City,Email Marketing,2023-07-24
+CUST_00554,North,Hai Phong,Direct,2023-09-22
+CUST_00555,South,Can Tho,Email Marketing,2022-07-25
+CUST_00556,South,Can Tho,Social Ads,2023-02-13
+CUST_00557,South,Ho Chi Minh City,Social Ads,2023-01-01
+CUST_00558,Central,Da Nang,Organic Search,2023-07-07
+CUST_00559,Central,Nha Trang,Direct,2022-09-19
+CUST_00560,Central,Da Nang,Email Marketing,2023-02-17
+CUST_00561,South,Can Tho,Social Ads,2023-09-02
+CUST_00562,South,Can Tho,Organic Search,2023-02-07
+CUST_00563,North,Hai Phong,Social Ads,2023-07-27
+CUST_00564,Central,Da Nang,Direct,2023-05-02
+CUST_00565,Central,Da Nang,Email Marketing,2023-04-19
+CUST_00566,Central,Da Nang,Organic Search,2022-10-19
+CUST_00567,North,Hanoi,Organic Search,2023-11-18
+CUST_00568,South,Ho Chi Minh City,Social Ads,2022-10-13
+CUST_00569,South,Ho Chi Minh City,Organic Search,2023-10-16
+CUST_00570,Central,Da Nang,Email Marketing,2023-11-17
+CUST_00571,South,Binh Duong,Social Ads,2023-03-04
+CUST_00572,North,Hai Phong,Social Ads,2023-09-13
+CUST_00573,Central,Da Nang,Organic Search,2023-06-22
+CUST_00574,North,Hai Phong,Social Ads,2023-07-04
+CUST_00575,North,Hanoi,Email Marketing,2022-07-07
+CUST_00576,Central,Hue,Social Ads,2022-08-14
+CUST_00577,North,Hanoi,Organic Search,2022-07-08
+CUST_00578,Central,Da Nang,Organic Search,2022-06-17
+CUST_00579,North,Hanoi,Email Marketing,2023-08-26
+CUST_00580,South,Can Tho,Email Marketing,2022-09-03
+CUST_00581,Central,Hue,Organic Search,2022-06-04
+CUST_00582,Central,Hue,Social Ads,2023-10-20
+CUST_00583,South,Can Tho,Organic Search,2022-10-29
+CUST_00584,South,Binh Duong,Social Ads,2023-08-15
+CUST_00585,North,Quang Ninh,Organic Search,2023-11-01
+CUST_00586,Central,Hue,Direct,2023-03-10
+CUST_00587,South,Can Tho,Email Marketing,2023-10-14
+CUST_00588,South,Can Tho,Organic Search,2023-11-06
+CUST_00589,South,Ho Chi Minh City,Social Ads,2022-08-17
+CUST_00590,South,Can Tho,Organic Search,2022-08-19
+CUST_00591,North,Hanoi,Organic Search,2022-12-17
+CUST_00592,Central,Nha Trang,Organic Search,2023-03-29
+CUST_00593,South,Can Tho,Organic Search,2023-07-30
+CUST_00594,Central,Nha Trang,Email Marketing,2022-09-07
+CUST_00595,South,Binh Duong,Organic Search,2022-09-13
+CUST_00596,South,Can Tho,Email Marketing,2022-11-13
+CUST_00597,Central,Nha Trang,Organic Search,2022-10-25
+CUST_00598,Central,Hue,Social Ads,2023-10-21
+CUST_00599,North,Hanoi,Social Ads,2022-12-31
+CUST_00600,Central,Da Nang,Email Marketing,2023-09-12
+CUST_00601,Central,Da Nang,Organic Search,2022-07-01
+CUST_00602,North,Quang Ninh,Organic Search,2022-07-25
+CUST_00603,North,Hai Phong,Direct,2023-08-08
+CUST_00604,Central,Da Nang,Direct,2022-10-13
+CUST_00605,North,Hai Phong,Direct,2022-07-15
+CUST_00606,North,Hanoi,Organic Search,2023-04-18
+CUST_00607,North,Quang Ninh,Organic Search,2022-08-19
+CUST_00608,South,Binh Duong,Direct,2022-07-04
+CUST_00609,Central,Da Nang,Social Ads,2023-01-06
+CUST_00610,Central,Nha Trang,Social Ads,2023-03-25
+CUST_00611,Central,Hue,Organic Search,2023-03-12
+CUST_00612,Central,Da Nang,Organic Search,2023-04-12
+CUST_00613,North,Quang Ninh,Email Marketing,2022-06-13
+CUST_00614,North,Hanoi,Direct,2022-11-05
+CUST_00615,South,Ho Chi Minh City,Organic Search,2022-12-03
+CUST_00616,Central,Da Nang,Email Marketing,2022-11-06
+CUST_00617,Central,Hue,Social Ads,2023-03-29
+CUST_00618,South,Can Tho,Organic Search,2022-10-02
+CUST_00619,South,Ho Chi Minh City,Social Ads,2023-05-08
+CUST_00620,South,Ho Chi Minh City,Direct,2023-10-19
+CUST_00621,North,Hanoi,Social Ads,2023-05-23
+CUST_00622,Central,Nha Trang,Social Ads,2022-12-27
+CUST_00623,North,Quang Ninh,Direct,2023-01-21
+CUST_00624,Central,Nha Trang,Organic Search,2023-04-13
+CUST_00625,North,Hai Phong,Email Marketing,2023-06-26
+CUST_00626,South,Can Tho,Social Ads,2022-11-10
+CUST_00627,North,Quang Ninh,Social Ads,2022-06-21
+CUST_00628,South,Can Tho,Direct,2023-06-15
+CUST_00629,Central,Hue,Social Ads,2023-05-24
+CUST_00630,North,Hanoi,Social Ads,2022-07-25
+CUST_00631,North,Hai Phong,Social Ads,2023-05-05
+CUST_00632,North,Hanoi,Email Marketing,2022-07-09
+CUST_00633,South,Ho Chi Minh City,Direct,2023-05-14
+CUST_00634,South,Binh Duong,Direct,2023-07-07
+CUST_00635,South,Binh Duong,Organic Search,2022-06-09
+CUST_00636,South,Ho Chi Minh City,Social Ads,2023-06-28
+CUST_00637,Central,Da Nang,Social Ads,2022-08-05
+CUST_00638,Central,Da Nang,Organic Search,2022-10-22
+CUST_00639,North,Quang Ninh,Direct,2023-06-16
+CUST_00640,North,Hanoi,Organic Search,2022-12-09
+CUST_00641,Central,Da Nang,Organic Search,2023-11-10
+CUST_00642,North,Hanoi,Organic Search,2023-10-30
+CUST_00643,South,Binh Duong,Organic Search,2023-11-15
+CUST_00644,South,Can Tho,Organic Search,2022-07-27
+CUST_00645,Central,Nha Trang,Social Ads,2022-09-04
+CUST_00646,North,Quang Ninh,Social Ads,2022-09-07
+CUST_00647,South,Ho Chi Minh City,Organic Search,2023-04-13
+CUST_00648,Central,Nha Trang,Organic Search,2023-01-19
+CUST_00649,Central,Hue,Direct,2023-07-08
+CUST_00650,South,Can Tho,Organic Search,2022-10-31
+CUST_00651,South,Ho Chi Minh City,Social Ads,2022-09-16
+CUST_00652,North,Quang Ninh,Social Ads,2023-05-17
+CUST_00653,Central,Nha Trang,Social Ads,2023-04-30
+CUST_00654,South,Can Tho,Email Marketing,2023-06-08
+CUST_00655,North,Hanoi,Social Ads,2022-11-16
+CUST_00656,South,Binh Duong,Email Marketing,2023-03-12
+CUST_00657,North,Quang Ninh,Email Marketing,2023-10-15
+CUST_00658,South,Can Tho,Organic Search,2023-04-27
+CUST_00659,Central,Hue,Organic Search,2023-10-17
+CUST_00660,South,Ho Chi Minh City,Organic Search,2023-01-21
+CUST_00661,South,Ho Chi Minh City,Social Ads,2022-06-25
+CUST_00662,North,Quang Ninh,Social Ads,2023-07-16
+CUST_00663,South,Can Tho,Organic Search,2023-02-04
+CUST_00664,South,Ho Chi Minh City,Organic Search,2022-06-23
+CUST_00665,South,Binh Duong,Social Ads,2022-08-14
+CUST_00666,Central,Da Nang,Direct,2022-11-16
+CUST_00667,North,Hanoi,Direct,2022-09-12
+CUST_00668,North,Hanoi,Email Marketing,2023-06-05
+CUST_00669,South,Can Tho,Organic Search,2023-04-27
+CUST_00670,South,Can Tho,Social Ads,2022-11-26
+CUST_00671,South,Ho Chi Minh City,Email Marketing,2022-07-16
+CUST_00672,Central,Hue,Direct,2022-07-13
+CUST_00673,North,Hai Phong,Social Ads,2023-10-24
+CUST_00674,Central,Hue,Social Ads,2022-12-04
+CUST_00675,Central,Hue,Organic Search,2022-07-28
+CUST_00676,South,Binh Duong,Email Marketing,2023-06-20
+CUST_00677,North,Quang Ninh,Social Ads,2023-09-13
+CUST_00678,Central,Da Nang,Social Ads,2022-08-05
+CUST_00679,South,Binh Duong,Social Ads,2023-10-24
+CUST_00680,South,Can Tho,Social Ads,2023-06-27
+CUST_00681,South,Ho Chi Minh City,Organic Search,2022-10-15
+CUST_00682,South,Can Tho,Direct,2023-07-24
+CUST_00683,South,Binh Duong,Social Ads,2023-01-13
+CUST_00684,Central,Nha Trang,Organic Search,2023-05-10
+CUST_00685,Central,Hue,Social Ads,2022-08-08
+CUST_00686,South,Ho Chi Minh City,Email Marketing,2022-10-10
+CUST_00687,Central,Da Nang,Social Ads,2023-07-23
+CUST_00688,North,Hanoi,Social Ads,2023-08-09
+CUST_00689,North,Quang Ninh,Social Ads,2022-06-06
+CUST_00690,Central,Hue,Direct,2022-09-24
+CUST_00691,South,Can Tho,Direct,2023-04-25
+CUST_00692,North,Quang Ninh,Email Marketing,2023-10-03
+CUST_00693,South,Binh Duong,Organic Search,2023-05-31
+CUST_00694,South,Binh Duong,Email Marketing,2023-06-17
+CUST_00695,North,Hanoi,Email Marketing,2022-12-27
+CUST_00696,Central,Hue,Social Ads,2022-06-30
+CUST_00697,Central,Nha Trang,Social Ads,2023-07-19
+CUST_00698,Central,Nha Trang,Organic Search,2023-08-06
+CUST_00699,Central,Da Nang,Social Ads,2023-01-26
+CUST_00700,South,Can Tho,Organic Search,2023-03-01
+CUST_00701,South,Binh Duong,Organic Search,2022-10-05
+CUST_00702,South,Ho Chi Minh City,Email Marketing,2023-01-31
+CUST_00703,South,Can Tho,Organic Search,2022-10-09
+CUST_00704,North,Hanoi,Social Ads,2023-01-14
+CUST_00705,South,Binh Duong,Organic Search,2022-08-12
+CUST_00706,Central,Da Nang,Social Ads,2023-04-24
+CUST_00707,North,Hanoi,Social Ads,2022-10-12
+CUST_00708,North,Hanoi,Organic Search,2023-06-27
+CUST_00709,Central,Da Nang,Social Ads,2023-03-07
+CUST_00710,Central,Hue,Email Marketing,2023-09-27
+CUST_00711,North,Hanoi,Social Ads,2022-09-28
+CUST_00712,Central,Hue,Email Marketing,2022-10-26
+CUST_00713,North,Hai Phong,Direct,2022-10-10
+CUST_00714,North,Hai Phong,Social Ads,2023-05-07
+CUST_00715,North,Quang Ninh,Organic Search,2022-07-28
+CUST_00716,South,Can Tho,Organic Search,2023-06-06
+CUST_00717,Central,Hue,Email Marketing,2023-08-17
+CUST_00718,South,Binh Duong,Social Ads,2023-05-31
+CUST_00719,Central,Da Nang,Social Ads,2022-08-12
+CUST_00720,North,Quang Ninh,Direct,2023-02-22
+CUST_00721,Central,Nha Trang,Organic Search,2023-03-16
+CUST_00722,Central,Da Nang,Direct,2022-12-29
+CUST_00723,South,Ho Chi Minh City,Organic Search,2023-02-07
+CUST_00724,North,Hai Phong,Email Marketing,2023-07-17
+CUST_00725,South,Ho Chi Minh City,Organic Search,2023-08-25
+CUST_00726,South,Can Tho,Organic Search,2022-11-10
+CUST_00727,South,Binh Duong,Direct,2022-11-26
+CUST_00728,South,Can Tho,Organic Search,2022-09-21
+CUST_00729,Central,Da Nang,Email Marketing,2023-01-03
+CUST_00730,Central,Da Nang,Direct,2023-03-22
+CUST_00731,South,Binh Duong,Organic Search,2023-06-21
+CUST_00732,South,Ho Chi Minh City,Organic Search,2022-10-23
+CUST_00733,South,Can Tho,Email Marketing,2022-09-25
+CUST_00734,South,Binh Duong,Social Ads,2022-06-18
+CUST_00735,South,Ho Chi Minh City,Email Marketing,2022-07-21
+CUST_00736,Central,Hue,Organic Search,2022-06-28
+CUST_00737,South,Can Tho,Email Marketing,2022-09-20
+CUST_00738,South,Ho Chi Minh City,Social Ads,2023-06-11
+CUST_00739,South,Can Tho,Direct,2023-07-24
+CUST_00740,South,Can Tho,Social Ads,2023-11-08
+CUST_00741,South,Ho Chi Minh City,Organic Search,2023-03-22
+CUST_00742,South,Binh Duong,Email Marketing,2023-02-01
+CUST_00743,North,Hai Phong,Email Marketing,2023-09-29
+CUST_00744,South,Ho Chi Minh City,Social Ads,2022-08-19
+CUST_00745,Central,Nha Trang,Email Marketing,2023-05-07
+CUST_00746,Central,Nha Trang,Organic Search,2023-08-16
+CUST_00747,South,Ho Chi Minh City,Organic Search,2023-02-27
+CUST_00748,Central,Da Nang,Organic Search,2022-10-20
+CUST_00749,North,Hai Phong,Social Ads,2023-05-02
+CUST_00750,North,Hai Phong,Organic Search,2023-11-20
+CUST_00751,South,Binh Duong,Social Ads,2022-10-06
+CUST_00752,South,Can Tho,Organic Search,2023-04-01
+CUST_00753,South,Can Tho,Direct,2022-06-28
+CUST_00754,Central,Da Nang,Direct,2022-10-04
+CUST_00755,Central,Hue,Direct,2023-07-20
+CUST_00756,South,Binh Duong,Organic Search,2023-02-23
+CUST_00757,South,Can Tho,Direct,2022-09-16
+CUST_00758,North,Hai Phong,Organic Search,2022-11-29
+CUST_00759,South,Ho Chi Minh City,Direct,2022-08-05
+CUST_00760,Central,Nha Trang,Social Ads,2023-07-26
+CUST_00761,Central,Da Nang,Social Ads,2023-10-23
+CUST_00762,South,Ho Chi Minh City,Organic Search,2022-07-28
+CUST_00763,South,Ho Chi Minh City,Direct,2022-10-07
+CUST_00764,South,Binh Duong,Email Marketing,2023-09-06
+CUST_00765,North,Hai Phong,Direct,2023-09-18
+CUST_00766,South,Binh Duong,Email Marketing,2023-07-20
+CUST_00767,South,Can Tho,Email Marketing,2023-06-22
+CUST_00768,South,Can Tho,Organic Search,2023-09-09
+CUST_00769,South,Can Tho,Direct,2022-12-19
+CUST_00770,Central,Da Nang,Organic Search,2023-09-27
+CUST_00771,South,Can Tho,Social Ads,2023-09-22
+CUST_00772,Central,Nha Trang,Organic Search,2022-10-03
+CUST_00773,Central,Nha Trang,Email Marketing,2022-07-10
+CUST_00774,North,Hai Phong,Direct,2023-03-09
+CUST_00775,South,Binh Duong,Organic Search,2023-07-15
+CUST_00776,North,Quang Ninh,Social Ads,2023-09-02
+CUST_00777,Central,Hue,Social Ads,2022-08-16
+CUST_00778,South,Can Tho,Direct,2022-12-21
+CUST_00779,North,Hanoi,Email Marketing,2023-07-20
+CUST_00780,North,Hanoi,Organic Search,2022-07-03
+CUST_00781,South,Binh Duong,Social Ads,2023-06-26
+CUST_00782,North,Hanoi,Social Ads,2022-11-05
+CUST_00783,Central,Hue,Social Ads,2022-06-13
+CUST_00784,Central,Nha Trang,Social Ads,2022-10-09
+CUST_00785,North,Hanoi,Organic Search,2023-07-06
+CUST_00786,South,Binh Duong,Organic Search,2023-09-13
+CUST_00787,North,Hai Phong,Social Ads,2022-07-14
+CUST_00788,South,Ho Chi Minh City,Email Marketing,2023-02-06
+CUST_00789,North,Hanoi,Organic Search,2022-09-17
+CUST_00790,Central,Nha Trang,Organic Search,2023-06-05
+CUST_00791,South,Binh Duong,Direct,2023-07-27
+CUST_00792,South,Binh Duong,Email Marketing,2023-11-02
+CUST_00793,South,Binh Duong,Social Ads,2022-12-09
+CUST_00794,South,Ho Chi Minh City,Organic Search,2022-11-09
+CUST_00795,South,Binh Duong,Direct,2022-11-15
+CUST_00796,South,Ho Chi Minh City,Social Ads,2023-07-17
+CUST_00797,South,Ho Chi Minh City,Direct,2023-01-27
+CUST_00798,South,Binh Duong,Organic Search,2022-06-13
+CUST_00799,Central,Hue,Organic Search,2023-10-25
+CUST_00800,Central,Hue,Organic Search,2022-07-27
+CUST_00801,Central,Nha Trang,Direct,2023-10-15
+CUST_00802,South,Ho Chi Minh City,Social Ads,2022-08-27
+CUST_00803,North,Hai Phong,Organic Search,2023-03-18
+CUST_00804,Central,Nha Trang,Social Ads,2022-11-16
+CUST_00805,South,Can Tho,Direct,2023-06-06
+CUST_00806,South,Can Tho,Organic Search,2023-01-04
+CUST_00807,Central,Hue,Direct,2022-12-16
+CUST_00808,South,Binh Duong,Direct,2023-02-13
+CUST_00809,Central,Da Nang,Social Ads,2023-11-07
+CUST_00810,North,Quang Ninh,Email Marketing,2022-10-11
+CUST_00811,South,Binh Duong,Email Marketing,2022-09-27
+CUST_00812,South,Binh Duong,Organic Search,2022-07-06
+CUST_00813,North,Hai Phong,Organic Search,2023-07-04
+CUST_00814,Central,Hue,Organic Search,2023-06-01
+CUST_00815,South,Can Tho,Organic Search,2023-04-25
+CUST_00816,North,Hanoi,Social Ads,2022-06-13
+CUST_00817,North,Quang Ninh,Email Marketing,2023-08-01
+CUST_00818,Central,Hue,Email Marketing,2023-08-12
+CUST_00819,Central,Nha Trang,Organic Search,2023-10-24
+CUST_00820,South,Ho Chi Minh City,Social Ads,2023-10-15
+CUST_00821,South,Binh Duong,Organic Search,2022-10-21
+CUST_00822,Central,Hue,Social Ads,2023-06-19
+CUST_00823,South,Binh Duong,Organic Search,2023-01-04
+CUST_00824,Central,Da Nang,Email Marketing,2023-04-18
+CUST_00825,North,Hai Phong,Email Marketing,2022-11-27
+CUST_00826,South,Can Tho,Organic Search,2023-05-21
+CUST_00827,Central,Hue,Direct,2023-10-28
+CUST_00828,South,Ho Chi Minh City,Social Ads,2023-05-19
+CUST_00829,North,Hai Phong,Direct,2023-10-11
+CUST_00830,South,Ho Chi Minh City,Social Ads,2023-10-17
+CUST_00831,Central,Hue,Organic Search,2022-08-04
+CUST_00832,Central,Da Nang,Social Ads,2023-11-03
+CUST_00833,South,Can Tho,Organic Search,2023-08-16
+CUST_00834,Central,Hue,Social Ads,2023-01-17
+CUST_00835,Central,Da Nang,Organic Search,2023-04-21
+CUST_00836,Central,Nha Trang,Direct,2023-04-30
+CUST_00837,North,Quang Ninh,Direct,2023-07-30
+CUST_00838,North,Hanoi,Organic Search,2023-08-08
+CUST_00839,South,Ho Chi Minh City,Social Ads,2022-07-26
+CUST_00840,Central,Nha Trang,Direct,2022-06-01
+CUST_00841,South,Ho Chi Minh City,Organic Search,2022-10-12
+CUST_00842,North,Quang Ninh,Social Ads,2023-03-12
+CUST_00843,Central,Hue,Direct,2023-09-02
+CUST_00844,South,Can Tho,Social Ads,2023-05-19
+CUST_00845,South,Ho Chi Minh City,Direct,2022-08-13
+CUST_00846,North,Hai Phong,Social Ads,2023-06-23
+CUST_00847,South,Ho Chi Minh City,Social Ads,2023-02-08
+CUST_00848,Central,Hue,Organic Search,2022-12-17
+CUST_00849,South,Can Tho,Organic Search,2023-07-22
+CUST_00850,North,Hanoi,Organic Search,2022-11-07
+CUST_00851,South,Can Tho,Email Marketing,2023-05-01
+CUST_00852,South,Can Tho,Email Marketing,2022-09-07
+CUST_00853,North,Quang Ninh,Direct,2022-12-24
+CUST_00854,North,Hanoi,Organic Search,2023-03-29
+CUST_00855,South,Binh Duong,Social Ads,2023-05-03
+CUST_00856,Central,Nha Trang,Direct,2023-10-10
+CUST_00857,Central,Nha Trang,Direct,2022-11-04
+CUST_00858,North,Quang Ninh,Organic Search,2023-09-27
+CUST_00859,South,Can Tho,Email Marketing,2023-08-15
+CUST_00860,Central,Nha Trang,Organic Search,2022-12-12
+CUST_00861,Central,Nha Trang,Organic Search,2022-08-15
+CUST_00862,Central,Hue,Email Marketing,2022-10-18
+CUST_00863,North,Hanoi,Social Ads,2023-05-22
+CUST_00864,Central,Hue,Social Ads,2023-07-31
+CUST_00865,South,Binh Duong,Social Ads,2023-04-27
+CUST_00866,North,Quang Ninh,Email Marketing,2023-06-27
+CUST_00867,North,Hai Phong,Organic Search,2022-07-25
+CUST_00868,North,Hanoi,Direct,2023-02-28
+CUST_00869,South,Binh Duong,Organic Search,2023-09-15
+CUST_00870,South,Ho Chi Minh City,Organic Search,2022-12-28
+CUST_00871,Central,Da Nang,Social Ads,2023-09-29
+CUST_00872,South,Can Tho,Social Ads,2022-08-06
+CUST_00873,North,Quang Ninh,Organic Search,2023-11-11
+CUST_00874,South,Ho Chi Minh City,Social Ads,2023-07-29
+CUST_00875,Central,Hue,Social Ads,2023-05-05
+CUST_00876,North,Hanoi,Social Ads,2023-04-30
+CUST_00877,South,Can Tho,Direct,2023-10-19
+CUST_00878,South,Ho Chi Minh City,Direct,2022-12-21
+CUST_00879,Central,Hue,Social Ads,2022-08-29
+CUST_00880,Central,Hue,Social Ads,2023-10-10
+CUST_00881,South,Ho Chi Minh City,Social Ads,2022-07-26
+CUST_00882,Central,Da Nang,Social Ads,2023-05-23
+CUST_00883,North,Quang Ninh,Organic Search,2022-10-22
+CUST_00884,Central,Da Nang,Organic Search,2023-10-15
+CUST_00885,South,Ho Chi Minh City,Organic Search,2023-11-08
+CUST_00886,South,Ho Chi Minh City,Social Ads,2023-02-12
+CUST_00887,South,Binh Duong,Email Marketing,2023-03-15
+CUST_00888,South,Can Tho,Social Ads,2023-02-01
+CUST_00889,South,Ho Chi Minh City,Social Ads,2023-01-16
+CUST_00890,Central,Nha Trang,Social Ads,2023-10-20
+CUST_00891,South,Ho Chi Minh City,Direct,2022-11-03
+CUST_00892,North,Hai Phong,Social Ads,2023-11-01
+CUST_00893,South,Ho Chi Minh City,Social Ads,2023-05-18
+CUST_00894,South,Binh Duong,Direct,2023-11-01
+CUST_00895,North,Quang Ninh,Organic Search,2023-04-27
+CUST_00896,North,Quang Ninh,Social Ads,2023-08-17
+CUST_00897,South,Ho Chi Minh City,Social Ads,2023-02-20
+CUST_00898,South,Ho Chi Minh City,Direct,2023-02-05
+CUST_00899,South,Binh Duong,Email Marketing,2022-10-18
+CUST_00900,Central,Nha Trang,Direct,2022-09-22
+CUST_00901,Central,Da Nang,Social Ads,2022-06-21
+CUST_00902,South,Binh Duong,Organic Search,2022-12-25
+CUST_00903,South,Binh Duong,Social Ads,2023-11-16
+CUST_00904,Central,Hue,Direct,2023-10-20
+CUST_00905,North,Hai Phong,Email Marketing,2023-06-08
+CUST_00906,Central,Da Nang,Direct,2022-12-14
+CUST_00907,Central,Da Nang,Organic Search,2023-03-08
+CUST_00908,South,Ho Chi Minh City,Direct,2023-07-14
+CUST_00909,South,Ho Chi Minh City,Email Marketing,2022-06-02
+CUST_00910,South,Binh Duong,Direct,2023-10-12
+CUST_00911,North,Hai Phong,Direct,2023-09-14
+CUST_00912,North,Quang Ninh,Social Ads,2023-11-07
+CUST_00913,North,Hanoi,Social Ads,2022-07-21
+CUST_00914,North,Quang Ninh,Organic Search,2023-10-25
+CUST_00915,North,Hanoi,Organic Search,2023-04-28
+CUST_00916,North,Quang Ninh,Direct,2023-03-27
+CUST_00917,South,Ho Chi Minh City,Email Marketing,2022-09-05
+CUST_00918,South,Ho Chi Minh City,Email Marketing,2023-02-21
+CUST_00919,South,Ho Chi Minh City,Organic Search,2022-12-14
+CUST_00920,Central,Nha Trang,Organic Search,2023-11-16
+CUST_00921,South,Ho Chi Minh City,Organic Search,2022-12-01
+CUST_00922,North,Hai Phong,Direct,2022-09-26
+CUST_00923,Central,Hue,Direct,2023-10-25
+CUST_00924,Central,Nha Trang,Email Marketing,2022-09-10
+CUST_00925,South,Can Tho,Organic Search,2023-10-02
+CUST_00926,South,Ho Chi Minh City,Social Ads,2023-11-03
+CUST_00927,South,Can Tho,Direct,2022-11-13
+CUST_00928,North,Hanoi,Organic Search,2023-06-08
+CUST_00929,Central,Nha Trang,Email Marketing,2023-08-05
+CUST_00930,Central,Nha Trang,Social Ads,2023-03-17
+CUST_00931,South,Ho Chi Minh City,Organic Search,2023-06-12
+CUST_00932,South,Binh Duong,Organic Search,2022-08-11
+CUST_00933,South,Ho Chi Minh City,Email Marketing,2023-03-06
+CUST_00934,North,Hai Phong,Social Ads,2023-03-05
+CUST_00935,North,Hai Phong,Direct,2023-04-02
+CUST_00936,South,Ho Chi Minh City,Direct,2023-10-23
+CUST_00937,North,Hai Phong,Social Ads,2023-08-20
+CUST_00938,South,Ho Chi Minh City,Direct,2023-04-22
+CUST_00939,North,Quang Ninh,Email Marketing,2023-01-04
+CUST_00940,South,Binh Duong,Organic Search,2023-01-05
+CUST_00941,South,Binh Duong,Direct,2022-06-11
+CUST_00942,North,Hai Phong,Organic Search,2023-03-25
+CUST_00943,South,Can Tho,Organic Search,2022-10-15
+CUST_00944,South,Can Tho,Social Ads,2023-09-22
+CUST_00945,Central,Nha Trang,Email Marketing,2023-07-23
+CUST_00946,South,Can Tho,Organic Search,2023-10-06
+CUST_00947,Central,Hue,Social Ads,2023-11-20
+CUST_00948,North,Hai Phong,Direct,2023-01-03
+CUST_00949,North,Hai Phong,Organic Search,2023-01-18
+CUST_00950,South,Can Tho,Direct,2023-04-25
+CUST_00951,Central,Nha Trang,Email Marketing,2023-01-19
+CUST_00952,South,Can Tho,Organic Search,2022-10-29
+CUST_00953,South,Binh Duong,Organic Search,2023-06-17
+CUST_00954,South,Binh Duong,Email Marketing,2023-01-30
+CUST_00955,North,Hai Phong,Organic Search,2023-10-22
+CUST_00956,North,Quang Ninh,Organic Search,2022-09-27
+CUST_00957,North,Hanoi,Email Marketing,2023-01-26
+CUST_00958,Central,Nha Trang,Email Marketing,2023-03-14
+CUST_00959,Central,Da Nang,Direct,2023-10-04
+CUST_00960,Central,Hue,Social Ads,2023-04-09
+CUST_00961,Central,Da Nang,Email Marketing,2022-07-08
+CUST_00962,Central,Hue,Direct,2022-11-30
+CUST_00963,South,Can Tho,Direct,2023-09-22
+CUST_00964,South,Binh Duong,Direct,2022-10-25
+CUST_00965,North,Hanoi,Direct,2022-12-01
+CUST_00966,Central,Nha Trang,Social Ads,2022-08-21
+CUST_00967,North,Quang Ninh,Social Ads,2023-06-24
+CUST_00968,South,Can Tho,Social Ads,2022-08-15
+CUST_00969,Central,Hue,Social Ads,2022-12-16
+CUST_00970,South,Binh Duong,Social Ads,2023-06-20
+CUST_00971,South,Ho Chi Minh City,Social Ads,2023-09-27
+CUST_00972,South,Binh Duong,Direct,2022-09-28
+CUST_00973,South,Ho Chi Minh City,Social Ads,2022-11-27
+CUST_00974,North,Quang Ninh,Organic Search,2022-08-03
+CUST_00975,South,Ho Chi Minh City,Organic Search,2023-01-23
+CUST_00976,Central,Nha Trang,Organic Search,2023-11-22
+CUST_00977,Central,Nha Trang,Direct,2022-11-12
+CUST_00978,South,Ho Chi Minh City,Social Ads,2022-10-19
+CUST_00979,Central,Hue,Organic Search,2023-01-02
+CUST_00980,South,Can Tho,Direct,2023-09-27
+CUST_00981,North,Hanoi,Organic Search,2023-03-23
+CUST_00982,North,Hai Phong,Organic Search,2023-04-25
+CUST_00983,Central,Nha Trang,Direct,2023-07-27
+CUST_00984,Central,Da Nang,Social Ads,2023-06-22
+CUST_00985,South,Binh Duong,Direct,2023-04-20
+CUST_00986,North,Quang Ninh,Direct,2023-03-30
+CUST_00987,South,Can Tho,Email Marketing,2023-03-15
+CUST_00988,South,Can Tho,Organic Search,2022-09-06
+CUST_00989,South,Can Tho,Direct,2023-01-10
+CUST_00990,North,Hanoi,Direct,2023-09-01
+CUST_00991,Central,Hue,Organic Search,2022-06-22
+CUST_00992,North,Quang Ninh,Email Marketing,2023-08-22
+CUST_00993,North,Hanoi,Social Ads,2023-04-02
+CUST_00994,South,Binh Duong,Email Marketing,2022-12-06
+CUST_00995,North,Quang Ninh,Social Ads,2022-08-01
+CUST_00996,Central,Nha Trang,Social Ads,2023-07-18
+CUST_00997,Central,Hue,Organic Search,2022-06-01
+CUST_00998,South,Can Tho,Email Marketing,2023-03-21
+CUST_00999,North,Hai Phong,Social Ads,2022-08-27
+CUST_01000,South,Binh Duong,Organic Search,2023-10-04
+CUST_01001,South,Binh Duong,Organic Search,2022-09-07
+CUST_01002,Central,Hue,Direct,2023-08-08
+CUST_01003,South,Binh Duong,Organic Search,2023-04-06
+CUST_01004,South,Can Tho,Social Ads,2022-06-23
+CUST_01005,Central,Hue,Direct,2023-06-24
+CUST_01006,South,Ho Chi Minh City,Organic Search,2023-09-18
+CUST_01007,North,Hai Phong,Social Ads,2022-09-28
+CUST_01008,South,Can Tho,Organic Search,2023-11-06
+CUST_01009,Central,Nha Trang,Email Marketing,2023-08-06
+CUST_01010,Central,Nha Trang,Email Marketing,2023-07-06
+CUST_01011,Central,Da Nang,Organic Search,2022-11-29
+CUST_01012,Central,Hue,Social Ads,2022-08-04
+CUST_01013,Central,Nha Trang,Social Ads,2023-01-18
+CUST_01014,North,Hai Phong,Email Marketing,2023-08-10
+CUST_01015,South,Can Tho,Social Ads,2023-04-13
+CUST_01016,South,Binh Duong,Social Ads,2023-05-16
+CUST_01017,Central,Hue,Email Marketing,2023-07-27
+CUST_01018,North,Quang Ninh,Organic Search,2022-11-30
+CUST_01019,South,Can Tho,Social Ads,2022-06-21
+CUST_01020,Central,Da Nang,Organic Search,2023-09-21
+CUST_01021,North,Hai Phong,Social Ads,2023-04-28
+CUST_01022,Central,Nha Trang,Social Ads,2023-04-02
+CUST_01023,North,Hai Phong,Email Marketing,2023-04-06
+CUST_01024,Central,Nha Trang,Social Ads,2023-09-04
+CUST_01025,Central,Da Nang,Organic Search,2023-07-21
+CUST_01026,South,Binh Duong,Direct,2023-05-28
+CUST_01027,North,Hanoi,Direct,2023-07-28
+CUST_01028,South,Binh Duong,Direct,2022-11-03
+CUST_01029,Central,Hue,Direct,2023-06-20
+CUST_01030,South,Binh Duong,Organic Search,2023-11-09
+CUST_01031,Central,Nha Trang,Social Ads,2022-10-05
+CUST_01032,Central,Nha Trang,Organic Search,2023-04-05
+CUST_01033,Central,Nha Trang,Organic Search,2023-06-03
+CUST_01034,North,Hai Phong,Email Marketing,2023-03-07
+CUST_01035,South,Binh Duong,Direct,2023-11-06
+CUST_01036,Central,Da Nang,Organic Search,2023-01-04
+CUST_01037,South,Ho Chi Minh City,Organic Search,2022-09-26
+CUST_01038,South,Can Tho,Email Marketing,2022-08-13
+CUST_01039,Central,Nha Trang,Organic Search,2023-09-02
+CUST_01040,South,Binh Duong,Organic Search,2023-06-06
+CUST_01041,South,Can Tho,Organic Search,2023-04-09
+CUST_01042,Central,Hue,Organic Search,2023-01-19
+CUST_01043,Central,Hue,Organic Search,2023-01-08
+CUST_01044,Central,Nha Trang,Email Marketing,2023-10-18
+CUST_01045,South,Binh Duong,Organic Search,2023-06-03
+CUST_01046,South,Ho Chi Minh City,Social Ads,2023-11-04
+CUST_01047,South,Can Tho,Direct,2023-08-07
+CUST_01048,North,Hai Phong,Social Ads,2023-07-20
+CUST_01049,North,Quang Ninh,Direct,2023-03-26
+CUST_01050,South,Can Tho,Direct,2022-10-09
+CUST_01051,Central,Nha Trang,Social Ads,2023-05-19
+CUST_01052,South,Can Tho,Social Ads,2023-06-22
+CUST_01053,South,Binh Duong,Direct,2023-03-09
+CUST_01054,South,Ho Chi Minh City,Direct,2022-06-12
+CUST_01055,South,Binh Duong,Direct,2023-11-01
+CUST_01056,Central,Da Nang,Organic Search,2023-08-21
+CUST_01057,North,Hai Phong,Direct,2022-12-08
+CUST_01058,South,Binh Duong,Direct,2023-02-22
+CUST_01059,Central,Nha Trang,Organic Search,2022-08-06
+CUST_01060,Central,Hue,Email Marketing,2023-10-19
+CUST_01061,North,Hai Phong,Organic Search,2022-10-03
+CUST_01062,Central,Da Nang,Organic Search,2022-12-21
+CUST_01063,South,Binh Duong,Email Marketing,2023-01-18
+CUST_01064,Central,Da Nang,Organic Search,2022-10-21
+CUST_01065,South,Ho Chi Minh City,Social Ads,2023-05-09
+CUST_01066,North,Hai Phong,Social Ads,2023-11-20
+CUST_01067,South,Ho Chi Minh City,Email Marketing,2023-09-05
+CUST_01068,Central,Da Nang,Social Ads,2023-03-14
+CUST_01069,South,Can Tho,Direct,2022-08-10
+CUST_01070,South,Binh Duong,Direct,2023-09-10
+CUST_01071,North,Hanoi,Social Ads,2022-10-17
+CUST_01072,Central,Nha Trang,Email Marketing,2023-10-05
+CUST_01073,Central,Hue,Direct,2022-12-31
+CUST_01074,North,Hanoi,Social Ads,2023-03-07
+CUST_01075,North,Quang Ninh,Email Marketing,2023-01-22
+CUST_01076,South,Can Tho,Social Ads,2023-02-02
+CUST_01077,Central,Nha Trang,Organic Search,2022-08-29
+CUST_01078,Central,Da Nang,Organic Search,2023-03-26
+CUST_01079,Central,Da Nang,Social Ads,2023-01-04
+CUST_01080,South,Ho Chi Minh City,Organic Search,2023-09-01
+CUST_01081,South,Can Tho,Social Ads,2023-02-13
+CUST_01082,North,Quang Ninh,Social Ads,2023-11-03
+CUST_01083,North,Quang Ninh,Social Ads,2022-11-08
+CUST_01084,North,Hai Phong,Organic Search,2022-11-25
+CUST_01085,North,Hai Phong,Direct,2022-06-20
+CUST_01086,Central,Nha Trang,Social Ads,2023-07-04
+CUST_01087,North,Hai Phong,Organic Search,2022-07-10
+CUST_01088,North,Hanoi,Social Ads,2022-11-02
+CUST_01089,Central,Da Nang,Social Ads,2023-10-05
+CUST_01090,Central,Da Nang,Social Ads,2023-04-26
+CUST_01091,South,Can Tho,Social Ads,2023-03-29
+CUST_01092,Central,Hue,Organic Search,2023-08-09
+CUST_01093,South,Can Tho,Email Marketing,2023-07-22
+CUST_01094,South,Can Tho,Social Ads,2023-09-22
+CUST_01095,Central,Nha Trang,Organic Search,2023-05-26
+CUST_01096,South,Binh Duong,Direct,2023-01-29
+CUST_01097,South,Ho Chi Minh City,Direct,2022-08-10
+CUST_01098,North,Hanoi,Social Ads,2022-12-17
+CUST_01099,North,Hanoi,Social Ads,2023-06-16
+CUST_01100,South,Binh Duong,Social Ads,2022-10-15
+CUST_01101,South,Can Tho,Social Ads,2023-05-29
+CUST_01102,South,Binh Duong,Organic Search,2022-08-12
+CUST_01103,North,Hai Phong,Organic Search,2022-07-03
+CUST_01104,North,Hai Phong,Email Marketing,2022-12-15
+CUST_01105,South,Ho Chi Minh City,Direct,2022-10-03
+CUST_01106,North,Hai Phong,Social Ads,2023-09-14
+CUST_01107,South,Ho Chi Minh City,Organic Search,2022-12-22
+CUST_01108,South,Can Tho,Direct,2023-01-13
+CUST_01109,North,Hanoi,Organic Search,2023-01-04
+CUST_01110,South,Ho Chi Minh City,Organic Search,2022-11-19
+CUST_01111,South,Ho Chi Minh City,Organic Search,2023-10-09
+CUST_01112,Central,Nha Trang,Direct,2023-07-05
+CUST_01113,Central,Nha Trang,Social Ads,2022-08-25
+CUST_01114,North,Hai Phong,Organic Search,2022-09-25
+CUST_01115,North,Hai Phong,Organic Search,2022-07-14
+CUST_01116,South,Binh Duong,Social Ads,2022-10-17
+CUST_01117,South,Can Tho,Social Ads,2023-05-21
+CUST_01118,North,Hai Phong,Direct,2023-10-19
+CUST_01119,South,Can Tho,Organic Search,2023-02-16
+CUST_01120,North,Hai Phong,Direct,2022-07-15
+CUST_01121,Central,Hue,Email Marketing,2022-06-26
+CUST_01122,South,Binh Duong,Social Ads,2023-01-10
+CUST_01123,North,Hai Phong,Organic Search,2022-10-21
+CUST_01124,South,Can Tho,Direct,2023-04-08
+CUST_01125,Central,Da Nang,Organic Search,2022-08-03
+CUST_01126,Central,Nha Trang,Organic Search,2022-10-03
+CUST_01127,Central,Nha Trang,Organic Search,2023-03-28
+CUST_01128,Central,Da Nang,Email Marketing,2022-10-30
+CUST_01129,Central,Da Nang,Social Ads,2022-12-14
+CUST_01130,North,Quang Ninh,Email Marketing,2022-09-28
+CUST_01131,North,Hanoi,Social Ads,2022-06-28
+CUST_01132,Central,Nha Trang,Social Ads,2022-12-04
+CUST_01133,South,Binh Duong,Organic Search,2022-11-26
+CUST_01134,Central,Nha Trang,Social Ads,2023-09-29
+CUST_01135,North,Hanoi,Organic Search,2023-09-26
+CUST_01136,South,Can Tho,Social Ads,2023-01-20
+CUST_01137,Central,Hue,Organic Search,2022-11-03
+CUST_01138,Central,Nha Trang,Social Ads,2023-01-12
+CUST_01139,South,Ho Chi Minh City,Social Ads,2023-04-25
+CUST_01140,Central,Da Nang,Organic Search,2022-12-26
+CUST_01141,South,Ho Chi Minh City,Organic Search,2023-07-14
+CUST_01142,North,Quang Ninh,Email Marketing,2023-11-03
+CUST_01143,North,Quang Ninh,Organic Search,2023-01-04
+CUST_01144,North,Hanoi,Organic Search,2022-08-03
+CUST_01145,South,Ho Chi Minh City,Organic Search,2022-08-05
+CUST_01146,South,Ho Chi Minh City,Social Ads,2023-09-14
+CUST_01147,Central,Nha Trang,Direct,2023-01-11
+CUST_01148,North,Hai Phong,Organic Search,2022-11-24
+CUST_01149,Central,Da Nang,Social Ads,2023-05-01
+CUST_01150,North,Hanoi,Social Ads,2023-10-30
+CUST_01151,South,Can Tho,Organic Search,2023-01-16
+CUST_01152,North,Hai Phong,Email Marketing,2022-11-18
+CUST_01153,South,Ho Chi Minh City,Email Marketing,2023-09-09
+CUST_01154,South,Binh Duong,Organic Search,2022-07-15
+CUST_01155,Central,Hue,Organic Search,2023-08-30
+CUST_01156,South,Ho Chi Minh City,Organic Search,2023-03-08
+CUST_01157,South,Binh Duong,Organic Search,2022-06-11
+CUST_01158,South,Binh Duong,Social Ads,2022-10-02
+CUST_01159,Central,Da Nang,Social Ads,2023-06-02
+CUST_01160,North,Hanoi,Social Ads,2023-07-12
+CUST_01161,South,Ho Chi Minh City,Organic Search,2022-09-14
+CUST_01162,Central,Nha Trang,Organic Search,2023-05-21
+CUST_01163,North,Hai Phong,Email Marketing,2023-11-17
+CUST_01164,South,Binh Duong,Email Marketing,2023-06-06
+CUST_01165,South,Can Tho,Organic Search,2023-06-15
+CUST_01166,North,Hai Phong,Direct,2022-09-13
+CUST_01167,North,Hai Phong,Social Ads,2023-05-11
+CUST_01168,Central,Nha Trang,Direct,2023-06-18
+CUST_01169,North,Hai Phong,Social Ads,2022-07-30
+CUST_01170,South,Binh Duong,Email Marketing,2022-11-16
+CUST_01171,South,Binh Duong,Organic Search,2023-09-20
+CUST_01172,Central,Nha Trang,Organic Search,2023-11-22
+CUST_01173,South,Binh Duong,Email Marketing,2022-09-02
+CUST_01174,North,Hai Phong,Organic Search,2023-07-01
+CUST_01175,Central,Da Nang,Organic Search,2023-02-26
+CUST_01176,North,Hai Phong,Direct,2023-04-15
+CUST_01177,Central,Nha Trang,Direct,2023-03-03
+CUST_01178,South,Binh Duong,Direct,2023-09-12
+CUST_01179,South,Can Tho,Direct,2023-01-27
+CUST_01180,South,Ho Chi Minh City,Direct,2023-04-15
+CUST_01181,North,Hai Phong,Organic Search,2023-05-28
+CUST_01182,South,Binh Duong,Social Ads,2023-03-26
+CUST_01183,South,Ho Chi Minh City,Direct,2023-09-19
+CUST_01184,South,Ho Chi Minh City,Email Marketing,2022-10-07
+CUST_01185,South,Ho Chi Minh City,Organic Search,2023-10-25
+CUST_01186,North,Quang Ninh,Organic Search,2023-06-02
+CUST_01187,South,Can Tho,Direct,2023-11-01
+CUST_01188,North,Hanoi,Organic Search,2022-12-20
+CUST_01189,South,Ho Chi Minh City,Organic Search,2023-02-14
+CUST_01190,Central,Da Nang,Direct,2022-06-24
+CUST_01191,Central,Hue,Social Ads,2023-10-12
+CUST_01192,South,Binh Duong,Organic Search,2023-08-15
+CUST_01193,North,Hai Phong,Organic Search,2022-11-08
+CUST_01194,North,Quang Ninh,Organic Search,2022-06-29
+CUST_01195,North,Quang Ninh,Direct,2023-06-12
+CUST_01196,South,Binh Duong,Social Ads,2023-05-30
+CUST_01197,South,Ho Chi Minh City,Organic Search,2023-03-12
+CUST_01198,Central,Nha Trang,Social Ads,2022-08-24
+CUST_01199,South,Ho Chi Minh City,Organic Search,2023-10-09
+CUST_01200,Central,Hue,Organic Search,2023-01-20
+CUST_01201,Central,Nha Trang,Organic Search,2023-06-27
+CUST_01202,Central,Da Nang,Social Ads,2023-09-07
+CUST_01203,North,Hanoi,Organic Search,2023-03-24
+CUST_01204,Central,Da Nang,Organic Search,2022-07-21
+CUST_01205,South,Ho Chi Minh City,Social Ads,2023-09-23
+CUST_01206,South,Can Tho,Social Ads,2023-05-27
+CUST_01207,Central,Nha Trang,Organic Search,2023-09-26
+CUST_01208,Central,Da Nang,Organic Search,2023-04-27
+CUST_01209,South,Can Tho,Organic Search,2023-10-04
+CUST_01210,South,Binh Duong,Social Ads,2023-09-12
+CUST_01211,North,Quang Ninh,Direct,2022-09-25
+CUST_01212,North,Hanoi,Organic Search,2022-09-02
+CUST_01213,Central,Hue,Direct,2022-08-26
+CUST_01214,South,Ho Chi Minh City,Direct,2023-08-06
+CUST_01215,South,Ho Chi Minh City,Organic Search,2022-10-08
+CUST_01216,Central,Da Nang,Organic Search,2023-01-30
+CUST_01217,South,Can Tho,Organic Search,2023-07-31
+CUST_01218,Central,Da Nang,Organic Search,2023-01-18
+CUST_01219,Central,Da Nang,Social Ads,2022-07-04
+CUST_01220,South,Ho Chi Minh City,Organic Search,2022-12-13
+CUST_01221,South,Can Tho,Direct,2022-07-22
+CUST_01222,South,Can Tho,Social Ads,2022-12-26
+CUST_01223,North,Hai Phong,Direct,2023-07-03
+CUST_01224,Central,Da Nang,Direct,2023-03-08
+CUST_01225,South,Can Tho,Social Ads,2023-05-31
+CUST_01226,North,Hai Phong,Email Marketing,2022-07-28
+CUST_01227,Central,Da Nang,Email Marketing,2023-07-11
+CUST_01228,Central,Nha Trang,Social Ads,2023-01-16
+CUST_01229,North,Quang Ninh,Organic Search,2022-11-02
+CUST_01230,South,Can Tho,Social Ads,2023-05-19
+CUST_01231,South,Can Tho,Organic Search,2022-08-12
+CUST_01232,Central,Nha Trang,Social Ads,2023-02-25
+CUST_01233,South,Can Tho,Social Ads,2023-01-14
+CUST_01234,Central,Hue,Social Ads,2022-08-29
+CUST_01235,South,Can Tho,Direct,2023-10-28
+CUST_01236,South,Ho Chi Minh City,Organic Search,2022-12-14
+CUST_01237,South,Binh Duong,Social Ads,2022-06-23
+CUST_01238,Central,Da Nang,Organic Search,2023-01-26
+CUST_01239,South,Ho Chi Minh City,Direct,2023-11-04
+CUST_01240,South,Binh Duong,Social Ads,2023-05-28
+CUST_01241,North,Hai Phong,Organic Search,2023-05-10
+CUST_01242,South,Can Tho,Direct,2023-09-30
+CUST_01243,South,Ho Chi Minh City,Organic Search,2022-07-16
+CUST_01244,South,Ho Chi Minh City,Direct,2023-03-25
+CUST_01245,South,Binh Duong,Social Ads,2022-11-21
+CUST_01246,South,Can Tho,Social Ads,2023-06-01
+CUST_01247,Central,Da Nang,Direct,2023-09-04
+CUST_01248,South,Binh Duong,Email Marketing,2022-07-12
+CUST_01249,North,Hai Phong,Direct,2022-08-25
+CUST_01250,North,Quang Ninh,Social Ads,2023-10-29
+CUST_01251,South,Can Tho,Direct,2023-02-21
+CUST_01252,South,Can Tho,Social Ads,2022-11-18
+CUST_01253,South,Binh Duong,Direct,2022-08-22
+CUST_01254,Central,Nha Trang,Direct,2022-12-09
+CUST_01255,South,Ho Chi Minh City,Organic Search,2022-06-03
+CUST_01256,North,Quang Ninh,Organic Search,2022-09-29
+CUST_01257,North,Quang Ninh,Organic Search,2022-09-07
+CUST_01258,North,Hai Phong,Organic Search,2022-07-16
+CUST_01259,Central,Da Nang,Social Ads,2023-11-06
+CUST_01260,North,Hanoi,Organic Search,2023-08-01
+CUST_01261,South,Ho Chi Minh City,Social Ads,2023-10-21
+CUST_01262,South,Ho Chi Minh City,Organic Search,2022-10-08
+CUST_01263,South,Binh Duong,Organic Search,2022-11-03
+CUST_01264,North,Quang Ninh,Direct,2022-10-31
+CUST_01265,Central,Hue,Social Ads,2023-03-29
+CUST_01266,North,Hai Phong,Social Ads,2022-09-07
+CUST_01267,South,Binh Duong,Direct,2022-10-06
+CUST_01268,North,Hai Phong,Email Marketing,2023-11-09
+CUST_01269,Central,Hue,Social Ads,2022-12-08
+CUST_01270,Central,Hue,Organic Search,2023-07-27
+CUST_01271,North,Hanoi,Organic Search,2022-10-02
+CUST_01272,South,Ho Chi Minh City,Email Marketing,2023-10-16
+CUST_01273,South,Can Tho,Direct,2023-06-10
+CUST_01274,Central,Nha Trang,Direct,2023-09-09
+CUST_01275,South,Ho Chi Minh City,Direct,2023-03-06
+CUST_01276,South,Ho Chi Minh City,Organic Search,2023-10-03
+CUST_01277,South,Ho Chi Minh City,Social Ads,2022-12-13
+CUST_01278,South,Binh Duong,Direct,2023-02-14
+CUST_01279,North,Hai Phong,Email Marketing,2022-07-04
+CUST_01280,Central,Hue,Organic Search,2022-09-01
+CUST_01281,South,Can Tho,Social Ads,2023-07-22
+CUST_01282,South,Ho Chi Minh City,Organic Search,2022-11-24
+CUST_01283,Central,Nha Trang,Email Marketing,2022-07-26
+CUST_01284,Central,Da Nang,Organic Search,2022-11-05
+CUST_01285,North,Hanoi,Direct,2022-12-08
+CUST_01286,North,Quang Ninh,Organic Search,2023-06-23
+CUST_01287,South,Can Tho,Social Ads,2022-07-19
+CUST_01288,South,Ho Chi Minh City,Direct,2022-06-14
+CUST_01289,Central,Hue,Organic Search,2023-06-27
+CUST_01290,Central,Da Nang,Direct,2022-08-16
+CUST_01291,Central,Nha Trang,Email Marketing,2023-01-13
+CUST_01292,Central,Nha Trang,Email Marketing,2023-06-04
+CUST_01293,Central,Da Nang,Organic Search,2023-03-05
+CUST_01294,South,Can Tho,Direct,2022-08-06
+CUST_01295,South,Ho Chi Minh City,Social Ads,2023-06-25
+CUST_01296,South,Can Tho,Social Ads,2022-06-27
+CUST_01297,South,Ho Chi Minh City,Social Ads,2022-10-04
+CUST_01298,South,Ho Chi Minh City,Social Ads,2022-07-29
+CUST_01299,Central,Hue,Organic Search,2023-03-04
+CUST_01300,South,Binh Duong,Social Ads,2023-06-08
+CUST_01301,South,Binh Duong,Organic Search,2023-05-17
+CUST_01302,Central,Da Nang,Organic Search,2022-08-15
+CUST_01303,North,Quang Ninh,Organic Search,2022-12-03
+CUST_01304,South,Ho Chi Minh City,Organic Search,2022-08-19
+CUST_01305,North,Quang Ninh,Direct,2022-12-03
+CUST_01306,North,Hanoi,Social Ads,2022-10-03
+CUST_01307,Central,Hue,Organic Search,2023-07-05
+CUST_01308,Central,Da Nang,Direct,2023-07-11
+CUST_01309,South,Binh Duong,Email Marketing,2023-08-16
+CUST_01310,North,Hanoi,Email Marketing,2022-09-17
+CUST_01311,South,Binh Duong,Direct,2022-06-08
+CUST_01312,North,Hanoi,Email Marketing,2022-06-20
+CUST_01313,Central,Hue,Social Ads,2023-08-30
+CUST_01314,South,Ho Chi Minh City,Email Marketing,2023-10-03
+CUST_01315,South,Binh Duong,Email Marketing,2022-09-23
+CUST_01316,Central,Hue,Organic Search,2023-09-17
+CUST_01317,Central,Nha Trang,Email Marketing,2023-03-14
+CUST_01318,South,Binh Duong,Direct,2022-09-08
+CUST_01319,Central,Hue,Direct,2022-11-16
+CUST_01320,North,Hanoi,Email Marketing,2022-10-22
+CUST_01321,Central,Da Nang,Social Ads,2023-07-18
+CUST_01322,Central,Da Nang,Social Ads,2022-09-10
+CUST_01323,South,Binh Duong,Social Ads,2022-09-07
+CUST_01324,North,Quang Ninh,Direct,2023-06-24
+CUST_01325,South,Can Tho,Email Marketing,2022-11-11
+CUST_01326,North,Quang Ninh,Email Marketing,2022-10-14
+CUST_01327,South,Ho Chi Minh City,Direct,2023-08-11
+CUST_01328,Central,Nha Trang,Email Marketing,2023-10-16
+CUST_01329,South,Can Tho,Organic Search,2023-03-27
+CUST_01330,South,Ho Chi Minh City,Email Marketing,2023-08-21
+CUST_01331,North,Hanoi,Organic Search,2023-08-29
+CUST_01332,Central,Hue,Social Ads,2023-04-14
+CUST_01333,Central,Hue,Organic Search,2023-08-23
+CUST_01334,North,Hanoi,Social Ads,2022-06-05
+CUST_01335,North,Hai Phong,Social Ads,2022-06-20
+CUST_01336,North,Hanoi,Organic Search,2023-09-21
+CUST_01337,South,Binh Duong,Social Ads,2022-08-15
+CUST_01338,Central,Hue,Direct,2023-06-28
+CUST_01339,North,Hanoi,Organic Search,2023-01-13
+CUST_01340,South,Can Tho,Direct,2023-07-31
+CUST_01341,South,Binh Duong,Organic Search,2023-05-26
+CUST_01342,North,Hai Phong,Organic Search,2022-07-09
+CUST_01343,Central,Nha Trang,Organic Search,2022-11-29
+CUST_01344,Central,Hue,Social Ads,2023-06-18
+CUST_01345,North,Quang Ninh,Direct,2023-10-11
+CUST_01346,Central,Da Nang,Social Ads,2023-08-09
+CUST_01347,Central,Da Nang,Direct,2023-09-25
+CUST_01348,South,Can Tho,Social Ads,2023-10-30
+CUST_01349,South,Binh Duong,Direct,2023-09-26
+CUST_01350,South,Binh Duong,Email Marketing,2023-04-10
+CUST_01351,North,Quang Ninh,Social Ads,2022-11-29
+CUST_01352,North,Quang Ninh,Organic Search,2023-03-02
+CUST_01353,South,Can Tho,Organic Search,2023-08-04
+CUST_01354,South,Ho Chi Minh City,Social Ads,2023-01-16
+CUST_01355,North,Quang Ninh,Social Ads,2023-08-23
+CUST_01356,South,Can Tho,Organic Search,2023-06-14
+CUST_01357,Central,Da Nang,Email Marketing,2022-09-22
+CUST_01358,Central,Da Nang,Email Marketing,2023-10-11
+CUST_01359,Central,Nha Trang,Organic Search,2023-08-31
+CUST_01360,South,Ho Chi Minh City,Organic Search,2023-04-20
+CUST_01361,Central,Da Nang,Organic Search,2022-09-13
+CUST_01362,South,Binh Duong,Social Ads,2022-10-01
+CUST_01363,Central,Da Nang,Email Marketing,2023-08-28
+CUST_01364,South,Ho Chi Minh City,Social Ads,2022-06-10
+CUST_01365,Central,Nha Trang,Organic Search,2023-02-17
+CUST_01366,Central,Hue,Social Ads,2023-05-01
+CUST_01367,South,Binh Duong,Organic Search,2022-10-04
+CUST_01368,South,Can Tho,Social Ads,2023-09-10
+CUST_01369,South,Ho Chi Minh City,Social Ads,2023-03-10
+CUST_01370,South,Ho Chi Minh City,Social Ads,2022-07-06
+CUST_01371,South,Binh Duong,Social Ads,2022-11-20
+CUST_01372,North,Hanoi,Email Marketing,2023-01-01
+CUST_01373,South,Can Tho,Organic Search,2022-09-29
+CUST_01374,North,Hai Phong,Direct,2023-10-21
+CUST_01375,North,Hai Phong,Organic Search,2022-12-12
+CUST_01376,South,Binh Duong,Organic Search,2023-02-26
+CUST_01377,Central,Hue,Email Marketing,2023-03-17
+CUST_01378,North,Hai Phong,Direct,2022-09-28
+CUST_01379,Central,Hue,Organic Search,2023-04-03
+CUST_01380,Central,Hue,Social Ads,2022-12-08
+CUST_01381,Central,Nha Trang,Direct,2022-06-06
+CUST_01382,South,Ho Chi Minh City,Email Marketing,2023-01-07
+CUST_01383,Central,Da Nang,Social Ads,2023-04-12
+CUST_01384,North,Hai Phong,Organic Search,2022-08-03
+CUST_01385,North,Hai Phong,Social Ads,2023-07-26
+CUST_01386,South,Ho Chi Minh City,Organic Search,2023-05-23
+CUST_01387,Central,Nha Trang,Organic Search,2022-11-15
+CUST_01388,South,Can Tho,Social Ads,2023-04-16
+CUST_01389,North,Hanoi,Direct,2022-11-11
+CUST_01390,South,Binh Duong,Organic Search,2023-05-16
+CUST_01391,North,Quang Ninh,Direct,2022-08-23
+CUST_01392,North,Hai Phong,Direct,2023-04-26
+CUST_01393,South,Ho Chi Minh City,Direct,2022-06-30
+CUST_01394,South,Ho Chi Minh City,Organic Search,2022-06-10
+CUST_01395,North,Hai Phong,Social Ads,2022-10-16
+CUST_01396,South,Ho Chi Minh City,Organic Search,2022-09-03
+CUST_01397,Central,Hue,Organic Search,2023-02-20
+CUST_01398,North,Hanoi,Organic Search,2022-08-29
+CUST_01399,Central,Da Nang,Organic Search,2022-10-11
+CUST_01400,South,Can Tho,Organic Search,2022-07-23
+CUST_01401,Central,Nha Trang,Organic Search,2023-09-22
+CUST_01402,South,Binh Duong,Email Marketing,2023-07-03
+CUST_01403,North,Hanoi,Direct,2022-09-26
+CUST_01404,South,Ho Chi Minh City,Organic Search,2022-08-04
+CUST_01405,South,Can Tho,Email Marketing,2023-09-03
+CUST_01406,South,Can Tho,Organic Search,2023-05-27
+CUST_01407,North,Quang Ninh,Social Ads,2023-09-22
+CUST_01408,South,Binh Duong,Direct,2022-09-05
+CUST_01409,North,Hai Phong,Social Ads,2022-12-11
+CUST_01410,Central,Da Nang,Organic Search,2022-08-03
+CUST_01411,North,Hanoi,Social Ads,2023-01-15
+CUST_01412,North,Hanoi,Social Ads,2022-08-27
+CUST_01413,North,Hai Phong,Social Ads,2022-06-03
+CUST_01414,North,Hanoi,Social Ads,2023-03-02
+CUST_01415,South,Ho Chi Minh City,Social Ads,2023-11-11
+CUST_01416,North,Quang Ninh,Organic Search,2023-05-15
+CUST_01417,Central,Nha Trang,Social Ads,2023-07-14
+CUST_01418,Central,Hue,Organic Search,2023-08-13
+CUST_01419,North,Quang Ninh,Email Marketing,2023-11-07
+CUST_01420,North,Quang Ninh,Direct,2022-08-09
+CUST_01421,Central,Nha Trang,Social Ads,2022-10-14
+CUST_01422,Central,Nha Trang,Direct,2023-04-29
+CUST_01423,Central,Da Nang,Organic Search,2023-08-18
+CUST_01424,South,Binh Duong,Organic Search,2023-07-23
+CUST_01425,South,Binh Duong,Social Ads,2023-06-28
+CUST_01426,South,Binh Duong,Social Ads,2022-11-16
+CUST_01427,South,Can Tho,Direct,2022-12-15
+CUST_01428,South,Binh Duong,Email Marketing,2022-07-14
+CUST_01429,North,Quang Ninh,Social Ads,2022-11-17
+CUST_01430,Central,Nha Trang,Social Ads,2022-08-24
+CUST_01431,North,Quang Ninh,Social Ads,2023-10-20
+CUST_01432,Central,Nha Trang,Organic Search,2022-07-20
+CUST_01433,South,Can Tho,Organic Search,2022-12-14
+CUST_01434,South,Binh Duong,Email Marketing,2023-09-23
+CUST_01435,South,Can Tho,Direct,2023-10-30
+CUST_01436,North,Quang Ninh,Email Marketing,2022-12-21
+CUST_01437,South,Binh Duong,Organic Search,2023-02-07
+CUST_01438,Central,Nha Trang,Organic Search,2023-03-10
+CUST_01439,North,Hai Phong,Social Ads,2023-08-18
+CUST_01440,North,Hai Phong,Email Marketing,2023-07-21
+CUST_01441,South,Ho Chi Minh City,Organic Search,2023-03-11
+CUST_01442,South,Can Tho,Organic Search,2022-12-18
+CUST_01443,South,Can Tho,Organic Search,2022-12-19
+CUST_01444,South,Can Tho,Direct,2023-05-17
+CUST_01445,South,Binh Duong,Direct,2023-08-26
+CUST_01446,Central,Nha Trang,Direct,2022-07-12
+CUST_01447,North,Hanoi,Organic Search,2023-07-21
+CUST_01448,Central,Hue,Direct,2023-02-15
+CUST_01449,Central,Nha Trang,Social Ads,2022-08-18
+CUST_01450,South,Binh Duong,Organic Search,2022-07-23
+CUST_01451,North,Quang Ninh,Organic Search,2022-11-30
+CUST_01452,Central,Nha Trang,Social Ads,2022-10-13
+CUST_01453,North,Quang Ninh,Organic Search,2022-07-27
+CUST_01454,North,Quang Ninh,Email Marketing,2022-11-06
+CUST_01455,South,Can Tho,Social Ads,2023-08-25
+CUST_01456,South,Ho Chi Minh City,Social Ads,2023-06-23
+CUST_01457,South,Can Tho,Direct,2022-09-21
+CUST_01458,Central,Nha Trang,Direct,2023-05-31
+CUST_01459,North,Hanoi,Organic Search,2023-01-30
+CUST_01460,South,Binh Duong,Social Ads,2023-07-09
+CUST_01461,North,Hai Phong,Organic Search,2022-10-12
+CUST_01462,Central,Nha Trang,Social Ads,2022-07-04
+CUST_01463,South,Ho Chi Minh City,Direct,2022-11-16
+CUST_01464,South,Binh Duong,Social Ads,2023-11-19
+CUST_01465,Central,Hue,Social Ads,2023-03-28
+CUST_01466,Central,Hue,Organic Search,2022-06-30
+CUST_01467,Central,Hue,Social Ads,2023-11-09
+CUST_01468,South,Can Tho,Organic Search,2023-08-20
+CUST_01469,Central,Nha Trang,Email Marketing,2023-03-21
+CUST_01470,South,Ho Chi Minh City,Social Ads,2023-07-05
+CUST_01471,North,Quang Ninh,Email Marketing,2022-09-08
+CUST_01472,South,Binh Duong,Social Ads,2023-04-16
+CUST_01473,South,Ho Chi Minh City,Direct,2023-10-07
+CUST_01474,Central,Da Nang,Organic Search,2023-01-23
+CUST_01475,Central,Hue,Organic Search,2022-06-22
+CUST_01476,Central,Nha Trang,Organic Search,2023-07-14
+CUST_01477,Central,Nha Trang,Organic Search,2023-06-30
+CUST_01478,North,Quang Ninh,Email Marketing,2023-07-05
+CUST_01479,Central,Nha Trang,Direct,2023-05-17
+CUST_01480,Central,Hue,Social Ads,2022-08-14
+CUST_01481,Central,Hue,Social Ads,2022-08-01
+CUST_01482,South,Ho Chi Minh City,Social Ads,2023-08-03
+CUST_01483,Central,Hue,Social Ads,2023-09-05
+CUST_01484,South,Ho Chi Minh City,Direct,2022-07-13
+CUST_01485,Central,Da Nang,Social Ads,2023-04-10
+CUST_01486,South,Binh Duong,Direct,2023-02-26
+CUST_01487,North,Quang Ninh,Organic Search,2022-12-07
+CUST_01488,Central,Hue,Email Marketing,2023-05-15
+CUST_01489,North,Hanoi,Organic Search,2023-10-07
+CUST_01490,Central,Da Nang,Social Ads,2023-08-18
+CUST_01491,South,Ho Chi Minh City,Email Marketing,2022-08-22
+CUST_01492,North,Quang Ninh,Organic Search,2023-02-06
+CUST_01493,Central,Da Nang,Organic Search,2023-10-19
+CUST_01494,North,Hanoi,Social Ads,2022-10-06
+CUST_01495,Central,Nha Trang,Social Ads,2023-09-05
+CUST_01496,Central,Nha Trang,Email Marketing,2023-02-20
+CUST_01497,North,Quang Ninh,Direct,2023-03-09
+CUST_01498,Central,Da Nang,Social Ads,2022-10-14
+CUST_01499,South,Can Tho,Email Marketing,2023-10-10
+CUST_01500,Central,Da Nang,Social Ads,2023-03-13
+CUST_01501,Central,Nha Trang,Email Marketing,2023-04-07
+CUST_01502,North,Hanoi,Organic Search,2023-02-05
+CUST_01503,South,Binh Duong,Social Ads,2022-07-19
+CUST_01504,Central,Hue,Organic Search,2023-07-27
+CUST_01505,North,Quang Ninh,Organic Search,2022-11-25
+CUST_01506,Central,Hue,Direct,2022-10-08
+CUST_01507,Central,Da Nang,Organic Search,2023-07-28
+CUST_01508,Central,Nha Trang,Social Ads,2022-09-16
+CUST_01509,South,Can Tho,Direct,2023-06-04
+CUST_01510,Central,Hue,Organic Search,2023-02-12
+CUST_01511,South,Can Tho,Social Ads,2023-08-06
+CUST_01512,South,Can Tho,Direct,2022-06-28
+CUST_01513,Central,Hue,Email Marketing,2023-07-24
+CUST_01514,Central,Da Nang,Organic Search,2022-10-02
+CUST_01515,North,Hanoi,Email Marketing,2023-09-14
+CUST_01516,South,Ho Chi Minh City,Direct,2022-12-09
+CUST_01517,South,Ho Chi Minh City,Direct,2022-06-04
+CUST_01518,North,Quang Ninh,Social Ads,2023-02-19
+CUST_01519,South,Ho Chi Minh City,Direct,2022-06-30
+CUST_01520,South,Ho Chi Minh City,Direct,2022-10-24
+CUST_01521,South,Ho Chi Minh City,Organic Search,2023-06-23
+CUST_01522,Central,Nha Trang,Email Marketing,2023-03-30
+CUST_01523,North,Hai Phong,Email Marketing,2023-06-18
+CUST_01524,North,Hanoi,Social Ads,2023-09-18
+CUST_01525,Central,Hue,Direct,2023-02-08
+CUST_01526,South,Ho Chi Minh City,Social Ads,2023-03-21
+CUST_01527,South,Ho Chi Minh City,Direct,2022-07-02
+CUST_01528,Central,Da Nang,Direct,2022-11-02
+CUST_01529,South,Binh Duong,Organic Search,2023-06-27
+CUST_01530,South,Ho Chi Minh City,Organic Search,2022-07-04
+CUST_01531,South,Can Tho,Organic Search,2022-12-11
+CUST_01532,South,Binh Duong,Email Marketing,2022-08-13
+CUST_01533,Central,Nha Trang,Social Ads,2023-09-06
+CUST_01534,Central,Hue,Email Marketing,2023-03-31
+CUST_01535,South,Ho Chi Minh City,Social Ads,2023-05-15
+CUST_01536,Central,Hue,Organic Search,2023-06-05
+CUST_01537,North,Hanoi,Email Marketing,2022-09-30
+CUST_01538,Central,Hue,Social Ads,2022-06-27
+CUST_01539,North,Hanoi,Social Ads,2023-01-01
+CUST_01540,Central,Hue,Organic Search,2022-09-09
+CUST_01541,North,Hai Phong,Organic Search,2022-11-21
+CUST_01542,South,Binh Duong,Organic Search,2022-11-20
+CUST_01543,South,Can Tho,Social Ads,2023-07-28
+CUST_01544,South,Binh Duong,Social Ads,2022-11-20
+CUST_01545,Central,Hue,Organic Search,2022-08-21
+CUST_01546,South,Binh Duong,Organic Search,2023-10-31
+CUST_01547,South,Can Tho,Organic Search,2022-06-27
+CUST_01548,North,Quang Ninh,Social Ads,2022-09-19
+CUST_01549,South,Can Tho,Email Marketing,2022-12-05
+CUST_01550,South,Binh Duong,Social Ads,2022-07-04
+CUST_01551,South,Can Tho,Organic Search,2023-09-29
+CUST_01552,Central,Hue,Social Ads,2022-12-08
+CUST_01553,South,Can Tho,Email Marketing,2023-07-28
+CUST_01554,South,Binh Duong,Direct,2022-08-12
+CUST_01555,South,Can Tho,Direct,2023-03-09
+CUST_01556,North,Hanoi,Email Marketing,2022-08-08
+CUST_01557,North,Quang Ninh,Social Ads,2022-10-04
+CUST_01558,Central,Nha Trang,Email Marketing,2023-01-07
+CUST_01559,Central,Da Nang,Organic Search,2023-09-09
+CUST_01560,North,Quang Ninh,Direct,2022-11-13
+CUST_01561,North,Hai Phong,Email Marketing,2023-07-13
+CUST_01562,Central,Da Nang,Email Marketing,2022-07-20
+CUST_01563,North,Hai Phong,Social Ads,2022-10-14
+CUST_01564,North,Quang Ninh,Direct,2023-04-23
+CUST_01565,North,Hanoi,Organic Search,2023-02-08
+CUST_01566,Central,Nha Trang,Social Ads,2023-02-26
+CUST_01567,South,Can Tho,Social Ads,2023-06-02
+CUST_01568,South,Ho Chi Minh City,Social Ads,2022-07-12
+CUST_01569,Central,Hue,Direct,2023-06-11
+CUST_01570,Central,Hue,Organic Search,2023-09-09
+CUST_01571,South,Binh Duong,Organic Search,2023-07-19
+CUST_01572,Central,Nha Trang,Organic Search,2022-11-01
+CUST_01573,Central,Da Nang,Direct,2022-12-07
+CUST_01574,North,Quang Ninh,Direct,2023-11-02
+CUST_01575,South,Can Tho,Direct,2023-08-01
+CUST_01576,South,Ho Chi Minh City,Organic Search,2023-10-17
+CUST_01577,North,Quang Ninh,Direct,2023-10-07
+CUST_01578,North,Hai Phong,Direct,2023-01-21
+CUST_01579,North,Hai Phong,Organic Search,2022-08-09
+CUST_01580,North,Quang Ninh,Organic Search,2022-10-02
+CUST_01581,North,Hanoi,Social Ads,2022-11-06
+CUST_01582,South,Ho Chi Minh City,Social Ads,2023-08-25
+CUST_01583,South,Binh Duong,Organic Search,2022-10-28
+CUST_01584,South,Ho Chi Minh City,Organic Search,2022-12-13
+CUST_01585,Central,Da Nang,Organic Search,2023-09-03
+CUST_01586,North,Hanoi,Organic Search,2022-08-28
+CUST_01587,South,Binh Duong,Organic Search,2023-05-25
+CUST_01588,Central,Da Nang,Direct,2023-03-25
+CUST_01589,South,Ho Chi Minh City,Social Ads,2023-11-14
+CUST_01590,South,Can Tho,Social Ads,2023-02-20
+CUST_01591,South,Ho Chi Minh City,Direct,2023-03-09
+CUST_01592,South,Can Tho,Social Ads,2023-09-03
+CUST_01593,North,Hai Phong,Organic Search,2023-11-18
+CUST_01594,South,Can Tho,Organic Search,2023-06-29
+CUST_01595,North,Hai Phong,Organic Search,2023-06-12
+CUST_01596,Central,Nha Trang,Social Ads,2023-09-17
+CUST_01597,South,Can Tho,Social Ads,2023-11-12
+CUST_01598,South,Can Tho,Social Ads,2023-07-02
+CUST_01599,North,Hanoi,Social Ads,2022-11-05
+CUST_01600,South,Ho Chi Minh City,Email Marketing,2023-05-13
+CUST_01601,North,Hanoi,Organic Search,2022-10-06
+CUST_01602,South,Ho Chi Minh City,Social Ads,2023-02-26
+CUST_01603,Central,Da Nang,Social Ads,2023-01-27
+CUST_01604,North,Hanoi,Direct,2023-11-16
+CUST_01605,South,Ho Chi Minh City,Direct,2023-03-27
+CUST_01606,South,Ho Chi Minh City,Direct,2023-10-31
+CUST_01607,North,Hai Phong,Organic Search,2023-08-11
+CUST_01608,South,Ho Chi Minh City,Social Ads,2023-09-02
+CUST_01609,Central,Da Nang,Direct,2022-08-31
+CUST_01610,Central,Da Nang,Social Ads,2023-07-24
+CUST_01611,South,Ho Chi Minh City,Email Marketing,2022-10-14
+CUST_01612,North,Hanoi,Social Ads,2023-04-08
+CUST_01613,North,Hai Phong,Social Ads,2023-02-18
+CUST_01614,South,Can Tho,Social Ads,2022-10-19
+CUST_01615,North,Quang Ninh,Social Ads,2023-11-14
+CUST_01616,South,Can Tho,Direct,2023-09-16
+CUST_01617,South,Can Tho,Organic Search,2023-04-07
+CUST_01618,Central,Nha Trang,Social Ads,2022-06-06
+CUST_01619,North,Hanoi,Social Ads,2022-09-07
+CUST_01620,South,Binh Duong,Email Marketing,2022-10-01
+CUST_01621,South,Binh Duong,Social Ads,2023-11-07
+CUST_01622,Central,Hue,Email Marketing,2023-01-05
+CUST_01623,North,Quang Ninh,Email Marketing,2022-06-26
+CUST_01624,South,Ho Chi Minh City,Organic Search,2023-04-13
+CUST_01625,South,Binh Duong,Email Marketing,2023-10-27
+CUST_01626,Central,Hue,Email Marketing,2023-03-30
+CUST_01627,South,Ho Chi Minh City,Organic Search,2023-01-26
+CUST_01628,South,Ho Chi Minh City,Social Ads,2022-09-03
+CUST_01629,South,Binh Duong,Organic Search,2023-09-18
+CUST_01630,South,Can Tho,Social Ads,2022-07-27
+CUST_01631,Central,Da Nang,Organic Search,2023-10-18
+CUST_01632,North,Hai Phong,Direct,2022-09-29
+CUST_01633,Central,Nha Trang,Social Ads,2022-08-14
+CUST_01634,Central,Hue,Social Ads,2022-12-06
+CUST_01635,North,Hanoi,Organic Search,2022-06-03
+CUST_01636,South,Ho Chi Minh City,Direct,2022-06-08
+CUST_01637,South,Ho Chi Minh City,Social Ads,2022-09-09
+CUST_01638,North,Quang Ninh,Social Ads,2023-06-09
+CUST_01639,South,Binh Duong,Organic Search,2023-08-14
+CUST_01640,Central,Nha Trang,Organic Search,2022-10-12
+CUST_01641,North,Hai Phong,Social Ads,2023-05-15
+CUST_01642,South,Binh Duong,Email Marketing,2022-12-07
+CUST_01643,Central,Hue,Organic Search,2023-01-20
+CUST_01644,South,Can Tho,Direct,2022-11-28
+CUST_01645,South,Ho Chi Minh City,Organic Search,2023-09-25
+CUST_01646,Central,Hue,Direct,2023-03-04
+CUST_01647,South,Can Tho,Organic Search,2023-03-01
+CUST_01648,North,Hanoi,Social Ads,2023-09-08
+CUST_01649,North,Hai Phong,Social Ads,2023-05-21
+CUST_01650,North,Quang Ninh,Organic Search,2022-08-20
+CUST_01651,South,Can Tho,Organic Search,2022-09-10
+CUST_01652,South,Can Tho,Social Ads,2022-12-01
+CUST_01653,South,Ho Chi Minh City,Social Ads,2022-07-23
+CUST_01654,South,Ho Chi Minh City,Email Marketing,2023-06-09
+CUST_01655,North,Hanoi,Social Ads,2023-02-23
+CUST_01656,South,Ho Chi Minh City,Email Marketing,2022-06-24
+CUST_01657,South,Binh Duong,Social Ads,2023-01-03
+CUST_01658,North,Quang Ninh,Organic Search,2023-08-23
+CUST_01659,South,Can Tho,Organic Search,2023-10-03
+CUST_01660,South,Can Tho,Social Ads,2023-11-02
+CUST_01661,South,Can Tho,Organic Search,2023-10-12
+CUST_01662,Central,Hue,Email Marketing,2023-04-25
+CUST_01663,North,Hai Phong,Direct,2023-10-14
+CUST_01664,South,Can Tho,Social Ads,2023-10-30
+CUST_01665,North,Quang Ninh,Social Ads,2023-05-10
+CUST_01666,North,Hai Phong,Social Ads,2023-01-10
+CUST_01667,North,Hai Phong,Social Ads,2023-11-04
+CUST_01668,South,Can Tho,Organic Search,2023-01-11
+CUST_01669,South,Ho Chi Minh City,Organic Search,2022-08-29
+CUST_01670,North,Hanoi,Organic Search,2022-07-28
+CUST_01671,South,Ho Chi Minh City,Organic Search,2023-04-03
+CUST_01672,Central,Hue,Direct,2022-06-20
+CUST_01673,North,Quang Ninh,Organic Search,2022-08-04
+CUST_01674,South,Binh Duong,Organic Search,2022-10-11
+CUST_01675,North,Quang Ninh,Email Marketing,2023-03-14
+CUST_01676,North,Hanoi,Email Marketing,2023-02-14
+CUST_01677,Central,Nha Trang,Social Ads,2023-03-04
+CUST_01678,Central,Nha Trang,Social Ads,2023-03-02
+CUST_01679,North,Hai Phong,Direct,2023-11-19
+CUST_01680,Central,Da Nang,Organic Search,2022-09-26
+CUST_01681,Central,Hue,Social Ads,2023-02-11
+CUST_01682,North,Quang Ninh,Organic Search,2023-04-27
+CUST_01683,Central,Nha Trang,Social Ads,2022-10-26
+CUST_01684,South,Can Tho,Email Marketing,2022-09-06
+CUST_01685,South,Can Tho,Direct,2022-06-26
+CUST_01686,South,Can Tho,Email Marketing,2022-11-24
+CUST_01687,Central,Da Nang,Direct,2022-10-16
+CUST_01688,Central,Hue,Social Ads,2022-09-14
+CUST_01689,Central,Da Nang,Direct,2022-10-25
+CUST_01690,South,Binh Duong,Direct,2023-06-12
+CUST_01691,North,Quang Ninh,Social Ads,2023-08-21
+CUST_01692,North,Hai Phong,Organic Search,2023-03-06
+CUST_01693,South,Can Tho,Social Ads,2022-07-06
+CUST_01694,Central,Nha Trang,Organic Search,2023-07-03
+CUST_01695,Central,Hue,Social Ads,2022-08-22
+CUST_01696,Central,Nha Trang,Organic Search,2022-07-01
+CUST_01697,South,Can Tho,Social Ads,2023-04-03
+CUST_01698,North,Hanoi,Organic Search,2023-01-16
+CUST_01699,North,Hanoi,Organic Search,2022-11-16
+CUST_01700,Central,Da Nang,Social Ads,2023-11-05
+CUST_01701,North,Hai Phong,Organic Search,2022-07-20
+CUST_01702,North,Hai Phong,Email Marketing,2022-06-29
+CUST_01703,South,Can Tho,Social Ads,2023-04-14
+CUST_01704,Central,Da Nang,Social Ads,2023-01-12
+CUST_01705,Central,Nha Trang,Organic Search,2023-08-07
+CUST_01706,North,Hai Phong,Direct,2022-06-22
+CUST_01707,South,Binh Duong,Social Ads,2023-01-13
+CUST_01708,South,Can Tho,Social Ads,2022-08-19
+CUST_01709,North,Hai Phong,Organic Search,2022-06-23
+CUST_01710,South,Can Tho,Direct,2023-02-05
+CUST_01711,North,Hanoi,Email Marketing,2023-07-02
+CUST_01712,South,Ho Chi Minh City,Social Ads,2022-08-25
+CUST_01713,North,Hai Phong,Organic Search,2023-08-29
+CUST_01714,North,Quang Ninh,Organic Search,2023-03-08
+CUST_01715,South,Ho Chi Minh City,Organic Search,2023-02-15
+CUST_01716,North,Hai Phong,Direct,2023-10-12
+CUST_01717,South,Binh Duong,Email Marketing,2022-11-25
+CUST_01718,Central,Nha Trang,Email Marketing,2022-09-17
+CUST_01719,Central,Hue,Direct,2023-07-30
+CUST_01720,North,Hanoi,Organic Search,2022-07-28
+CUST_01721,South,Ho Chi Minh City,Email Marketing,2023-09-14
+CUST_01722,South,Can Tho,Organic Search,2023-08-20
+CUST_01723,Central,Nha Trang,Organic Search,2023-11-10
+CUST_01724,Central,Da Nang,Direct,2023-02-04
+CUST_01725,Central,Nha Trang,Organic Search,2023-05-02
+CUST_01726,South,Binh Duong,Direct,2023-09-20
+CUST_01727,South,Ho Chi Minh City,Email Marketing,2022-08-11
+CUST_01728,North,Hai Phong,Direct,2022-11-13
+CUST_01729,South,Ho Chi Minh City,Direct,2023-02-10
+CUST_01730,South,Binh Duong,Social Ads,2023-05-05
+CUST_01731,North,Hai Phong,Organic Search,2023-06-02
+CUST_01732,South,Ho Chi Minh City,Direct,2023-10-12
+CUST_01733,Central,Da Nang,Social Ads,2023-02-20
+CUST_01734,South,Can Tho,Email Marketing,2022-09-01
+CUST_01735,North,Hanoi,Organic Search,2022-09-11
+CUST_01736,Central,Da Nang,Organic Search,2023-08-07
+CUST_01737,North,Hanoi,Social Ads,2023-02-04
+CUST_01738,South,Can Tho,Direct,2023-05-08
+CUST_01739,Central,Nha Trang,Direct,2023-03-31
+CUST_01740,North,Hai Phong,Email Marketing,2023-08-13
+CUST_01741,South,Ho Chi Minh City,Organic Search,2022-09-26
+CUST_01742,South,Can Tho,Social Ads,2022-09-01
+CUST_01743,South,Binh Duong,Organic Search,2023-07-02
+CUST_01744,North,Hanoi,Organic Search,2023-01-21
+CUST_01745,Central,Da Nang,Social Ads,2023-08-15
+CUST_01746,Central,Da Nang,Social Ads,2022-08-09
+CUST_01747,Central,Nha Trang,Social Ads,2022-10-25
+CUST_01748,Central,Da Nang,Social Ads,2023-11-01
+CUST_01749,Central,Hue,Social Ads,2023-08-30
+CUST_01750,Central,Nha Trang,Direct,2022-07-04
+CUST_01751,Central,Hue,Organic Search,2023-08-16
+CUST_01752,South,Can Tho,Organic Search,2022-07-06
+CUST_01753,North,Hanoi,Direct,2022-08-04
+CUST_01754,North,Hanoi,Direct,2023-09-29
+CUST_01755,South,Ho Chi Minh City,Direct,2022-08-08
+CUST_01756,Central,Nha Trang,Organic Search,2022-11-10
+CUST_01757,South,Ho Chi Minh City,Social Ads,2022-08-13
+CUST_01758,North,Hanoi,Email Marketing,2023-04-19
+CUST_01759,North,Quang Ninh,Social Ads,2022-07-01
+CUST_01760,North,Hai Phong,Social Ads,2022-11-03
+CUST_01761,South,Can Tho,Email Marketing,2022-11-24
+CUST_01762,South,Binh Duong,Organic Search,2023-05-17
+CUST_01763,South,Can Tho,Direct,2023-02-24
+CUST_01764,South,Binh Duong,Email Marketing,2022-09-12
+CUST_01765,South,Can Tho,Organic Search,2023-02-06
+CUST_01766,South,Binh Duong,Direct,2023-02-03
+CUST_01767,North,Quang Ninh,Social Ads,2022-12-09
+CUST_01768,South,Can Tho,Email Marketing,2023-03-16
+CUST_01769,South,Ho Chi Minh City,Email Marketing,2022-11-24
+CUST_01770,North,Quang Ninh,Email Marketing,2022-11-28
+CUST_01771,Central,Da Nang,Organic Search,2023-07-29
+CUST_01772,North,Hanoi,Direct,2022-10-14
+CUST_01773,Central,Hue,Email Marketing,2022-11-25
+CUST_01774,North,Quang Ninh,Social Ads,2022-08-15
+CUST_01775,Central,Da Nang,Social Ads,2023-06-12
+CUST_01776,Central,Nha Trang,Organic Search,2023-06-17
+CUST_01777,Central,Nha Trang,Email Marketing,2023-06-02
+CUST_01778,Central,Nha Trang,Organic Search,2022-08-30
+CUST_01779,South,Can Tho,Organic Search,2023-01-30
+CUST_01780,Central,Da Nang,Email Marketing,2022-11-05
+CUST_01781,South,Can Tho,Email Marketing,2023-07-18
+CUST_01782,North,Hanoi,Email Marketing,2022-11-29
+CUST_01783,South,Binh Duong,Social Ads,2023-01-11
+CUST_01784,South,Can Tho,Organic Search,2023-02-01
+CUST_01785,South,Can Tho,Social Ads,2023-07-16
+CUST_01786,North,Hai Phong,Organic Search,2023-06-15
+CUST_01787,South,Binh Duong,Email Marketing,2023-08-17
+CUST_01788,Central,Hue,Social Ads,2023-01-18
+CUST_01789,North,Quang Ninh,Social Ads,2023-08-17
+CUST_01790,South,Binh Duong,Organic Search,2023-09-14
+CUST_01791,North,Quang Ninh,Social Ads,2023-03-10
+CUST_01792,South,Can Tho,Email Marketing,2023-06-03
+CUST_01793,South,Binh Duong,Direct,2023-10-05
+CUST_01794,Central,Da Nang,Organic Search,2023-08-27
+CUST_01795,North,Hanoi,Organic Search,2022-10-28
+CUST_01796,South,Can Tho,Social Ads,2023-06-22
+CUST_01797,Central,Nha Trang,Organic Search,2023-01-27
+CUST_01798,South,Ho Chi Minh City,Email Marketing,2022-08-20
+CUST_01799,Central,Hue,Direct,2022-12-18
+CUST_01800,Central,Da Nang,Organic Search,2023-11-11
+CUST_01801,Central,Hue,Direct,2023-10-31
+CUST_01802,Central,Da Nang,Social Ads,2023-07-30
+CUST_01803,South,Binh Duong,Organic Search,2023-11-17
+CUST_01804,Central,Nha Trang,Social Ads,2023-04-06
+CUST_01805,Central,Nha Trang,Organic Search,2023-07-15
+CUST_01806,Central,Nha Trang,Social Ads,2022-08-29
+CUST_01807,South,Ho Chi Minh City,Direct,2022-11-09
+CUST_01808,Central,Hue,Email Marketing,2022-09-02
+CUST_01809,South,Ho Chi Minh City,Organic Search,2023-10-20
+CUST_01810,South,Can Tho,Social Ads,2023-04-28
+CUST_01811,South,Can Tho,Organic Search,2023-10-17
+CUST_01812,Central,Nha Trang,Social Ads,2023-01-11
+CUST_01813,Central,Da Nang,Organic Search,2023-01-04
+CUST_01814,South,Binh Duong,Social Ads,2023-05-31
+CUST_01815,North,Hai Phong,Organic Search,2023-04-03
+CUST_01816,Central,Nha Trang,Email Marketing,2022-12-19
+CUST_01817,North,Hai Phong,Email Marketing,2022-11-19
+CUST_01818,Central,Hue,Organic Search,2023-03-04
+CUST_01819,Central,Nha Trang,Direct,2022-07-11
+CUST_01820,Central,Nha Trang,Organic Search,2022-09-10
+CUST_01821,North,Hanoi,Direct,2022-06-24
+CUST_01822,Central,Hue,Organic Search,2022-08-23
+CUST_01823,Central,Da Nang,Organic Search,2022-09-16
+CUST_01824,Central,Hue,Direct,2022-07-11
+CUST_01825,Central,Nha Trang,Social Ads,2022-06-30
+CUST_01826,South,Binh Duong,Social Ads,2023-08-17
+CUST_01827,Central,Da Nang,Social Ads,2022-09-07
+CUST_01828,Central,Hue,Organic Search,2023-03-27
+CUST_01829,North,Hai Phong,Organic Search,2022-07-24
+CUST_01830,Central,Hue,Social Ads,2023-10-25
+CUST_01831,Central,Da Nang,Social Ads,2022-10-08
+CUST_01832,North,Hanoi,Organic Search,2023-07-10
+CUST_01833,Central,Hue,Social Ads,2023-05-13
+CUST_01834,South,Can Tho,Social Ads,2023-07-21
+CUST_01835,South,Binh Duong,Direct,2023-05-06
+CUST_01836,South,Can Tho,Direct,2023-03-02
+CUST_01837,South,Can Tho,Social Ads,2023-07-22
+CUST_01838,Central,Hue,Social Ads,2023-08-15
+CUST_01839,North,Quang Ninh,Social Ads,2022-12-23
+CUST_01840,Central,Hue,Organic Search,2023-10-22
+CUST_01841,South,Can Tho,Organic Search,2023-11-16
+CUST_01842,Central,Da Nang,Organic Search,2023-06-25
+CUST_01843,South,Binh Duong,Direct,2023-10-15
+CUST_01844,North,Quang Ninh,Organic Search,2022-07-28
+CUST_01845,South,Ho Chi Minh City,Social Ads,2023-03-19
+CUST_01846,Central,Hue,Social Ads,2023-05-18
+CUST_01847,South,Ho Chi Minh City,Social Ads,2023-10-14
+CUST_01848,Central,Nha Trang,Direct,2022-08-05
+CUST_01849,South,Ho Chi Minh City,Direct,2023-08-10
+CUST_01850,North,Hanoi,Organic Search,2022-07-12
+CUST_01851,South,Ho Chi Minh City,Direct,2022-12-11
+CUST_01852,North,Hai Phong,Social Ads,2023-06-10
+CUST_01853,Central,Da Nang,Organic Search,2022-11-05
+CUST_01854,North,Hai Phong,Direct,2023-08-25
+CUST_01855,North,Quang Ninh,Direct,2023-10-16
+CUST_01856,North,Quang Ninh,Organic Search,2022-08-25
+CUST_01857,South,Ho Chi Minh City,Email Marketing,2022-10-18
+CUST_01858,South,Ho Chi Minh City,Social Ads,2022-07-11
+CUST_01859,South,Ho Chi Minh City,Social Ads,2023-06-19
+CUST_01860,South,Binh Duong,Organic Search,2023-09-22
+CUST_01861,Central,Hue,Organic Search,2023-04-21
+CUST_01862,North,Hai Phong,Social Ads,2022-08-11
+CUST_01863,North,Quang Ninh,Social Ads,2022-09-02
+CUST_01864,Central,Hue,Social Ads,2022-06-19
+CUST_01865,Central,Da Nang,Direct,2023-02-20
+CUST_01866,North,Hai Phong,Organic Search,2023-06-25
+CUST_01867,North,Quang Ninh,Direct,2022-08-21
+CUST_01868,South,Ho Chi Minh City,Direct,2023-09-01
+CUST_01869,Central,Hue,Direct,2022-10-15
+CUST_01870,North,Hai Phong,Direct,2023-03-05
+CUST_01871,South,Ho Chi Minh City,Email Marketing,2023-05-27
+CUST_01872,Central,Da Nang,Organic Search,2023-03-19
+CUST_01873,North,Hai Phong,Direct,2023-02-14
+CUST_01874,North,Hai Phong,Email Marketing,2022-11-29
+CUST_01875,North,Hanoi,Social Ads,2023-01-19
+CUST_01876,North,Hai Phong,Organic Search,2022-10-07
+CUST_01877,South,Can Tho,Email Marketing,2022-11-07
+CUST_01878,South,Can Tho,Organic Search,2023-07-13
+CUST_01879,Central,Nha Trang,Organic Search,2023-09-20
+CUST_01880,Central,Da Nang,Organic Search,2023-09-02
+CUST_01881,Central,Hue,Social Ads,2022-11-26
+CUST_01882,Central,Da Nang,Social Ads,2022-11-21
+CUST_01883,South,Binh Duong,Social Ads,2022-07-02
+CUST_01884,Central,Da Nang,Email Marketing,2022-10-26
+CUST_01885,South,Binh Duong,Social Ads,2023-04-13
+CUST_01886,South,Ho Chi Minh City,Social Ads,2022-10-23
+CUST_01887,South,Ho Chi Minh City,Email Marketing,2023-07-02
+CUST_01888,South,Can Tho,Direct,2022-06-28
+CUST_01889,North,Quang Ninh,Organic Search,2023-01-09
+CUST_01890,Central,Da Nang,Organic Search,2022-10-30
+CUST_01891,South,Ho Chi Minh City,Social Ads,2023-02-22
+CUST_01892,North,Quang Ninh,Direct,2022-06-14
+CUST_01893,Central,Da Nang,Social Ads,2023-01-13
+CUST_01894,South,Ho Chi Minh City,Organic Search,2023-07-31
+CUST_01895,South,Binh Duong,Direct,2023-09-06
+CUST_01896,South,Ho Chi Minh City,Direct,2022-10-17
+CUST_01897,Central,Nha Trang,Social Ads,2023-01-18
+CUST_01898,South,Binh Duong,Email Marketing,2023-06-08
+CUST_01899,South,Binh Duong,Direct,2023-02-06
+CUST_01900,South,Ho Chi Minh City,Direct,2023-03-21
+CUST_01901,Central,Da Nang,Direct,2022-12-02
+CUST_01902,South,Can Tho,Direct,2023-08-27
+CUST_01903,North,Hai Phong,Social Ads,2023-05-08
+CUST_01904,South,Binh Duong,Social Ads,2023-11-01
+CUST_01905,Central,Hue,Direct,2023-07-27
+CUST_01906,Central,Nha Trang,Social Ads,2022-12-16
+CUST_01907,Central,Nha Trang,Social Ads,2022-11-25
+CUST_01908,South,Binh Duong,Organic Search,2022-07-18
+CUST_01909,North,Hanoi,Direct,2023-05-03
+CUST_01910,North,Hanoi,Social Ads,2023-07-10
+CUST_01911,South,Ho Chi Minh City,Organic Search,2022-12-09
+CUST_01912,South,Can Tho,Social Ads,2022-06-12
+CUST_01913,North,Hanoi,Organic Search,2023-08-20
+CUST_01914,Central,Nha Trang,Email Marketing,2022-09-29
+CUST_01915,South,Ho Chi Minh City,Email Marketing,2023-04-11
+CUST_01916,South,Binh Duong,Social Ads,2022-06-29
+CUST_01917,Central,Nha Trang,Social Ads,2022-07-04
+CUST_01918,Central,Da Nang,Direct,2023-09-29
+CUST_01919,Central,Da Nang,Social Ads,2023-05-30
+CUST_01920,North,Hai Phong,Email Marketing,2022-06-03
+CUST_01921,Central,Hue,Organic Search,2022-07-25
+CUST_01922,South,Ho Chi Minh City,Organic Search,2023-02-22
+CUST_01923,Central,Hue,Social Ads,2023-06-03
+CUST_01924,South,Ho Chi Minh City,Organic Search,2023-01-15
+CUST_01925,South,Ho Chi Minh City,Social Ads,2023-09-15
+CUST_01926,South,Binh Duong,Direct,2023-05-19
+CUST_01927,South,Binh Duong,Organic Search,2023-04-28
+CUST_01928,Central,Da Nang,Social Ads,2022-11-04
+CUST_01929,South,Binh Duong,Direct,2023-06-04
+CUST_01930,Central,Hue,Direct,2023-09-15
+CUST_01931,Central,Hue,Social Ads,2022-06-27
+CUST_01932,Central,Da Nang,Organic Search,2023-07-02
+CUST_01933,North,Hai Phong,Social Ads,2023-09-19
+CUST_01934,North,Hai Phong,Social Ads,2023-01-20
+CUST_01935,Central,Hue,Direct,2023-07-19
+CUST_01936,South,Ho Chi Minh City,Social Ads,2022-12-11
+CUST_01937,Central,Da Nang,Organic Search,2022-09-13
+CUST_01938,Central,Hue,Direct,2023-08-15
+CUST_01939,South,Ho Chi Minh City,Social Ads,2022-11-16
+CUST_01940,South,Ho Chi Minh City,Organic Search,2023-07-14
+CUST_01941,South,Can Tho,Social Ads,2022-11-18
+CUST_01942,Central,Nha Trang,Email Marketing,2023-01-02
+CUST_01943,South,Can Tho,Direct,2023-06-05
+CUST_01944,South,Ho Chi Minh City,Organic Search,2022-12-02
+CUST_01945,North,Quang Ninh,Direct,2023-08-11
+CUST_01946,North,Hai Phong,Organic Search,2022-06-21
+CUST_01947,South,Binh Duong,Social Ads,2022-06-07
+CUST_01948,North,Hanoi,Social Ads,2022-07-15
+CUST_01949,South,Can Tho,Organic Search,2022-10-17
+CUST_01950,North,Hanoi,Organic Search,2022-06-30
+CUST_01951,North,Hai Phong,Email Marketing,2022-12-23
+CUST_01952,South,Ho Chi Minh City,Organic Search,2022-06-14
+CUST_01953,North,Quang Ninh,Direct,2023-07-14
+CUST_01954,North,Hanoi,Direct,2022-08-22
+CUST_01955,North,Hai Phong,Social Ads,2023-11-07
+CUST_01956,North,Hanoi,Organic Search,2023-09-06
+CUST_01957,Central,Nha Trang,Organic Search,2023-06-10
+CUST_01958,South,Can Tho,Organic Search,2023-08-06
+CUST_01959,North,Quang Ninh,Social Ads,2023-07-24
+CUST_01960,Central,Hue,Email Marketing,2023-08-31
+CUST_01961,Central,Hue,Email Marketing,2023-03-27
+CUST_01962,South,Ho Chi Minh City,Organic Search,2023-05-03
+CUST_01963,Central,Hue,Organic Search,2023-02-09
+CUST_01964,South,Can Tho,Organic Search,2023-05-03
+CUST_01965,Central,Da Nang,Email Marketing,2022-12-23
+CUST_01966,South,Can Tho,Organic Search,2022-08-06
+CUST_01967,Central,Da Nang,Organic Search,2023-10-16
+CUST_01968,North,Hanoi,Social Ads,2023-06-13
+CUST_01969,Central,Da Nang,Social Ads,2023-06-16
+CUST_01970,Central,Hue,Organic Search,2022-10-30
+CUST_01971,South,Ho Chi Minh City,Direct,2023-07-22
+CUST_01972,North,Hanoi,Organic Search,2023-03-08
+CUST_01973,Central,Hue,Organic Search,2022-07-12
+CUST_01974,South,Ho Chi Minh City,Organic Search,2023-10-29
+CUST_01975,South,Ho Chi Minh City,Social Ads,2023-11-18
+CUST_01976,South,Can Tho,Email Marketing,2023-09-14
+CUST_01977,Central,Da Nang,Social Ads,2023-02-12
+CUST_01978,North,Quang Ninh,Direct,2022-10-04
+CUST_01979,Central,Hue,Organic Search,2022-06-06
+CUST_01980,South,Binh Duong,Direct,2023-07-03
+CUST_01981,North,Quang Ninh,Email Marketing,2023-09-25
+CUST_01982,South,Binh Duong,Social Ads,2022-07-27
+CUST_01983,North,Hai Phong,Email Marketing,2023-06-05
+CUST_01984,South,Can Tho,Social Ads,2022-06-15
+CUST_01985,Central,Nha Trang,Direct,2023-07-25
+CUST_01986,North,Hanoi,Organic Search,2022-06-16
+CUST_01987,South,Binh Duong,Social Ads,2023-11-09
+CUST_01988,Central,Da Nang,Social Ads,2022-08-31
+CUST_01989,North,Hanoi,Email Marketing,2023-01-03
+CUST_01990,South,Ho Chi Minh City,Email Marketing,2023-06-11
+CUST_01991,South,Ho Chi Minh City,Social Ads,2023-08-31
+CUST_01992,Central,Da Nang,Email Marketing,2022-12-14
+CUST_01993,South,Binh Duong,Email Marketing,2023-11-12
+CUST_01994,South,Ho Chi Minh City,Social Ads,2022-06-09
+CUST_01995,Central,Nha Trang,Organic Search,2023-02-10
+CUST_01996,North,Hai Phong,Organic Search,2023-11-16
+CUST_01997,South,Binh Duong,Organic Search,2022-10-27
+CUST_01998,South,Can Tho,Organic Search,2023-03-16
+CUST_01999,North,Hanoi,Email Marketing,2023-01-27
+CUST_02000,Central,Da Nang,Organic Search,2022-12-30
+CUST_02001,North,Hai Phong,Direct,2023-07-20
+CUST_02002,Central,Nha Trang,Social Ads,2023-03-08
+CUST_02003,North,Hanoi,Social Ads,2023-06-21
+CUST_02004,Central,Hue,Organic Search,2023-03-08
+CUST_02005,South,Binh Duong,Social Ads,2023-11-21
+CUST_02006,North,Quang Ninh,Social Ads,2023-02-09
+CUST_02007,Central,Hue,Social Ads,2023-08-04
+CUST_02008,South,Ho Chi Minh City,Organic Search,2023-04-27
+CUST_02009,South,Ho Chi Minh City,Direct,2023-08-07
+CUST_02010,Central,Hue,Organic Search,2023-09-22
+CUST_02011,South,Can Tho,Social Ads,2022-10-01
+CUST_02012,South,Ho Chi Minh City,Social Ads,2022-11-10
+CUST_02013,South,Ho Chi Minh City,Organic Search,2022-11-10
+CUST_02014,Central,Hue,Direct,2023-02-18
+CUST_02015,South,Binh Duong,Organic Search,2023-02-21
+CUST_02016,Central,Da Nang,Email Marketing,2022-06-02
+CUST_02017,South,Can Tho,Email Marketing,2023-09-27
+CUST_02018,South,Ho Chi Minh City,Social Ads,2023-09-08
+CUST_02019,Central,Da Nang,Organic Search,2023-04-21
+CUST_02020,South,Can Tho,Organic Search,2022-11-13
+CUST_02021,Central,Da Nang,Email Marketing,2023-08-21
+CUST_02022,South,Ho Chi Minh City,Social Ads,2022-10-25
+CUST_02023,South,Binh Duong,Organic Search,2022-11-13
+CUST_02024,South,Ho Chi Minh City,Social Ads,2023-11-21
+CUST_02025,Central,Da Nang,Organic Search,2023-10-12
+CUST_02026,South,Binh Duong,Social Ads,2023-04-12
+CUST_02027,North,Hai Phong,Social Ads,2022-08-31
+CUST_02028,South,Ho Chi Minh City,Organic Search,2022-08-06
+CUST_02029,Central,Hue,Direct,2023-11-03
+CUST_02030,Central,Hue,Organic Search,2022-10-22
+CUST_02031,South,Ho Chi Minh City,Social Ads,2023-06-03
+CUST_02032,Central,Hue,Social Ads,2022-12-08
+CUST_02033,South,Can Tho,Email Marketing,2023-02-24
+CUST_02034,Central,Da Nang,Social Ads,2023-11-15
+CUST_02035,South,Binh Duong,Email Marketing,2023-04-17
+CUST_02036,North,Hai Phong,Social Ads,2023-01-19
+CUST_02037,North,Quang Ninh,Email Marketing,2023-01-11
+CUST_02038,South,Ho Chi Minh City,Organic Search,2022-10-03
+CUST_02039,Central,Da Nang,Direct,2023-03-28
+CUST_02040,North,Quang Ninh,Organic Search,2023-04-04
+CUST_02041,South,Binh Duong,Email Marketing,2022-07-22
+CUST_02042,North,Hanoi,Email Marketing,2023-01-05
+CUST_02043,Central,Nha Trang,Social Ads,2023-05-15
+CUST_02044,North,Hanoi,Social Ads,2022-06-30
+CUST_02045,North,Hai Phong,Social Ads,2023-11-10
+CUST_02046,South,Ho Chi Minh City,Organic Search,2023-09-08
+CUST_02047,Central,Hue,Direct,2023-05-10
+CUST_02048,Central,Nha Trang,Direct,2022-06-09
+CUST_02049,South,Binh Duong,Social Ads,2023-03-07
+CUST_02050,South,Binh Duong,Organic Search,2023-09-29
+CUST_02051,North,Hanoi,Email Marketing,2022-06-13
+CUST_02052,South,Binh Duong,Organic Search,2023-08-02
+CUST_02053,Central,Hue,Social Ads,2023-08-28
+CUST_02054,North,Hai Phong,Organic Search,2022-07-11
+CUST_02055,South,Binh Duong,Organic Search,2022-10-03
+CUST_02056,Central,Hue,Organic Search,2023-06-26
+CUST_02057,North,Hai Phong,Social Ads,2023-10-06
+CUST_02058,Central,Hue,Social Ads,2023-07-22
+CUST_02059,South,Can Tho,Social Ads,2023-03-11
+CUST_02060,South,Binh Duong,Direct,2023-04-22
+CUST_02061,North,Hai Phong,Direct,2023-03-11
+CUST_02062,South,Can Tho,Organic Search,2023-04-08
+CUST_02063,Central,Da Nang,Organic Search,2023-07-22
+CUST_02064,South,Can Tho,Social Ads,2022-06-27
+CUST_02065,Central,Nha Trang,Direct,2022-09-22
+CUST_02066,North,Hai Phong,Social Ads,2022-07-03
+CUST_02067,Central,Da Nang,Organic Search,2023-08-05
+CUST_02068,North,Hai Phong,Direct,2023-06-28
+CUST_02069,South,Binh Duong,Organic Search,2022-06-29
+CUST_02070,Central,Da Nang,Social Ads,2022-07-28
+CUST_02071,North,Hanoi,Organic Search,2022-10-22
+CUST_02072,Central,Hue,Direct,2022-10-09
+CUST_02073,South,Can Tho,Social Ads,2023-03-08
+CUST_02074,North,Hanoi,Direct,2023-02-25
+CUST_02075,South,Binh Duong,Organic Search,2022-12-11
+CUST_02076,Central,Nha Trang,Social Ads,2022-08-28
+CUST_02077,North,Hai Phong,Organic Search,2023-05-17
+CUST_02078,South,Can Tho,Direct,2023-08-01
+CUST_02079,South,Ho Chi Minh City,Organic Search,2023-05-12
+CUST_02080,South,Binh Duong,Organic Search,2023-08-10
+CUST_02081,South,Binh Duong,Direct,2023-10-07
+CUST_02082,South,Can Tho,Organic Search,2023-08-29
+CUST_02083,Central,Hue,Organic Search,2023-05-18
+CUST_02084,South,Binh Duong,Direct,2022-06-27
+CUST_02085,Central,Nha Trang,Direct,2022-11-28
+CUST_02086,South,Ho Chi Minh City,Email Marketing,2023-01-18
+CUST_02087,South,Binh Duong,Organic Search,2023-06-20
+CUST_02088,South,Binh Duong,Social Ads,2023-09-01
+CUST_02089,Central,Nha Trang,Direct,2023-05-12
+CUST_02090,Central,Hue,Organic Search,2022-12-14
+CUST_02091,South,Can Tho,Direct,2023-07-31
+CUST_02092,North,Hanoi,Organic Search,2023-06-11
+CUST_02093,Central,Hue,Email Marketing,2023-08-05
+CUST_02094,South,Ho Chi Minh City,Social Ads,2023-04-15
+CUST_02095,North,Hai Phong,Social Ads,2023-05-16
+CUST_02096,South,Ho Chi Minh City,Social Ads,2022-12-05
+CUST_02097,South,Can Tho,Organic Search,2023-01-02
+CUST_02098,Central,Hue,Organic Search,2022-10-28
+CUST_02099,South,Ho Chi Minh City,Direct,2022-10-17
+CUST_02100,South,Binh Duong,Social Ads,2023-05-19
+CUST_02101,Central,Hue,Social Ads,2022-12-25
+CUST_02102,South,Binh Duong,Organic Search,2022-08-12
+CUST_02103,North,Hanoi,Direct,2022-06-19
+CUST_02104,North,Quang Ninh,Social Ads,2023-09-08
+CUST_02105,Central,Da Nang,Organic Search,2023-01-22
+CUST_02106,Central,Hue,Email Marketing,2023-04-08
+CUST_02107,Central,Hue,Social Ads,2023-10-02
+CUST_02108,North,Hai Phong,Social Ads,2022-07-31
+CUST_02109,South,Can Tho,Email Marketing,2023-10-20
+CUST_02110,South,Binh Duong,Social Ads,2023-06-15
+CUST_02111,Central,Da Nang,Email Marketing,2023-05-12
+CUST_02112,Central,Nha Trang,Direct,2023-01-19
+CUST_02113,South,Ho Chi Minh City,Social Ads,2023-06-17
+CUST_02114,Central,Da Nang,Organic Search,2022-09-19
+CUST_02115,South,Ho Chi Minh City,Organic Search,2022-11-11
+CUST_02116,North,Quang Ninh,Social Ads,2023-11-01
+CUST_02117,South,Ho Chi Minh City,Organic Search,2022-10-27
+CUST_02118,South,Can Tho,Organic Search,2023-06-24
+CUST_02119,South,Can Tho,Social Ads,2023-10-16
+CUST_02120,South,Binh Duong,Direct,2023-04-17
+CUST_02121,South,Can Tho,Organic Search,2022-11-08
+CUST_02122,South,Binh Duong,Direct,2023-09-02
+CUST_02123,South,Binh Duong,Email Marketing,2023-08-21
+CUST_02124,South,Binh Duong,Direct,2023-03-21
+CUST_02125,South,Binh Duong,Direct,2022-08-02
+CUST_02126,South,Ho Chi Minh City,Direct,2023-01-25
+CUST_02127,South,Can Tho,Organic Search,2023-01-20
+CUST_02128,South,Can Tho,Social Ads,2022-09-11
+CUST_02129,South,Ho Chi Minh City,Email Marketing,2023-01-04
+CUST_02130,South,Ho Chi Minh City,Direct,2022-08-22
+CUST_02131,South,Ho Chi Minh City,Direct,2023-06-09
+CUST_02132,North,Quang Ninh,Email Marketing,2023-01-20
+CUST_02133,North,Hai Phong,Organic Search,2023-06-30
+CUST_02134,North,Hanoi,Organic Search,2023-02-02
+CUST_02135,Central,Nha Trang,Social Ads,2023-06-21
+CUST_02136,Central,Nha Trang,Organic Search,2023-07-01
+CUST_02137,South,Binh Duong,Social Ads,2022-08-26
+CUST_02138,North,Quang Ninh,Direct,2023-01-25
+CUST_02139,North,Quang Ninh,Social Ads,2023-07-10
+CUST_02140,North,Hanoi,Organic Search,2023-04-17
+CUST_02141,North,Quang Ninh,Direct,2022-09-28
+CUST_02142,Central,Hue,Organic Search,2023-08-24
+CUST_02143,North,Hai Phong,Email Marketing,2022-09-16
+CUST_02144,North,Hai Phong,Organic Search,2023-11-19
+CUST_02145,South,Can Tho,Email Marketing,2023-06-17
+CUST_02146,North,Hai Phong,Social Ads,2022-11-22
+CUST_02147,South,Binh Duong,Social Ads,2022-09-14
+CUST_02148,North,Hanoi,Social Ads,2023-10-01
+CUST_02149,North,Hanoi,Organic Search,2023-03-10
+CUST_02150,South,Ho Chi Minh City,Social Ads,2023-08-10
+CUST_02151,Central,Nha Trang,Direct,2023-08-24
+CUST_02152,South,Can Tho,Direct,2022-07-07
+CUST_02153,North,Hai Phong,Organic Search,2023-06-05
+CUST_02154,North,Hai Phong,Direct,2022-11-28
+CUST_02155,Central,Hue,Email Marketing,2023-10-04
+CUST_02156,North,Hai Phong,Direct,2022-09-27
+CUST_02157,South,Ho Chi Minh City,Social Ads,2022-06-19
+CUST_02158,South,Ho Chi Minh City,Organic Search,2023-05-25
+CUST_02159,South,Binh Duong,Email Marketing,2023-03-26
+CUST_02160,South,Can Tho,Social Ads,2023-03-27
+CUST_02161,Central,Da Nang,Social Ads,2022-10-21
+CUST_02162,South,Can Tho,Direct,2023-02-23
+CUST_02163,South,Can Tho,Organic Search,2023-11-03
+CUST_02164,Central,Da Nang,Direct,2023-07-18
+CUST_02165,North,Hanoi,Organic Search,2023-11-14
+CUST_02166,South,Binh Duong,Direct,2022-11-27
+CUST_02167,North,Hanoi,Email Marketing,2023-09-13
+CUST_02168,Central,Da Nang,Email Marketing,2022-12-24
+CUST_02169,South,Can Tho,Email Marketing,2023-10-19
+CUST_02170,Central,Hue,Email Marketing,2023-09-11
+CUST_02171,South,Binh Duong,Organic Search,2022-08-28
+CUST_02172,South,Binh Duong,Email Marketing,2023-11-07
+CUST_02173,Central,Da Nang,Email Marketing,2023-04-24
+CUST_02174,South,Can Tho,Social Ads,2023-07-25
+CUST_02175,South,Ho Chi Minh City,Social Ads,2023-04-09
+CUST_02176,Central,Hue,Organic Search,2022-09-26
+CUST_02177,South,Ho Chi Minh City,Social Ads,2023-11-14
+CUST_02178,North,Hanoi,Direct,2022-07-31
+CUST_02179,South,Binh Duong,Social Ads,2023-08-11
+CUST_02180,North,Hanoi,Social Ads,2022-09-21
+CUST_02181,North,Hai Phong,Social Ads,2023-07-30
+CUST_02182,North,Hanoi,Organic Search,2023-01-15
+CUST_02183,North,Quang Ninh,Email Marketing,2022-10-06
+CUST_02184,South,Binh Duong,Organic Search,2022-10-06
+CUST_02185,Central,Hue,Organic Search,2022-11-20
+CUST_02186,South,Binh Duong,Organic Search,2023-09-30
+CUST_02187,North,Hai Phong,Email Marketing,2023-07-21
+CUST_02188,Central,Da Nang,Email Marketing,2023-05-29
+CUST_02189,South,Ho Chi Minh City,Organic Search,2023-05-07
+CUST_02190,North,Hanoi,Organic Search,2023-01-12
+CUST_02191,South,Ho Chi Minh City,Social Ads,2023-09-30
+CUST_02192,Central,Da Nang,Organic Search,2022-10-26
+CUST_02193,Central,Da Nang,Direct,2023-10-23
+CUST_02194,South,Can Tho,Organic Search,2022-12-23
+CUST_02195,Central,Da Nang,Social Ads,2022-12-02
+CUST_02196,North,Hai Phong,Social Ads,2023-02-13
+CUST_02197,South,Can Tho,Social Ads,2023-07-10
+CUST_02198,Central,Nha Trang,Social Ads,2023-06-21
+CUST_02199,South,Can Tho,Organic Search,2023-07-20
+CUST_02200,Central,Nha Trang,Organic Search,2022-07-19
+CUST_02201,South,Can Tho,Organic Search,2022-08-26
+CUST_02202,North,Hanoi,Organic Search,2023-09-02
+CUST_02203,North,Hai Phong,Email Marketing,2023-11-12
+CUST_02204,South,Can Tho,Organic Search,2022-08-08
+CUST_02205,South,Can Tho,Organic Search,2023-10-02
+CUST_02206,Central,Hue,Organic Search,2022-10-20
+CUST_02207,Central,Hue,Direct,2023-11-11
+CUST_02208,Central,Da Nang,Email Marketing,2023-11-19
+CUST_02209,South,Ho Chi Minh City,Direct,2023-05-10
+CUST_02210,South,Binh Duong,Social Ads,2022-09-11
+CUST_02211,North,Quang Ninh,Direct,2023-07-31
+CUST_02212,Central,Da Nang,Social Ads,2022-07-25
+CUST_02213,North,Quang Ninh,Email Marketing,2022-11-28
+CUST_02214,Central,Nha Trang,Direct,2023-05-11
+CUST_02215,North,Hanoi,Organic Search,2022-07-07
+CUST_02216,South,Binh Duong,Social Ads,2022-12-30
+CUST_02217,South,Can Tho,Organic Search,2023-08-05
+CUST_02218,North,Quang Ninh,Organic Search,2022-07-20
+CUST_02219,North,Hai Phong,Direct,2022-12-16
+CUST_02220,South,Can Tho,Organic Search,2022-06-03
+CUST_02221,South,Ho Chi Minh City,Direct,2023-05-22
+CUST_02222,Central,Da Nang,Email Marketing,2022-07-13
+CUST_02223,South,Can Tho,Social Ads,2022-10-30
+CUST_02224,South,Binh Duong,Social Ads,2023-03-10
+CUST_02225,North,Quang Ninh,Social Ads,2022-09-24
+CUST_02226,South,Binh Duong,Direct,2022-10-03
+CUST_02227,Central,Hue,Organic Search,2023-08-25
+CUST_02228,South,Can Tho,Organic Search,2023-07-25
+CUST_02229,South,Can Tho,Social Ads,2022-07-14
+CUST_02230,Central,Nha Trang,Email Marketing,2023-09-07
+CUST_02231,South,Ho Chi Minh City,Organic Search,2023-02-08
+CUST_02232,Central,Da Nang,Social Ads,2022-08-18
+CUST_02233,South,Binh Duong,Email Marketing,2023-10-03
+CUST_02234,North,Hai Phong,Organic Search,2022-11-29
+CUST_02235,Central,Hue,Organic Search,2022-11-23
+CUST_02236,North,Quang Ninh,Social Ads,2022-08-19
+CUST_02237,South,Binh Duong,Organic Search,2023-09-22
+CUST_02238,South,Ho Chi Minh City,Organic Search,2022-11-02
+CUST_02239,South,Can Tho,Social Ads,2023-04-16
+CUST_02240,Central,Hue,Direct,2022-10-08
+CUST_02241,South,Binh Duong,Social Ads,2023-09-27
+CUST_02242,South,Binh Duong,Social Ads,2023-07-30
+CUST_02243,South,Can Tho,Social Ads,2023-02-27
+CUST_02244,South,Binh Duong,Social Ads,2022-12-04
+CUST_02245,South,Can Tho,Direct,2023-05-20
+CUST_02246,South,Binh Duong,Direct,2023-02-23
+CUST_02247,South,Can Tho,Direct,2023-10-22
+CUST_02248,Central,Hue,Email Marketing,2023-05-30
+CUST_02249,South,Can Tho,Direct,2022-06-15
+CUST_02250,South,Binh Duong,Organic Search,2023-08-19
+CUST_02251,Central,Hue,Email Marketing,2022-09-13
+CUST_02252,North,Hanoi,Email Marketing,2022-11-10
+CUST_02253,South,Ho Chi Minh City,Organic Search,2023-01-22
+CUST_02254,Central,Hue,Organic Search,2022-09-21
+CUST_02255,North,Quang Ninh,Social Ads,2023-10-22
+CUST_02256,Central,Hue,Social Ads,2023-11-11
+CUST_02257,North,Hai Phong,Direct,2022-08-24
+CUST_02258,North,Quang Ninh,Social Ads,2022-11-20
+CUST_02259,South,Can Tho,Organic Search,2022-12-18
+CUST_02260,Central,Nha Trang,Organic Search,2023-05-29
+CUST_02261,Central,Hue,Email Marketing,2023-04-19
+CUST_02262,North,Quang Ninh,Organic Search,2023-06-02
+CUST_02263,Central,Nha Trang,Direct,2022-06-17
+CUST_02264,South,Can Tho,Organic Search,2023-03-05
+CUST_02265,Central,Da Nang,Social Ads,2022-09-22
+CUST_02266,South,Can Tho,Social Ads,2022-10-02
+CUST_02267,North,Hanoi,Organic Search,2023-07-24
+CUST_02268,Central,Hue,Direct,2022-08-16
+CUST_02269,Central,Da Nang,Direct,2022-06-17
+CUST_02270,North,Hai Phong,Organic Search,2023-02-18
+CUST_02271,Central,Hue,Social Ads,2023-07-03
+CUST_02272,Central,Da Nang,Direct,2023-03-03
+CUST_02273,North,Hanoi,Direct,2022-08-27
+CUST_02274,North,Hai Phong,Social Ads,2023-07-23
+CUST_02275,North,Hanoi,Direct,2022-12-24
+CUST_02276,South,Binh Duong,Organic Search,2023-06-19
+CUST_02277,Central,Nha Trang,Organic Search,2022-09-18
+CUST_02278,South,Binh Duong,Direct,2023-10-06
+CUST_02279,North,Hanoi,Direct,2022-11-01
+CUST_02280,Central,Nha Trang,Direct,2023-11-07
+CUST_02281,Central,Hue,Organic Search,2022-12-21
+CUST_02282,South,Can Tho,Social Ads,2023-06-29
+CUST_02283,South,Ho Chi Minh City,Direct,2023-02-27
+CUST_02284,Central,Hue,Organic Search,2022-07-12
+CUST_02285,South,Binh Duong,Social Ads,2022-07-24
+CUST_02286,South,Ho Chi Minh City,Social Ads,2023-01-05
+CUST_02287,North,Hanoi,Organic Search,2022-09-13
+CUST_02288,North,Hai Phong,Social Ads,2023-04-25
+CUST_02289,South,Can Tho,Organic Search,2022-08-14
+CUST_02290,South,Can Tho,Email Marketing,2023-04-15
+CUST_02291,North,Hai Phong,Organic Search,2022-09-19
+CUST_02292,Central,Da Nang,Organic Search,2022-09-06
+CUST_02293,Central,Da Nang,Organic Search,2022-12-16
+CUST_02294,South,Ho Chi Minh City,Organic Search,2023-04-11
+CUST_02295,South,Ho Chi Minh City,Organic Search,2023-01-02
+CUST_02296,South,Binh Duong,Social Ads,2022-12-06
+CUST_02297,Central,Nha Trang,Organic Search,2022-12-01
+CUST_02298,South,Can Tho,Organic Search,2022-12-01
+CUST_02299,South,Ho Chi Minh City,Organic Search,2023-01-05
+CUST_02300,Central,Hue,Social Ads,2023-08-25
+CUST_02301,North,Quang Ninh,Organic Search,2023-04-09
+CUST_02302,North,Hanoi,Social Ads,2023-01-14
+CUST_02303,Central,Hue,Direct,2023-07-10
+CUST_02304,Central,Hue,Direct,2023-03-12
+CUST_02305,Central,Da Nang,Organic Search,2023-10-26
+CUST_02306,South,Can Tho,Email Marketing,2023-03-31
+CUST_02307,Central,Hue,Direct,2022-09-25
+CUST_02308,Central,Hue,Organic Search,2023-04-01
+CUST_02309,Central,Nha Trang,Social Ads,2023-07-23
+CUST_02310,North,Hai Phong,Direct,2022-09-24
+CUST_02311,North,Hanoi,Organic Search,2022-09-18
+CUST_02312,South,Ho Chi Minh City,Social Ads,2023-04-20
+CUST_02313,South,Can Tho,Social Ads,2023-09-21
+CUST_02314,South,Binh Duong,Organic Search,2022-11-28
+CUST_02315,South,Ho Chi Minh City,Email Marketing,2023-03-01
+CUST_02316,South,Ho Chi Minh City,Organic Search,2023-05-20
+CUST_02317,South,Binh Duong,Organic Search,2023-05-25
+CUST_02318,North,Hai Phong,Organic Search,2022-08-18
+CUST_02319,Central,Da Nang,Social Ads,2022-12-31
+CUST_02320,North,Hanoi,Email Marketing,2023-11-19
+CUST_02321,South,Can Tho,Direct,2023-09-23
+CUST_02322,South,Can Tho,Email Marketing,2023-07-22
+CUST_02323,South,Can Tho,Social Ads,2022-06-14
+CUST_02324,South,Ho Chi Minh City,Social Ads,2023-01-12
+CUST_02325,South,Can Tho,Social Ads,2022-06-28
+CUST_02326,North,Quang Ninh,Organic Search,2022-11-10
+CUST_02327,South,Ho Chi Minh City,Email Marketing,2023-09-11
+CUST_02328,South,Can Tho,Social Ads,2022-12-27
+CUST_02329,Central,Da Nang,Social Ads,2022-08-30
+CUST_02330,Central,Hue,Social Ads,2023-06-25
+CUST_02331,Central,Da Nang,Direct,2023-07-15
+CUST_02332,South,Ho Chi Minh City,Organic Search,2023-05-20
+CUST_02333,North,Quang Ninh,Direct,2023-08-11
+CUST_02334,South,Ho Chi Minh City,Direct,2023-06-15
+CUST_02335,Central,Nha Trang,Direct,2023-05-09
+CUST_02336,Central,Hue,Organic Search,2023-09-24
+CUST_02337,North,Hai Phong,Organic Search,2022-11-23
+CUST_02338,South,Can Tho,Social Ads,2023-02-02
+CUST_02339,Central,Hue,Email Marketing,2023-04-01
+CUST_02340,South,Can Tho,Email Marketing,2023-05-28
+CUST_02341,South,Binh Duong,Social Ads,2023-02-13
+CUST_02342,South,Binh Duong,Organic Search,2023-01-25
+CUST_02343,Central,Da Nang,Organic Search,2022-08-29
+CUST_02344,South,Binh Duong,Social Ads,2023-05-11
+CUST_02345,Central,Da Nang,Organic Search,2022-08-06
+CUST_02346,South,Binh Duong,Social Ads,2023-02-12
+CUST_02347,North,Hanoi,Direct,2023-01-07
+CUST_02348,North,Hanoi,Social Ads,2023-07-25
+CUST_02349,South,Binh Duong,Social Ads,2023-02-13
+CUST_02350,South,Binh Duong,Organic Search,2022-06-03
+CUST_02351,South,Ho Chi Minh City,Organic Search,2023-03-01
+CUST_02352,North,Hai Phong,Direct,2022-09-25
+CUST_02353,South,Can Tho,Social Ads,2022-12-23
+CUST_02354,Central,Hue,Organic Search,2022-11-08
+CUST_02355,Central,Hue,Organic Search,2022-08-29
+CUST_02356,North,Quang Ninh,Organic Search,2023-10-24
+CUST_02357,Central,Nha Trang,Direct,2022-10-15
+CUST_02358,Central,Hue,Social Ads,2023-03-01
+CUST_02359,North,Quang Ninh,Social Ads,2023-08-22
+CUST_02360,South,Binh Duong,Social Ads,2022-12-14
+CUST_02361,North,Hanoi,Organic Search,2023-10-20
+CUST_02362,South,Binh Duong,Social Ads,2023-01-05
+CUST_02363,Central,Nha Trang,Organic Search,2023-10-25
+CUST_02364,North,Hanoi,Email Marketing,2023-01-30
+CUST_02365,Central,Nha Trang,Organic Search,2022-06-08
+CUST_02366,Central,Nha Trang,Social Ads,2023-09-12
+CUST_02367,South,Can Tho,Organic Search,2023-09-10
+CUST_02368,South,Can Tho,Direct,2023-11-02
+CUST_02369,South,Can Tho,Organic Search,2022-08-06
+CUST_02370,Central,Nha Trang,Email Marketing,2023-08-30
+CUST_02371,Central,Nha Trang,Organic Search,2022-12-02
+CUST_02372,South,Binh Duong,Direct,2023-08-29
+CUST_02373,South,Can Tho,Direct,2023-11-03
+CUST_02374,South,Ho Chi Minh City,Organic Search,2022-09-16
+CUST_02375,South,Binh Duong,Organic Search,2022-12-18
+CUST_02376,South,Ho Chi Minh City,Social Ads,2022-10-24
+CUST_02377,North,Hanoi,Direct,2022-11-12
+CUST_02378,Central,Da Nang,Email Marketing,2023-04-18
+CUST_02379,South,Binh Duong,Organic Search,2023-01-09
+CUST_02380,Central,Hue,Social Ads,2023-05-21
+CUST_02381,North,Hanoi,Organic Search,2023-05-31
+CUST_02382,South,Ho Chi Minh City,Organic Search,2022-09-18
+CUST_02383,South,Can Tho,Social Ads,2022-06-24
+CUST_02384,South,Binh Duong,Organic Search,2023-07-08
+CUST_02385,South,Binh Duong,Organic Search,2022-09-07
+CUST_02386,North,Hai Phong,Email Marketing,2022-09-16
+CUST_02387,North,Hai Phong,Direct,2023-04-21
+CUST_02388,South,Binh Duong,Direct,2022-10-21
+CUST_02389,Central,Nha Trang,Organic Search,2022-09-11
+CUST_02390,South,Ho Chi Minh City,Email Marketing,2022-11-13
+CUST_02391,Central,Nha Trang,Social Ads,2023-03-10
+CUST_02392,North,Hai Phong,Social Ads,2023-08-31
+CUST_02393,South,Binh Duong,Organic Search,2023-11-16
+CUST_02394,South,Ho Chi Minh City,Email Marketing,2023-07-01
+CUST_02395,Central,Da Nang,Social Ads,2023-09-29
+CUST_02396,North,Quang Ninh,Direct,2023-03-14
+CUST_02397,South,Binh Duong,Direct,2023-01-07
+CUST_02398,South,Ho Chi Minh City,Direct,2023-08-17
+CUST_02399,South,Binh Duong,Direct,2022-11-11
+CUST_02400,Central,Da Nang,Email Marketing,2023-08-13
+CUST_02401,Central,Nha Trang,Organic Search,2023-11-22
+CUST_02402,North,Hanoi,Organic Search,2022-12-28
+CUST_02403,North,Hanoi,Direct,2023-05-09
+CUST_02404,North,Quang Ninh,Social Ads,2023-07-27
+CUST_02405,North,Quang Ninh,Social Ads,2023-07-29
+CUST_02406,South,Ho Chi Minh City,Direct,2022-09-20
+CUST_02407,Central,Da Nang,Social Ads,2023-11-02
+CUST_02408,South,Can Tho,Direct,2023-02-27
+CUST_02409,South,Ho Chi Minh City,Organic Search,2022-06-23
+CUST_02410,North,Quang Ninh,Email Marketing,2022-08-03
+CUST_02411,Central,Nha Trang,Organic Search,2023-06-28
+CUST_02412,North,Quang Ninh,Social Ads,2023-01-17
+CUST_02413,South,Ho Chi Minh City,Email Marketing,2022-07-29
+CUST_02414,Central,Da Nang,Organic Search,2023-03-08
+CUST_02415,Central,Nha Trang,Organic Search,2023-04-20
+CUST_02416,South,Ho Chi Minh City,Organic Search,2022-07-14
+CUST_02417,South,Can Tho,Social Ads,2022-12-07
+CUST_02418,Central,Hue,Social Ads,2023-02-05
+CUST_02419,South,Binh Duong,Organic Search,2023-07-27
+CUST_02420,North,Hanoi,Email Marketing,2023-05-18
+CUST_02421,South,Binh Duong,Organic Search,2022-07-17
+CUST_02422,South,Binh Duong,Social Ads,2023-04-28
+CUST_02423,North,Hanoi,Social Ads,2023-10-01
+CUST_02424,South,Can Tho,Organic Search,2022-06-30
+CUST_02425,North,Hanoi,Organic Search,2023-11-15
+CUST_02426,Central,Hue,Email Marketing,2022-07-22
+CUST_02427,South,Ho Chi Minh City,Direct,2023-05-03
+CUST_02428,Central,Da Nang,Organic Search,2022-12-07
+CUST_02429,Central,Hue,Direct,2023-06-30
+CUST_02430,North,Hai Phong,Social Ads,2023-08-30
+CUST_02431,North,Hanoi,Organic Search,2023-09-04
+CUST_02432,Central,Da Nang,Direct,2023-09-13
+CUST_02433,Central,Da Nang,Social Ads,2023-08-15
+CUST_02434,South,Binh Duong,Organic Search,2022-11-15
+CUST_02435,Central,Hue,Email Marketing,2023-02-07
+CUST_02436,North,Hanoi,Organic Search,2023-06-24
+CUST_02437,Central,Da Nang,Organic Search,2022-08-30
+CUST_02438,Central,Nha Trang,Organic Search,2023-04-08
+CUST_02439,Central,Da Nang,Direct,2023-03-14
+CUST_02440,North,Quang Ninh,Direct,2023-11-14
+CUST_02441,North,Hai Phong,Email Marketing,2022-06-27
+CUST_02442,South,Ho Chi Minh City,Organic Search,2022-07-22
+CUST_02443,South,Ho Chi Minh City,Direct,2022-06-17
+CUST_02444,Central,Da Nang,Social Ads,2023-03-23
+CUST_02445,Central,Nha Trang,Organic Search,2023-03-25
+CUST_02446,Central,Hue,Organic Search,2023-04-16
+CUST_02447,South,Can Tho,Direct,2022-10-09
+CUST_02448,South,Ho Chi Minh City,Organic Search,2022-11-14
+CUST_02449,Central,Nha Trang,Social Ads,2023-01-12
+CUST_02450,Central,Da Nang,Social Ads,2022-06-26
+CUST_02451,Central,Hue,Organic Search,2023-07-12
+CUST_02452,Central,Nha Trang,Email Marketing,2022-06-29
+CUST_02453,Central,Nha Trang,Direct,2023-05-27
+CUST_02454,North,Hai Phong,Social Ads,2023-01-31
+CUST_02455,Central,Nha Trang,Direct,2023-11-22
+CUST_02456,Central,Da Nang,Social Ads,2023-06-09
+CUST_02457,Central,Nha Trang,Direct,2023-02-12
+CUST_02458,South,Can Tho,Organic Search,2023-06-14
+CUST_02459,South,Can Tho,Social Ads,2022-08-03
+CUST_02460,Central,Da Nang,Organic Search,2022-09-06
+CUST_02461,North,Quang Ninh,Social Ads,2023-02-25
+CUST_02462,Central,Nha Trang,Social Ads,2023-09-07
+CUST_02463,South,Binh Duong,Organic Search,2023-08-17
+CUST_02464,Central,Da Nang,Email Marketing,2022-12-21
+CUST_02465,South,Can Tho,Organic Search,2022-11-01
+CUST_02466,Central,Nha Trang,Organic Search,2023-11-03
+CUST_02467,North,Hai Phong,Social Ads,2023-04-02
+CUST_02468,Central,Nha Trang,Social Ads,2022-08-03
+CUST_02469,Central,Nha Trang,Organic Search,2022-09-30
+CUST_02470,South,Ho Chi Minh City,Social Ads,2023-08-26
+CUST_02471,Central,Hue,Direct,2023-09-29
+CUST_02472,North,Hanoi,Organic Search,2023-10-04
+CUST_02473,Central,Hue,Email Marketing,2022-06-04
+CUST_02474,Central,Hue,Organic Search,2023-08-19
+CUST_02475,South,Binh Duong,Social Ads,2022-07-31
+CUST_02476,South,Binh Duong,Organic Search,2023-08-11
+CUST_02477,South,Can Tho,Direct,2023-09-20
+CUST_02478,South,Can Tho,Direct,2022-12-13
+CUST_02479,South,Can Tho,Organic Search,2022-09-13
+CUST_02480,North,Hai Phong,Organic Search,2023-06-21
+CUST_02481,Central,Hue,Organic Search,2022-07-07
+CUST_02482,South,Binh Duong,Organic Search,2023-04-09
+CUST_02483,South,Binh Duong,Email Marketing,2022-11-27
+CUST_02484,South,Binh Duong,Social Ads,2023-01-16
+CUST_02485,North,Hanoi,Social Ads,2023-08-20
+CUST_02486,South,Can Tho,Email Marketing,2023-11-19
+CUST_02487,North,Hai Phong,Direct,2023-01-04
+CUST_02488,North,Hai Phong,Direct,2022-11-04
+CUST_02489,South,Can Tho,Organic Search,2023-08-25
+CUST_02490,Central,Nha Trang,Organic Search,2023-01-10
+CUST_02491,North,Hai Phong,Organic Search,2022-09-16
+CUST_02492,South,Ho Chi Minh City,Organic Search,2023-10-01
+CUST_02493,South,Can Tho,Social Ads,2023-11-18
+CUST_02494,North,Quang Ninh,Organic Search,2022-11-04
+CUST_02495,North,Hanoi,Social Ads,2022-08-25
+CUST_02496,Central,Da Nang,Social Ads,2022-08-22
+CUST_02497,Central,Nha Trang,Organic Search,2023-04-20
+CUST_02498,South,Ho Chi Minh City,Organic Search,2022-11-15
+CUST_02499,North,Hai Phong,Social Ads,2023-05-03
+CUST_02500,Central,Nha Trang,Social Ads,2023-07-16
+CUST_02501,South,Ho Chi Minh City,Direct,2022-06-04
+CUST_02502,Central,Hue,Direct,2023-09-08
+CUST_02503,North,Hanoi,Organic Search,2022-06-16
+CUST_02504,North,Hanoi,Organic Search,2022-08-01
+CUST_02505,South,Ho Chi Minh City,Organic Search,2023-06-27
+CUST_02506,South,Ho Chi Minh City,Organic Search,2023-05-02
+CUST_02507,North,Hai Phong,Social Ads,2023-11-11
+CUST_02508,North,Hai Phong,Email Marketing,2023-04-03
+CUST_02509,Central,Da Nang,Organic Search,2023-01-12
+CUST_02510,Central,Nha Trang,Organic Search,2023-05-28
+CUST_02511,Central,Nha Trang,Direct,2023-07-17
+CUST_02512,South,Ho Chi Minh City,Social Ads,2023-05-29
+CUST_02513,South,Binh Duong,Organic Search,2022-12-18
+CUST_02514,South,Ho Chi Minh City,Organic Search,2023-11-01
+CUST_02515,South,Can Tho,Email Marketing,2022-11-10
+CUST_02516,North,Hai Phong,Organic Search,2022-12-05
+CUST_02517,South,Can Tho,Social Ads,2022-10-28
+CUST_02518,South,Binh Duong,Direct,2022-11-09
+CUST_02519,Central,Nha Trang,Organic Search,2022-09-24
+CUST_02520,South,Ho Chi Minh City,Direct,2023-04-10
+CUST_02521,South,Can Tho,Organic Search,2023-06-29
+CUST_02522,Central,Nha Trang,Organic Search,2023-01-18
+CUST_02523,South,Binh Duong,Organic Search,2023-10-12
+CUST_02524,Central,Nha Trang,Email Marketing,2023-02-11
+CUST_02525,North,Hai Phong,Organic Search,2023-02-08
+CUST_02526,South,Ho Chi Minh City,Organic Search,2022-07-08
+CUST_02527,North,Hai Phong,Email Marketing,2023-10-01
+CUST_02528,North,Quang Ninh,Organic Search,2022-08-20
+CUST_02529,North,Quang Ninh,Email Marketing,2022-08-28
+CUST_02530,Central,Nha Trang,Direct,2023-10-19
+CUST_02531,Central,Nha Trang,Social Ads,2023-03-08
+CUST_02532,Central,Hue,Direct,2022-07-07
+CUST_02533,Central,Da Nang,Direct,2023-01-25
+CUST_02534,South,Can Tho,Organic Search,2023-04-15
+CUST_02535,North,Hai Phong,Email Marketing,2022-06-06
+CUST_02536,Central,Nha Trang,Email Marketing,2023-07-13
+CUST_02537,North,Hai Phong,Email Marketing,2023-05-28
+CUST_02538,South,Binh Duong,Social Ads,2022-06-07
+CUST_02539,South,Ho Chi Minh City,Social Ads,2023-04-30
+CUST_02540,Central,Nha Trang,Social Ads,2022-09-29
+CUST_02541,Central,Hue,Organic Search,2023-07-02
+CUST_02542,Central,Nha Trang,Social Ads,2022-12-21
+CUST_02543,South,Can Tho,Social Ads,2022-09-18
+CUST_02544,South,Can Tho,Direct,2023-03-01
+CUST_02545,Central,Da Nang,Organic Search,2023-01-26
+CUST_02546,South,Binh Duong,Social Ads,2022-12-02
+CUST_02547,North,Quang Ninh,Social Ads,2023-09-18
+CUST_02548,South,Binh Duong,Social Ads,2023-05-17
+CUST_02549,South,Ho Chi Minh City,Email Marketing,2023-02-19
+CUST_02550,South,Ho Chi Minh City,Direct,2022-10-01
+CUST_02551,Central,Nha Trang,Organic Search,2023-04-04
+CUST_02552,Central,Da Nang,Organic Search,2022-06-14
+CUST_02553,Central,Hue,Direct,2023-09-21
+CUST_02554,North,Hai Phong,Social Ads,2022-06-01
+CUST_02555,South,Binh Duong,Direct,2023-06-13
+CUST_02556,Central,Nha Trang,Organic Search,2022-12-04
+CUST_02557,South,Binh Duong,Organic Search,2023-06-24
+CUST_02558,South,Ho Chi Minh City,Social Ads,2022-12-13
+CUST_02559,Central,Hue,Direct,2022-06-15
+CUST_02560,South,Binh Duong,Email Marketing,2023-10-26
+CUST_02561,Central,Nha Trang,Email Marketing,2023-07-19
+CUST_02562,Central,Da Nang,Social Ads,2022-06-25
+CUST_02563,Central,Nha Trang,Direct,2022-06-18
+CUST_02564,Central,Hue,Organic Search,2023-03-14
+CUST_02565,Central,Da Nang,Social Ads,2023-10-30
+CUST_02566,South,Can Tho,Email Marketing,2023-04-09
+CUST_02567,South,Binh Duong,Social Ads,2022-06-06
+CUST_02568,South,Ho Chi Minh City,Email Marketing,2023-06-13
+CUST_02569,Central,Da Nang,Organic Search,2023-01-17
+CUST_02570,North,Quang Ninh,Organic Search,2023-05-11
+CUST_02571,South,Binh Duong,Social Ads,2022-12-07
+CUST_02572,Central,Da Nang,Email Marketing,2022-06-05
+CUST_02573,North,Quang Ninh,Organic Search,2022-06-10
+CUST_02574,North,Quang Ninh,Direct,2023-05-08
+CUST_02575,Central,Nha Trang,Organic Search,2023-05-09
+CUST_02576,Central,Da Nang,Direct,2022-11-22
+CUST_02577,Central,Hue,Social Ads,2022-07-15
+CUST_02578,North,Quang Ninh,Organic Search,2023-07-23
+CUST_02579,South,Binh Duong,Direct,2022-08-21
+CUST_02580,North,Hai Phong,Direct,2022-09-10
+CUST_02581,South,Ho Chi Minh City,Social Ads,2023-01-31
+CUST_02582,North,Hanoi,Organic Search,2023-06-22
+CUST_02583,South,Ho Chi Minh City,Organic Search,2023-11-20
+CUST_02584,South,Ho Chi Minh City,Email Marketing,2023-05-04
+CUST_02585,South,Ho Chi Minh City,Direct,2023-11-01
+CUST_02586,Central,Da Nang,Direct,2023-05-19
+CUST_02587,South,Binh Duong,Direct,2023-09-01
+CUST_02588,South,Can Tho,Direct,2022-09-04
+CUST_02589,Central,Hue,Organic Search,2022-07-01
+CUST_02590,South,Binh Duong,Social Ads,2023-05-28
+CUST_02591,North,Hai Phong,Direct,2023-11-09
+CUST_02592,North,Hai Phong,Organic Search,2023-07-03
+CUST_02593,Central,Da Nang,Organic Search,2022-12-03
+CUST_02594,South,Can Tho,Social Ads,2023-02-20
+CUST_02595,South,Ho Chi Minh City,Email Marketing,2022-07-31
+CUST_02596,North,Hai Phong,Direct,2022-12-01
+CUST_02597,South,Binh Duong,Organic Search,2023-06-04
+CUST_02598,South,Can Tho,Email Marketing,2022-08-29
+CUST_02599,North,Hanoi,Organic Search,2023-02-16
+CUST_02600,North,Quang Ninh,Organic Search,2022-11-04
+CUST_02601,South,Binh Duong,Email Marketing,2023-02-21
+CUST_02602,Central,Hue,Direct,2023-07-18
+CUST_02603,Central,Da Nang,Email Marketing,2023-09-21
+CUST_02604,North,Quang Ninh,Direct,2023-01-08
+CUST_02605,South,Ho Chi Minh City,Direct,2023-08-21
+CUST_02606,South,Binh Duong,Organic Search,2023-06-15
+CUST_02607,Central,Da Nang,Organic Search,2023-10-11
+CUST_02608,South,Can Tho,Email Marketing,2023-07-05
+CUST_02609,Central,Nha Trang,Email Marketing,2023-03-25
+CUST_02610,South,Ho Chi Minh City,Social Ads,2023-05-31
+CUST_02611,North,Hanoi,Social Ads,2022-11-19
+CUST_02612,North,Hanoi,Organic Search,2023-05-30
+CUST_02613,Central,Hue,Organic Search,2023-06-18
+CUST_02614,North,Hai Phong,Email Marketing,2023-04-26
+CUST_02615,South,Ho Chi Minh City,Organic Search,2022-07-26
+CUST_02616,Central,Hue,Social Ads,2023-03-07
+CUST_02617,South,Binh Duong,Email Marketing,2023-06-19
+CUST_02618,North,Quang Ninh,Social Ads,2022-09-15
+CUST_02619,North,Hanoi,Social Ads,2023-07-31
+CUST_02620,North,Hai Phong,Organic Search,2023-08-30
+CUST_02621,North,Hanoi,Organic Search,2023-03-18
+CUST_02622,North,Hai Phong,Organic Search,2023-11-03
+CUST_02623,South,Binh Duong,Organic Search,2023-09-07
+CUST_02624,North,Quang Ninh,Organic Search,2023-02-07
+CUST_02625,Central,Da Nang,Organic Search,2023-09-21
+CUST_02626,Central,Da Nang,Organic Search,2023-10-17
+CUST_02627,Central,Nha Trang,Organic Search,2022-07-29
+CUST_02628,South,Binh Duong,Email Marketing,2023-11-21
+CUST_02629,South,Ho Chi Minh City,Organic Search,2022-06-03
+CUST_02630,South,Ho Chi Minh City,Social Ads,2023-02-18
+CUST_02631,South,Can Tho,Email Marketing,2023-10-20
+CUST_02632,Central,Hue,Organic Search,2023-06-27
+CUST_02633,North,Hai Phong,Social Ads,2022-10-23
+CUST_02634,Central,Nha Trang,Direct,2023-05-14
+CUST_02635,Central,Nha Trang,Social Ads,2022-09-24
+CUST_02636,Central,Nha Trang,Organic Search,2022-10-07
+CUST_02637,Central,Da Nang,Direct,2023-10-06
+CUST_02638,South,Binh Duong,Direct,2022-06-26
+CUST_02639,North,Quang Ninh,Social Ads,2023-11-02
+CUST_02640,South,Can Tho,Organic Search,2023-01-31
+CUST_02641,Central,Hue,Organic Search,2022-07-05
+CUST_02642,North,Quang Ninh,Direct,2023-07-31
+CUST_02643,Central,Nha Trang,Organic Search,2022-06-27
+CUST_02644,North,Hai Phong,Organic Search,2022-11-23
+CUST_02645,South,Ho Chi Minh City,Social Ads,2022-10-09
+CUST_02646,North,Hai Phong,Email Marketing,2023-07-29
+CUST_02647,Central,Nha Trang,Organic Search,2023-01-01
+CUST_02648,North,Hanoi,Organic Search,2023-05-20
+CUST_02649,Central,Nha Trang,Social Ads,2022-07-09
+CUST_02650,North,Hanoi,Direct,2023-06-11
+CUST_02651,North,Quang Ninh,Social Ads,2023-06-19
+CUST_02652,Central,Hue,Email Marketing,2022-11-02
+CUST_02653,North,Hanoi,Organic Search,2023-09-19
+CUST_02654,Central,Da Nang,Organic Search,2023-02-09
+CUST_02655,Central,Da Nang,Social Ads,2023-05-27
+CUST_02656,North,Quang Ninh,Organic Search,2022-09-07
+CUST_02657,South,Can Tho,Social Ads,2023-10-17
+CUST_02658,Central,Nha Trang,Direct,2022-10-12
+CUST_02659,South,Ho Chi Minh City,Organic Search,2023-05-05
+CUST_02660,South,Binh Duong,Direct,2022-07-19
+CUST_02661,North,Quang Ninh,Organic Search,2022-06-25
+CUST_02662,South,Ho Chi Minh City,Social Ads,2022-08-08
+CUST_02663,South,Can Tho,Social Ads,2023-10-23
+CUST_02664,South,Binh Duong,Social Ads,2022-09-22
+CUST_02665,Central,Da Nang,Organic Search,2023-09-18
+CUST_02666,North,Hanoi,Email Marketing,2023-04-10
+CUST_02667,North,Quang Ninh,Email Marketing,2022-07-18
+CUST_02668,South,Can Tho,Direct,2023-01-25
+CUST_02669,Central,Da Nang,Email Marketing,2023-02-14
+CUST_02670,Central,Nha Trang,Organic Search,2022-10-23
+CUST_02671,Central,Nha Trang,Social Ads,2023-04-23
+CUST_02672,Central,Da Nang,Organic Search,2023-09-09
+CUST_02673,South,Ho Chi Minh City,Email Marketing,2023-09-21
+CUST_02674,Central,Da Nang,Organic Search,2023-03-11
+CUST_02675,Central,Nha Trang,Organic Search,2023-09-26
+CUST_02676,Central,Da Nang,Direct,2023-10-12
+CUST_02677,Central,Nha Trang,Organic Search,2022-07-18
+CUST_02678,North,Hai Phong,Direct,2023-05-09
+CUST_02679,Central,Hue,Organic Search,2023-07-23
+CUST_02680,South,Binh Duong,Direct,2022-06-09
+CUST_02681,North,Quang Ninh,Email Marketing,2023-04-22
+CUST_02682,North,Hanoi,Social Ads,2023-10-07
+CUST_02683,South,Ho Chi Minh City,Organic Search,2022-10-23
+CUST_02684,Central,Da Nang,Organic Search,2023-09-07
+CUST_02685,South,Binh Duong,Organic Search,2023-10-18
+CUST_02686,Central,Hue,Organic Search,2023-05-10
+CUST_02687,South,Ho Chi Minh City,Social Ads,2023-05-06
+CUST_02688,Central,Da Nang,Organic Search,2023-03-16
+CUST_02689,South,Can Tho,Organic Search,2023-01-07
+CUST_02690,Central,Nha Trang,Organic Search,2023-01-31
+CUST_02691,North,Hai Phong,Email Marketing,2023-03-10
+CUST_02692,South,Binh Duong,Organic Search,2023-02-16
+CUST_02693,North,Quang Ninh,Organic Search,2023-08-21
+CUST_02694,North,Quang Ninh,Social Ads,2023-07-21
+CUST_02695,North,Hai Phong,Organic Search,2022-12-05
+CUST_02696,South,Binh Duong,Email Marketing,2023-03-05
+CUST_02697,North,Quang Ninh,Organic Search,2022-09-25
+CUST_02698,South,Can Tho,Direct,2022-09-04
+CUST_02699,South,Can Tho,Social Ads,2022-12-17
+CUST_02700,North,Quang Ninh,Direct,2022-07-02
+CUST_02701,Central,Hue,Direct,2023-09-05
+CUST_02702,Central,Da Nang,Direct,2022-08-08
+CUST_02703,South,Binh Duong,Social Ads,2022-11-24
+CUST_02704,North,Hanoi,Social Ads,2022-10-14
+CUST_02705,Central,Nha Trang,Direct,2022-09-20
+CUST_02706,Central,Hue,Social Ads,2022-12-16
+CUST_02707,North,Hai Phong,Social Ads,2023-06-24
+CUST_02708,South,Ho Chi Minh City,Organic Search,2023-09-25
+CUST_02709,South,Can Tho,Organic Search,2022-09-10
+CUST_02710,Central,Nha Trang,Social Ads,2022-10-08
+CUST_02711,North,Hanoi,Organic Search,2023-02-09
+CUST_02712,South,Binh Duong,Social Ads,2022-11-20
+CUST_02713,South,Binh Duong,Organic Search,2023-08-06
+CUST_02714,South,Binh Duong,Social Ads,2022-09-29
+CUST_02715,North,Hai Phong,Direct,2023-01-04
+CUST_02716,South,Ho Chi Minh City,Social Ads,2023-03-22
+CUST_02717,Central,Nha Trang,Direct,2022-12-24
+CUST_02718,North,Hai Phong,Organic Search,2023-04-30
+CUST_02719,South,Can Tho,Organic Search,2023-08-06
+CUST_02720,Central,Nha Trang,Direct,2023-03-15
+CUST_02721,Central,Nha Trang,Direct,2023-02-02
+CUST_02722,North,Hanoi,Direct,2023-10-28
+CUST_02723,South,Binh Duong,Direct,2023-11-13
+CUST_02724,South,Can Tho,Direct,2023-11-20
+CUST_02725,South,Binh Duong,Direct,2022-06-09
+CUST_02726,Central,Hue,Direct,2023-08-27
+CUST_02727,North,Quang Ninh,Direct,2023-09-29
+CUST_02728,South,Binh Duong,Organic Search,2023-08-09
+CUST_02729,South,Binh Duong,Organic Search,2023-07-10
+CUST_02730,North,Quang Ninh,Social Ads,2022-12-15
+CUST_02731,South,Can Tho,Social Ads,2023-06-28
+CUST_02732,South,Ho Chi Minh City,Direct,2023-04-10
+CUST_02733,Central,Hue,Organic Search,2023-08-23
+CUST_02734,South,Can Tho,Organic Search,2022-12-07
+CUST_02735,South,Binh Duong,Direct,2023-07-07
+CUST_02736,Central,Hue,Organic Search,2023-07-29
+CUST_02737,South,Can Tho,Direct,2023-08-25
+CUST_02738,Central,Da Nang,Organic Search,2022-09-01
+CUST_02739,Central,Nha Trang,Social Ads,2023-09-10
+CUST_02740,Central,Hue,Social Ads,2022-09-26
+CUST_02741,South,Ho Chi Minh City,Organic Search,2023-10-20
+CUST_02742,North,Hanoi,Organic Search,2022-06-21
+CUST_02743,South,Binh Duong,Organic Search,2022-09-29
+CUST_02744,North,Hanoi,Organic Search,2023-04-25
+CUST_02745,South,Can Tho,Organic Search,2023-03-21
+CUST_02746,North,Hai Phong,Direct,2023-06-07
+CUST_02747,South,Ho Chi Minh City,Organic Search,2023-01-04
+CUST_02748,South,Ho Chi Minh City,Social Ads,2022-06-02
+CUST_02749,Central,Nha Trang,Organic Search,2023-04-30
+CUST_02750,South,Can Tho,Email Marketing,2023-03-03
+CUST_02751,South,Ho Chi Minh City,Direct,2023-03-02
+CUST_02752,Central,Da Nang,Email Marketing,2022-12-21
+CUST_02753,North,Hai Phong,Email Marketing,2023-09-24
+CUST_02754,South,Binh Duong,Organic Search,2023-08-02
+CUST_02755,North,Quang Ninh,Direct,2022-09-06
+CUST_02756,North,Hanoi,Organic Search,2022-06-22
+CUST_02757,North,Quang Ninh,Email Marketing,2022-09-06
+CUST_02758,Central,Nha Trang,Social Ads,2022-06-27
+CUST_02759,Central,Da Nang,Social Ads,2023-06-19
+CUST_02760,Central,Da Nang,Email Marketing,2023-05-01
+CUST_02761,Central,Nha Trang,Direct,2023-02-06
+CUST_02762,North,Hai Phong,Email Marketing,2023-04-16
+CUST_02763,South,Binh Duong,Organic Search,2023-08-11
+CUST_02764,South,Ho Chi Minh City,Organic Search,2023-08-23
+CUST_02765,South,Ho Chi Minh City,Organic Search,2023-01-21
+CUST_02766,North,Hanoi,Social Ads,2023-04-16
+CUST_02767,Central,Da Nang,Social Ads,2023-04-08
+CUST_02768,Central,Hue,Organic Search,2023-10-26
+CUST_02769,North,Hanoi,Direct,2023-07-17
+CUST_02770,North,Quang Ninh,Organic Search,2022-11-17
+CUST_02771,South,Can Tho,Direct,2023-09-22
+CUST_02772,North,Quang Ninh,Email Marketing,2023-01-01
+CUST_02773,North,Hai Phong,Social Ads,2023-07-15
+CUST_02774,South,Ho Chi Minh City,Social Ads,2023-11-10
+CUST_02775,North,Hai Phong,Organic Search,2023-08-11
+CUST_02776,South,Ho Chi Minh City,Organic Search,2022-07-29
+CUST_02777,Central,Nha Trang,Direct,2022-09-20
+CUST_02778,Central,Nha Trang,Social Ads,2023-08-04
+CUST_02779,South,Ho Chi Minh City,Organic Search,2022-08-06
+CUST_02780,South,Can Tho,Email Marketing,2022-06-07
+CUST_02781,South,Can Tho,Direct,2022-10-18
+CUST_02782,South,Ho Chi Minh City,Direct,2023-02-18
+CUST_02783,Central,Da Nang,Social Ads,2022-08-09
+CUST_02784,South,Binh Duong,Email Marketing,2022-08-22
+CUST_02785,South,Ho Chi Minh City,Organic Search,2022-11-30
+CUST_02786,Central,Hue,Organic Search,2023-04-20
+CUST_02787,Central,Da Nang,Email Marketing,2023-03-21
+CUST_02788,Central,Hue,Email Marketing,2023-08-06
+CUST_02789,North,Hanoi,Social Ads,2023-11-12
+CUST_02790,South,Can Tho,Organic Search,2022-06-18
+CUST_02791,North,Hai Phong,Organic Search,2023-06-07
+CUST_02792,South,Can Tho,Direct,2022-08-28
+CUST_02793,Central,Hue,Direct,2022-12-12
+CUST_02794,North,Hanoi,Organic Search,2022-12-03
+CUST_02795,North,Hai Phong,Organic Search,2023-06-14
+CUST_02796,Central,Nha Trang,Direct,2022-10-17
+CUST_02797,Central,Hue,Direct,2023-09-27
+CUST_02798,South,Ho Chi Minh City,Social Ads,2022-12-24
+CUST_02799,Central,Nha Trang,Social Ads,2023-08-15
+CUST_02800,North,Quang Ninh,Email Marketing,2023-10-28
+CUST_02801,North,Quang Ninh,Organic Search,2023-03-03
+CUST_02802,Central,Nha Trang,Social Ads,2022-07-25
+CUST_02803,South,Binh Duong,Social Ads,2023-06-14
+CUST_02804,Central,Nha Trang,Social Ads,2023-01-15
+CUST_02805,South,Can Tho,Email Marketing,2022-11-30
+CUST_02806,South,Ho Chi Minh City,Social Ads,2023-02-02
+CUST_02807,South,Can Tho,Social Ads,2022-11-09
+CUST_02808,Central,Da Nang,Organic Search,2022-10-30
+CUST_02809,South,Binh Duong,Direct,2023-11-17
+CUST_02810,South,Can Tho,Organic Search,2022-10-29
+CUST_02811,South,Binh Duong,Organic Search,2023-02-03
+CUST_02812,North,Hai Phong,Social Ads,2023-06-21
+CUST_02813,Central,Hue,Social Ads,2022-09-28
+CUST_02814,South,Binh Duong,Email Marketing,2023-04-30
+CUST_02815,South,Can Tho,Direct,2023-09-27
+CUST_02816,Central,Hue,Direct,2023-08-13
+CUST_02817,South,Can Tho,Organic Search,2022-06-16
+CUST_02818,Central,Nha Trang,Social Ads,2023-01-05
+CUST_02819,Central,Nha Trang,Email Marketing,2022-06-01
+CUST_02820,North,Hanoi,Social Ads,2023-04-24
+CUST_02821,South,Can Tho,Direct,2022-11-23
+CUST_02822,Central,Hue,Social Ads,2023-09-26
+CUST_02823,South,Can Tho,Organic Search,2022-09-03
+CUST_02824,North,Hanoi,Social Ads,2023-09-03
+CUST_02825,North,Quang Ninh,Organic Search,2022-12-02
+CUST_02826,Central,Nha Trang,Organic Search,2023-10-10
+CUST_02827,Central,Da Nang,Organic Search,2022-09-16
+CUST_02828,South,Ho Chi Minh City,Organic Search,2022-10-24
+CUST_02829,North,Hai Phong,Social Ads,2022-12-07
+CUST_02830,Central,Da Nang,Email Marketing,2023-11-15
+CUST_02831,South,Binh Duong,Social Ads,2023-07-02
+CUST_02832,Central,Nha Trang,Direct,2023-08-15
+CUST_02833,Central,Nha Trang,Social Ads,2023-03-26
+CUST_02834,North,Hai Phong,Organic Search,2023-08-04
+CUST_02835,Central,Nha Trang,Organic Search,2023-05-05
+CUST_02836,Central,Da Nang,Email Marketing,2023-05-27
+CUST_02837,Central,Da Nang,Social Ads,2023-08-27
+CUST_02838,South,Ho Chi Minh City,Email Marketing,2023-11-13
+CUST_02839,South,Binh Duong,Organic Search,2023-04-07
+CUST_02840,South,Can Tho,Direct,2023-01-25
+CUST_02841,North,Hanoi,Direct,2023-05-19
+CUST_02842,Central,Da Nang,Email Marketing,2023-07-06
+CUST_02843,Central,Hue,Organic Search,2023-11-15
+CUST_02844,South,Ho Chi Minh City,Email Marketing,2023-06-13
+CUST_02845,South,Can Tho,Social Ads,2023-10-29
+CUST_02846,Central,Hue,Direct,2023-07-01
+CUST_02847,South,Ho Chi Minh City,Social Ads,2023-10-27
+CUST_02848,South,Ho Chi Minh City,Social Ads,2023-07-11
+CUST_02849,North,Hai Phong,Social Ads,2023-09-21
+CUST_02850,South,Can Tho,Direct,2022-09-12
+CUST_02851,South,Ho Chi Minh City,Organic Search,2023-11-18
+CUST_02852,Central,Hue,Social Ads,2022-12-06
+CUST_02853,North,Hai Phong,Social Ads,2023-08-05
+CUST_02854,South,Ho Chi Minh City,Direct,2022-12-29
+CUST_02855,North,Hai Phong,Social Ads,2023-02-03
+CUST_02856,North,Hanoi,Direct,2023-07-09
+CUST_02857,Central,Da Nang,Social Ads,2023-03-19
+CUST_02858,Central,Da Nang,Direct,2023-06-22
+CUST_02859,Central,Da Nang,Direct,2022-07-13
+CUST_02860,Central,Da Nang,Direct,2023-08-25
+CUST_02861,South,Binh Duong,Direct,2023-01-07
+CUST_02862,Central,Da Nang,Social Ads,2023-07-31
+CUST_02863,South,Binh Duong,Organic Search,2022-11-02
+CUST_02864,South,Binh Duong,Direct,2023-04-18
+CUST_02865,South,Binh Duong,Organic Search,2023-04-14
+CUST_02866,South,Binh Duong,Organic Search,2022-08-15
+CUST_02867,South,Ho Chi Minh City,Direct,2023-02-12
+CUST_02868,Central,Hue,Social Ads,2023-05-10
+CUST_02869,North,Quang Ninh,Social Ads,2023-08-26
+CUST_02870,South,Can Tho,Email Marketing,2023-09-23
+CUST_02871,Central,Da Nang,Organic Search,2022-12-25
+CUST_02872,Central,Hue,Organic Search,2023-05-14
+CUST_02873,South,Binh Duong,Organic Search,2022-09-03
+CUST_02874,South,Binh Duong,Organic Search,2023-09-27
+CUST_02875,South,Can Tho,Direct,2023-09-12
+CUST_02876,South,Ho Chi Minh City,Direct,2023-11-22
+CUST_02877,South,Ho Chi Minh City,Social Ads,2023-02-18
+CUST_02878,South,Ho Chi Minh City,Organic Search,2022-12-11
+CUST_02879,Central,Hue,Social Ads,2023-07-15
+CUST_02880,South,Ho Chi Minh City,Organic Search,2023-06-26
+CUST_02881,South,Can Tho,Direct,2022-09-23
+CUST_02882,South,Ho Chi Minh City,Social Ads,2023-03-19
+CUST_02883,Central,Da Nang,Organic Search,2023-05-14
+CUST_02884,South,Ho Chi Minh City,Direct,2023-02-01
+CUST_02885,Central,Da Nang,Direct,2022-12-18
+CUST_02886,South,Binh Duong,Organic Search,2022-10-08
+CUST_02887,South,Binh Duong,Social Ads,2023-01-09
+CUST_02888,North,Quang Ninh,Social Ads,2022-10-11
+CUST_02889,South,Can Tho,Organic Search,2022-11-10
+CUST_02890,South,Ho Chi Minh City,Organic Search,2022-09-08
+CUST_02891,South,Binh Duong,Direct,2022-12-21
+CUST_02892,North,Hai Phong,Email Marketing,2023-05-08
+CUST_02893,Central,Nha Trang,Social Ads,2022-12-21
+CUST_02894,Central,Hue,Social Ads,2022-08-16
+CUST_02895,North,Hai Phong,Social Ads,2023-08-07
+CUST_02896,South,Can Tho,Social Ads,2023-01-19
+CUST_02897,North,Hanoi,Organic Search,2023-04-12
+CUST_02898,South,Can Tho,Social Ads,2023-03-10
+CUST_02899,Central,Nha Trang,Email Marketing,2023-03-01
+CUST_02900,Central,Da Nang,Direct,2023-01-23
+CUST_02901,South,Ho Chi Minh City,Email Marketing,2023-07-14
+CUST_02902,North,Quang Ninh,Organic Search,2023-09-05
+CUST_02903,South,Can Tho,Social Ads,2023-10-02
+CUST_02904,North,Quang Ninh,Social Ads,2023-01-26
+CUST_02905,South,Can Tho,Organic Search,2022-12-02
+CUST_02906,Central,Hue,Organic Search,2022-07-15
+CUST_02907,North,Quang Ninh,Direct,2023-01-26
+CUST_02908,South,Can Tho,Direct,2023-11-18
+CUST_02909,North,Hanoi,Social Ads,2022-10-19
+CUST_02910,Central,Hue,Organic Search,2023-08-31
+CUST_02911,Central,Da Nang,Social Ads,2023-07-14
+CUST_02912,South,Can Tho,Organic Search,2023-05-23
+CUST_02913,Central,Nha Trang,Organic Search,2023-04-02
+CUST_02914,Central,Da Nang,Social Ads,2023-07-14
+CUST_02915,Central,Nha Trang,Organic Search,2022-07-24
+CUST_02916,South,Can Tho,Email Marketing,2022-08-09
+CUST_02917,South,Ho Chi Minh City,Social Ads,2022-09-14
+CUST_02918,North,Hanoi,Organic Search,2023-07-19
+CUST_02919,South,Binh Duong,Organic Search,2023-01-20
+CUST_02920,Central,Nha Trang,Direct,2022-09-21
+CUST_02921,North,Quang Ninh,Organic Search,2022-06-25
+CUST_02922,South,Can Tho,Organic Search,2023-02-20
+CUST_02923,South,Can Tho,Social Ads,2023-01-02
+CUST_02924,Central,Hue,Organic Search,2022-09-05
+CUST_02925,South,Can Tho,Social Ads,2022-06-13
+CUST_02926,Central,Da Nang,Social Ads,2023-07-13
+CUST_02927,Central,Da Nang,Organic Search,2023-07-26
+CUST_02928,Central,Nha Trang,Direct,2022-10-11
+CUST_02929,South,Can Tho,Social Ads,2023-02-22
+CUST_02930,Central,Da Nang,Social Ads,2022-10-15
+CUST_02931,Central,Nha Trang,Organic Search,2023-01-07
+CUST_02932,South,Ho Chi Minh City,Social Ads,2022-07-29
+CUST_02933,Central,Hue,Organic Search,2023-10-24
+CUST_02934,North,Hanoi,Social Ads,2023-06-25
+CUST_02935,Central,Hue,Organic Search,2023-09-30
+CUST_02936,Central,Hue,Email Marketing,2022-11-07
+CUST_02937,South,Binh Duong,Organic Search,2023-09-15
+CUST_02938,South,Binh Duong,Email Marketing,2023-03-07
+CUST_02939,South,Binh Duong,Email Marketing,2022-09-15
+CUST_02940,South,Ho Chi Minh City,Social Ads,2022-11-27
+CUST_02941,North,Hanoi,Organic Search,2023-08-13
+CUST_02942,South,Binh Duong,Social Ads,2023-07-24
+CUST_02943,North,Quang Ninh,Email Marketing,2023-06-24
+CUST_02944,South,Ho Chi Minh City,Social Ads,2022-10-01
+CUST_02945,South,Ho Chi Minh City,Social Ads,2023-05-16
+CUST_02946,South,Can Tho,Organic Search,2023-10-22
+CUST_02947,South,Ho Chi Minh City,Direct,2022-06-27
+CUST_02948,North,Hanoi,Organic Search,2022-11-21
+CUST_02949,North,Quang Ninh,Organic Search,2022-07-14
+CUST_02950,North,Hai Phong,Organic Search,2022-07-27
+CUST_02951,South,Ho Chi Minh City,Social Ads,2023-11-21
+CUST_02952,North,Hai Phong,Email Marketing,2022-10-08
+CUST_02953,South,Can Tho,Direct,2022-09-05
+CUST_02954,North,Hai Phong,Organic Search,2022-07-10
+CUST_02955,Central,Nha Trang,Social Ads,2023-11-12
+CUST_02956,South,Ho Chi Minh City,Direct,2023-02-09
+CUST_02957,South,Can Tho,Social Ads,2023-08-02
+CUST_02958,South,Binh Duong,Organic Search,2022-10-14
+CUST_02959,South,Can Tho,Social Ads,2023-05-13
+CUST_02960,North,Quang Ninh,Social Ads,2023-09-22
+CUST_02961,North,Hai Phong,Email Marketing,2023-05-29
+CUST_02962,North,Hai Phong,Direct,2023-03-07
+CUST_02963,South,Binh Duong,Organic Search,2022-09-22
+CUST_02964,Central,Hue,Direct,2022-10-05
+CUST_02965,South,Binh Duong,Organic Search,2023-04-19
+CUST_02966,Central,Nha Trang,Email Marketing,2023-01-30
+CUST_02967,South,Binh Duong,Social Ads,2022-06-26
+CUST_02968,South,Ho Chi Minh City,Organic Search,2022-09-14
+CUST_02969,Central,Hue,Social Ads,2023-01-20
+CUST_02970,South,Binh Duong,Organic Search,2022-09-05
+CUST_02971,Central,Hue,Organic Search,2023-03-27
+CUST_02972,Central,Da Nang,Social Ads,2022-11-10
+CUST_02973,South,Ho Chi Minh City,Direct,2022-11-05
+CUST_02974,North,Quang Ninh,Direct,2022-07-29
+CUST_02975,Central,Da Nang,Social Ads,2023-02-27
+CUST_02976,North,Hanoi,Organic Search,2022-09-10
+CUST_02977,Central,Nha Trang,Social Ads,2023-05-07
+CUST_02978,Central,Da Nang,Social Ads,2023-10-20
+CUST_02979,Central,Nha Trang,Organic Search,2023-10-06
+CUST_02980,North,Hai Phong,Email Marketing,2023-05-27
+CUST_02981,Central,Nha Trang,Email Marketing,2023-08-11
+CUST_02982,South,Can Tho,Organic Search,2023-10-11
+CUST_02983,South,Binh Duong,Direct,2023-06-04
+CUST_02984,Central,Nha Trang,Social Ads,2022-10-17
+CUST_02985,South,Ho Chi Minh City,Organic Search,2023-02-26
+CUST_02986,South,Binh Duong,Social Ads,2023-09-06
+CUST_02987,South,Binh Duong,Organic Search,2023-05-27
+CUST_02988,Central,Da Nang,Organic Search,2022-12-13
+CUST_02989,South,Ho Chi Minh City,Email Marketing,2022-08-30
+CUST_02990,Central,Da Nang,Social Ads,2022-08-17
+CUST_02991,North,Hanoi,Organic Search,2022-12-21
+CUST_02992,North,Hai Phong,Social Ads,2023-08-09
+CUST_02993,South,Binh Duong,Email Marketing,2023-03-26
+CUST_02994,Central,Hue,Social Ads,2022-07-03
+CUST_02995,Central,Da Nang,Email Marketing,2023-10-09
+CUST_02996,Central,Hue,Email Marketing,2023-01-05
+CUST_02997,Central,Da Nang,Organic Search,2022-12-28
+CUST_02998,South,Binh Duong,Direct,2023-08-17
+CUST_02999,North,Hanoi,Direct,2022-12-21
+CUST_03000,South,Binh Duong,Direct,2023-04-30

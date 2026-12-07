@@ -1,0 +1,126 @@
+product_id,product_name,category,sub_category,unit_price,unit_cost
+PROD_0001,Audio Item 001,Electronics,Audio,150.21,106.81
+PROD_0002,Smart Accessories Item 002,Electronics,Smart Accessories,134.67,95.76
+PROD_0003,Peripherals Item 003,Electronics,Peripherals,108.34,77.04
+PROD_0004,Audio Item 004,Electronics,Audio,194.9,138.59
+PROD_0005,Smart Accessories Item 005,Electronics,Smart Accessories,117.77,83.74
+PROD_0006,Peripherals Item 006,Electronics,Peripherals,125.38,89.16
+PROD_0007,Audio Item 007,Electronics,Audio,123.54,87.85
+PROD_0008,Smart Accessories Item 008,Electronics,Smart Accessories,187.05,133.01
+PROD_0009,Peripherals Item 009,Electronics,Peripherals,173.42,123.32
+PROD_0010,Audio Item 010,Electronics,Audio,144.47,102.73
+PROD_0011,Smart Accessories Item 011,Electronics,Smart Accessories,191.54,136.2
+PROD_0012,Peripherals Item 012,Electronics,Peripherals,106.24,75.55
+PROD_0013,Audio Item 013,Electronics,Audio,185.7,132.05
+PROD_0014,Smart Accessories Item 014,Electronics,Smart Accessories,106.96,76.06
+PROD_0015,Peripherals Item 015,Electronics,Peripherals,138.21,98.28
+PROD_0016,Audio Item 016,Electronics,Audio,106.35,75.63
+PROD_0017,Smart Accessories Item 017,Electronics,Smart Accessories,195.65,139.13
+PROD_0018,Peripherals Item 018,Electronics,Peripherals,187.66,133.45
+PROD_0019,Audio Item 019,Electronics,Audio,156.51,111.3
+PROD_0020,Smart Accessories Item 020,Electronics,Smart Accessories,121.84,86.64
+PROD_0021,Peripherals Item 021,Electronics,Peripherals,127.41,90.6
+PROD_0022,Audio Item 022,Electronics,Audio,143.73,102.21
+PROD_0023,Smart Accessories Item 023,Electronics,Smart Accessories,131.75,93.69
+PROD_0024,Peripherals Item 024,Electronics,Peripherals,103.26,73.43
+PROD_0025,Audio Item 025,Electronics,Audio,163.27,116.1
+PROD_0026,Lighting Item 026,Home & Living,Lighting,80.2,41.28
+PROD_0027,Kitchen Item 027,Home & Living,Kitchen,94.05,48.41
+PROD_0028,Storage Item 028,Home & Living,Storage,73.7,37.93
+PROD_0029,Lighting Item 029,Home & Living,Lighting,67.41,34.7
+PROD_0030,Kitchen Item 030,Home & Living,Kitchen,75.35,38.78
+PROD_0031,Storage Item 031,Home & Living,Storage,60.27,31.02
+PROD_0032,Lighting Item 032,Home & Living,Lighting,80.78,41.58
+PROD_0033,Kitchen Item 033,Home & Living,Kitchen,87.65,45.12
+PROD_0034,Storage Item 034,Home & Living,Storage,58.3,30.01
+PROD_0035,Lighting Item 035,Home & Living,Lighting,66.16,34.05
+PROD_0036,Kitchen Item 036,Home & Living,Kitchen,92.31,47.51
+PROD_0037,Storage Item 037,Home & Living,Storage,75.06,38.64
+PROD_0038,Lighting Item 038,Home & Living,Lighting,76.32,39.28
+PROD_0039,Kitchen Item 039,Home & Living,Kitchen,85.39,43.95
+PROD_0040,Storage Item 040,Home & Living,Storage,78.51,40.41
+PROD_0041,Lighting Item 041,Home & Living,Lighting,54.31,27.95
+PROD_0042,Kitchen Item 042,Home & Living,Kitchen,89.27,45.95
+PROD_0043,Storage Item 043,Home & Living,Storage,94.93,48.86
+PROD_0044,Lighting Item 044,Home & Living,Lighting,53.54,27.56
+PROD_0045,Kitchen Item 045,Home & Living,Kitchen,56.77,29.22
+PROD_0046,Storage Item 046,Home & Living,Storage,84.41,43.45
+PROD_0047,Lighting Item 047,Home & Living,Lighting,79.77,41.06
+PROD_0048,Kitchen Item 048,Home & Living,Kitchen,69.21,35.62
+PROD_0049,Storage Item 049,Home & Living,Storage,76.67,39.46
+PROD_0050,Lighting Item 050,Home & Living,Lighting,84.48,43.48
+PROD_0051,Skincare Item 051,Personal Care,Skincare,41.92,18.2
+PROD_0052,Haircare Item 052,Personal Care,Haircare,32.23,13.99
+PROD_0053,Wellness Item 053,Personal Care,Wellness,30.88,13.41
+PROD_0054,Skincare Item 054,Personal Care,Skincare,40.17,17.44
+PROD_0055,Haircare Item 055,Personal Care,Haircare,53.05,23.03
+PROD_0056,Wellness Item 056,Personal Care,Wellness,43.34,18.82
+PROD_0057,Skincare Item 057,Personal Care,Skincare,38.03,16.51
+PROD_0058,Haircare Item 058,Personal Care,Haircare,52.67,22.87
+PROD_0059,Wellness Item 059,Personal Care,Wellness,38.84,16.86
+PROD_0060,Skincare Item 060,Personal Care,Skincare,42.04,18.26
+PROD_0061,Haircare Item 061,Personal Care,Haircare,31.6,13.72
+PROD_0062,Wellness Item 062,Personal Care,Wellness,48.11,20.89
+PROD_0063,Skincare Item 063,Personal Care,Skincare,47.13,20.46
+PROD_0064,Haircare Item 064,Personal Care,Haircare,49.63,21.55
+PROD_0065,Wellness Item 065,Personal Care,Wellness,37.15,16.13
+PROD_0066,Skincare Item 066,Personal Care,Skincare,40.1,17.41
+PROD_0067,Haircare Item 067,Personal Care,Haircare,32.98,14.32
+PROD_0068,Wellness Item 068,Personal Care,Wellness,54.16,23.52
+PROD_0069,Skincare Item 069,Personal Care,Skincare,30.79,13.37
+PROD_0070,Haircare Item 070,Personal Care,Haircare,45.76,19.87
+PROD_0071,Wellness Item 071,Personal Care,Wellness,47.26,20.52
+PROD_0072,Skincare Item 072,Personal Care,Skincare,32.7,14.2
+PROD_0073,Haircare Item 073,Personal Care,Haircare,38.22,16.59
+PROD_0074,Wellness Item 074,Personal Care,Wellness,29.65,12.87
+PROD_0075,Skincare Item 075,Personal Care,Skincare,43.31,18.8
+PROD_0076,Casualwear Item 076,Fashion & Apparel,Casualwear,78.11,41.95
+PROD_0077,Footwear Item 077,Fashion & Apparel,Footwear,56.75,30.48
+PROD_0078,Bags Item 078,Fashion & Apparel,Bags,77.92,41.85
+PROD_0079,Casualwear Item 079,Fashion & Apparel,Casualwear,45.27,24.31
+PROD_0080,Footwear Item 080,Fashion & Apparel,Footwear,55.33,29.72
+PROD_0081,Bags Item 081,Fashion & Apparel,Bags,74.59,40.06
+PROD_0082,Casualwear Item 082,Fashion & Apparel,Casualwear,73.64,39.55
+PROD_0083,Footwear Item 083,Fashion & Apparel,Footwear,52.73,28.32
+PROD_0084,Bags Item 084,Fashion & Apparel,Bags,66.15,35.53
+PROD_0085,Casualwear Item 085,Fashion & Apparel,Casualwear,74.0,39.74
+PROD_0086,Footwear Item 086,Fashion & Apparel,Footwear,69.49,37.32
+PROD_0087,Bags Item 087,Fashion & Apparel,Bags,64.26,34.51
+PROD_0088,Casualwear Item 088,Fashion & Apparel,Casualwear,46.27,24.85
+PROD_0089,Footwear Item 089,Fashion & Apparel,Footwear,43.26,23.23
+PROD_0090,Bags Item 090,Fashion & Apparel,Bags,63.73,34.23
+PROD_0091,Casualwear Item 091,Fashion & Apparel,Casualwear,59.41,31.91
+PROD_0092,Footwear Item 092,Fashion & Apparel,Footwear,49.5,26.58
+PROD_0093,Bags Item 093,Fashion & Apparel,Bags,51.57,27.69
+PROD_0094,Casualwear Item 094,Fashion & Apparel,Casualwear,55.32,29.71
+PROD_0095,Footwear Item 095,Fashion & Apparel,Footwear,59.23,31.81
+PROD_0096,Bags Item 096,Fashion & Apparel,Bags,55.25,29.67
+PROD_0097,Casualwear Item 097,Fashion & Apparel,Casualwear,55.14,29.61
+PROD_0098,Footwear Item 098,Fashion & Apparel,Footwear,44.87,24.1
+PROD_0099,Bags Item 099,Fashion & Apparel,Bags,73.22,39.32
+PROD_0100,Casualwear Item 100,Fashion & Apparel,Casualwear,63.53,34.12
+PROD_0101,Fitness Item 101,Sports & Outdoors,Fitness,69.89,40.06
+PROD_0102,Cycling Item 102,Sports & Outdoors,Cycling,85.83,49.2
+PROD_0103,Camping Item 103,Sports & Outdoors,Camping,85.42,48.96
+PROD_0104,Fitness Item 104,Sports & Outdoors,Fitness,95.98,55.01
+PROD_0105,Cycling Item 105,Sports & Outdoors,Cycling,96.45,55.28
+PROD_0106,Camping Item 106,Sports & Outdoors,Camping,98.54,56.48
+PROD_0107,Fitness Item 107,Sports & Outdoors,Fitness,101.56,58.21
+PROD_0108,Cycling Item 108,Sports & Outdoors,Cycling,67.43,38.65
+PROD_0109,Camping Item 109,Sports & Outdoors,Camping,79.0,45.28
+PROD_0110,Fitness Item 110,Sports & Outdoors,Fitness,62.5,35.82
+PROD_0111,Cycling Item 111,Sports & Outdoors,Cycling,87.6,50.21
+PROD_0112,Camping Item 112,Sports & Outdoors,Camping,86.15,49.38
+PROD_0113,Fitness Item 113,Sports & Outdoors,Fitness,103.65,59.41
+PROD_0114,Cycling Item 114,Sports & Outdoors,Cycling,71.09,40.75
+PROD_0115,Camping Item 115,Sports & Outdoors,Camping,97.75,56.03
+PROD_0116,Fitness Item 116,Sports & Outdoors,Fitness,79.1,45.34
+PROD_0117,Cycling Item 117,Sports & Outdoors,Cycling,83.42,47.82
+PROD_0118,Camping Item 118,Sports & Outdoors,Camping,102.79,58.91
+PROD_0119,Fitness Item 119,Sports & Outdoors,Fitness,65.61,37.6
+PROD_0120,Cycling Item 120,Sports & Outdoors,Cycling,81.18,46.53
+PROD_0121,Camping Item 121,Sports & Outdoors,Camping,83.96,48.12
+PROD_0122,Fitness Item 122,Sports & Outdoors,Fitness,102.58,58.8
+PROD_0123,Cycling Item 123,Sports & Outdoors,Cycling,72.94,41.8
+PROD_0124,Camping Item 124,Sports & Outdoors,Camping,115.88,66.42
+PROD_0125,Fitness Item 125,Sports & Outdoors,Fitness,118.77,68.08
